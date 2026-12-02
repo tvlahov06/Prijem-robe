@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T10:16:25.238Z",
-  "azurirano": "2026-12-02T13:24:27.258Z",
+  "azurirano": "2026-12-02T13:25:20.430Z",
   "dokumenti": [
     {
       "naziv": "MSI 7883-101",
@@ -610,7 +610,7 @@
           "naziv": "Susilo za kosu Philips BHD272/00",
           "barkod": "8710103898108",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Susilo za kosu Philips BHD510/00",
@@ -634,7 +634,7 @@
           "naziv": "Brijaci aparat Philips S5885/35",
           "barkod": "8720689008037",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Brijaci aparat Philips S7886/58",
@@ -700,7 +700,7 @@
           "naziv": "Cetkica za zube Philips Sonicare HX7101/02 Sonicare Series 5300 Black",
           "barkod": "8720689025201",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Cetkica za zube Philips Sonicare HX7108/02 Sonicare Series 5300 White",
@@ -724,7 +724,7 @@
           "naziv": "Sisac za tijelo 17U1 Philips MG7951/15",
           "barkod": "8720689044967",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Brijaci aparat Philips OneBlade QP235/50 nastavci lice",
