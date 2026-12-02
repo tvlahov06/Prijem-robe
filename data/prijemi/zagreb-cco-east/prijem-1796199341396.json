@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T20:35:53.971Z",
-  "azurirano": "2026-12-02T20:52:03.615Z",
+  "azurirano": "2026-12-02T20:52:10.834Z",
   "dokumenti": [
     {
       "naziv": "MSI 7861-101",
@@ -453,7 +453,7 @@
           "naziv": "Monitor 27\" ACER PREDATOR XB273U X2, UM.HX3EE.219, IPS 2K/WQHD, 210Hz, 0.5ms, AMD FreeSync Premium,",
           "barkod": "4711474917980",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Monitor 27\" ACER Nitro KG270 W5, UM.HX0EE.506, IPS Full HD, 260Hz, 0.5ms, AMD FreeSync Premium, DisplayPort,",
@@ -483,7 +483,7 @@
           "naziv": "Monitor 27\" ACER Predator X27QX, UM.GXXEE.305, QD-OLED 2K/QHD, 240Hz, 0.03ms, AMD FreeSync",
           "barkod": "4711474804747",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "HP DeskJet 2910 All-in-One (89F98B) Color Inkjet MF pisac - Print, Scan, Copy, Wi-Fi, USB, A4 - Instant Ink",
