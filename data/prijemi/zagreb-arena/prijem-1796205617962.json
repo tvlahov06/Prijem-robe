@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T10:16:25.238Z",
-  "azurirano": "2026-12-02T17:39:10.906Z",
+  "azurirano": "2026-12-02T17:39:13.657Z",
   "dokumenti": [
     {
       "naziv": "MSI 7883-101",
@@ -1070,125 +1070,6 @@
         {
           "naziv": "Silikonska magnetna maska za Samsung Galaxy Fold8 crna",
           "barkod": "8806099229320",
-          "ocekivano": 1,
-          "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 7890-101",
-      "stavke": [
-        {
-          "naziv": "JBL Live 680NC, crne",
-          "barkod": "1200130033186",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Slusalice JBL TUNE 110E bijele",
-          "barkod": "1200130022739",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Slusalice bluetooth JBL TUNE 530BT crne",
-          "barkod": "1200130029967",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Slusalice bluetooth potpuno bezicne JBL TUNE BUDS 2 crne",
-          "barkod": "1200130016356",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Slusalice Sony bezicne s funkcijom blokade buke E7 WH-ULT900N/B",
-          "barkod": "4548736156432",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Slusalice bluetooth potpuno bezicne JBL TUNE FLEX 2 T prozirno bijele",
-          "barkod": "1200130016271",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Slusalice bluetooth JBL TUNE 730BT crne",
-          "barkod": "1200130029837",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice Sony bezicne s funkcijom ponistavanja buke E7 WH-CH730N/B",
-          "barkod": "4548736179721",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL CHARGE 6 plavi",
-          "barkod": "1200130019579",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL PARTYBOX On-the-Go 2 TG2BEP",
-          "barkod": "1200130026294",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice bezicne JBL TUNE 680NC crne",
-          "barkod": "1200130030444",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice bluetooth JBL LIVE 770 NC crne LK",
-          "barkod": "1200130004582",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice Sony bezicne s funkcijom blokade buke CE7 WH-ULT900N/W",
-          "barkod": "4548736158337",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice zicane JBL TUNE 530C USB-C bijele",
-          "barkod": "1200130030062",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL GRIP crni",
-          "barkod": "1200130024849",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice potpuno bezicne JBL WAVE FLEX TWS bez",
-          "barkod": "6925281953507",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Slusalice bezicne JBL VIBE FLEX 2 modra",
-          "barkod": "1200130015243",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL PARTYBOX ENCORE 2 EP",
-          "barkod": "1200130020216",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL PARTYBOX 520 crni 20EU",
-          "barkod": "1200130021961",
           "ocekivano": 1,
           "skenirano": 1
         }
