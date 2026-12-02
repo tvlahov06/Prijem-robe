@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T20:35:53.971Z",
-  "azurirano": "2026-12-02T20:58:27.751Z",
+  "azurirano": "2026-12-02T20:59:25.826Z",
   "dokumenti": [
     {
       "naziv": "MSI 7861-101",
@@ -15,101 +15,6 @@
           "barkod": "2010033340200",
           "ocekivano": 300,
           "skenirano": 300
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 7879-101",
-      "stavke": [
-        {
-          "naziv": "Televizor HISENSE 43E7S 2026, 109,2 cm (43\"), Hi-QLED, 4K UHD, Smart TV, VIDAA OS",
-          "barkod": "6942351430973",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor HISENSE 43A6S 2026, 109,2 cm (43\"), DLED, 4K UHD, Smart TV, VIDAA OS",
-          "barkod": "6942351430102",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Televizor SAMSUNG UE43M70HAUXXH 2026, 109 cm (43\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
-          "barkod": "8806097966722",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "TV LG 32LQ63006LA 81.3cm (32\"), LED, FHD, webOS",
-          "barkod": "8806091636959",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor LG OLED55C61LA 2026, 139,7 cm (55\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
-          "barkod": "8806096685792",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor LG OLED48C61LA 2026, 121,9 cm (48\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
-          "barkod": "8806096706046",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Televizor LG 50QNED72B3B 2026, 127 cm (50\"), QNED, 4K AEU UHD, Smart TV, webOS",
-          "barkod": "8806096733790",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "TV LG 43QNED72B3B 109.2cm (43\"), QNED, 4K UHD AEU Smart TV, webOS",
-          "barkod": "8806096729519",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor LG 55QNED72B3B 2026, 139,7 cm (55\"), QNED, AEU 4K UHD, Smart TV, webOS",
-          "barkod": "8806096715642",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor SAMSUNG QE43QN70HAUXXH 2026, 109 cm XXH (43\"), Neo QLED, 4K UHD, Smart TV, Tizen OS",
-          "barkod": "8806099024130",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor SAMSUNG UE55M80HAUXXH 2026, 139 cm (55\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
-          "barkod": "8806099014230",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "TCL QLED TV 43\" 43P7L, Google TV",
-          "barkod": "5901292530266",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Televizor TCL 55P7L 2026, 55\", QLED, Google TV",
-          "barkod": "5901292530242",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Televizor TCL 32S5L 2026, 32\", QLED, Google TV",
-          "barkod": "5901292530389",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "TCL QLED TV 40\" 40S5L, Google TV",
-          "barkod": "5901292530372",
-          "ocekivano": 4,
-          "skenirano": 4
         }
       ]
     },
