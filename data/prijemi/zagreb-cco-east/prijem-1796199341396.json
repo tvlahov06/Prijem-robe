@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T20:35:53.971Z",
-  "azurirano": "2026-12-02T20:47:06.836Z",
+  "azurirano": "2026-12-02T20:47:18.462Z",
   "dokumenti": [
     {
       "naziv": "MSI 7861-101",
@@ -673,7 +673,7 @@
           "naziv": "Parna postaja Philips PSG8300/20",
           "barkod": "8720389066498",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Parna postaja Philips PSG8200/70",
