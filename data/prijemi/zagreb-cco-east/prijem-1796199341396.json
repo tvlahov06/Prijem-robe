@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T20:35:53.971Z",
-  "azurirano": "2026-12-02T20:56:03.459Z",
+  "azurirano": "2026-12-02T20:56:16.283Z",
   "dokumenti": [
     {
       "naziv": "MSI 7861-101",
@@ -281,13 +281,13 @@
           "naziv": "Brijaci aparat Philips OneBlade Pro QP6542/15 Face & Body",
           "barkod": "8720689027137",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Susilo za kosu Rowenta HY8310F0",
           "barkod": "3121040092590",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Cetkica za zube Philips Sonicare HX7419/01 Sonicare Series 6500 DUO, Black & White",
@@ -352,7 +352,7 @@
           "naziv": "Slusalice JBL Live 780NC plave LU",
           "barkod": "1200130033483",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Slusalice bezicne Sony s funkcijom blokade buke E7 WF-1000XM6/S",
