@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T20:35:53.971Z",
-  "azurirano": "2026-12-02T20:41:13.724Z",
+  "azurirano": "2026-12-02T20:41:29.941Z",
   "dokumenti": [
     {
       "naziv": "MSI 7861-101",
@@ -607,7 +607,7 @@
           "naziv": "Usisavac Rowenta RH1833E0 X-Force 8.80",
           "barkod": "3221616176485",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac robot Philips XU2100/25",
