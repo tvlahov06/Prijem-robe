@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T14:37:53.013Z",
-  "azurirano": "2026-12-02T18:03:33.047Z",
+  "azurirano": "2026-12-02T18:05:16.691Z",
   "dokumenti": [
     {
       "naziv": "MSI 7910-101",
@@ -759,25 +759,25 @@
           "naziv": "PS5 Dualsense Wireless Controller Chroma Pearl v2",
           "barkod": "711719023722",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "PS5 Dualsense Wireless controller Midnight Black + USB-C kabel za PS5, PC, Mac i mobilni uredaj",
           "barkod": "711719025979",
           "ocekivano": 10,
-          "skenirano": 0
+          "skenirano": 10
         },
         {
           "naziv": "PS5 Dualsense Wireless controller Nova Pink za PS5, PC, Mac i mobilni uredaj",
           "barkod": "711719023043",
           "ocekivano": 6,
-          "skenirano": 0
+          "skenirano": 6
         },
         {
           "naziv": "PS5 Dualsense Wireless controller Galactic Purple za PS5, PC, Mac i mobilni uredaj",
           "barkod": "711719023074",
           "ocekivano": 6,
-          "skenirano": 4
+          "skenirano": 6
         }
       ]
     },
