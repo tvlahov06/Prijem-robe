@@ -35,7 +35,7 @@
   <script>if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark");</script>
   <div class="app">
     <div class="page-header">
-      <button class="back-btn" onclick="window.location.href='dashboard.html'">&#8592;</button>
+      <button class="back-btn" onclick="goBack()">&#8592;</button>
       <div class="title-group">
         <h1 id="dt">Ucitavanje...<span id="net-badge" class="online-badge online"><span class="dot"></span>Online</span></h1>
         <p id="dd"></p>
@@ -105,7 +105,7 @@
         netBadge.className = "online-badge online";
         netBadge.innerHTML = '<span class="dot"></span>Online';
         // Auto-sync if there are pending changes
-        if (pendingSave) { syncToGitHub(); }
+        if (pendingSave) { syncToGitHub().catch(function() {}); }
       } else {
         netBadge.className = "online-badge offline";
         netBadge.innerHTML = '<span class="dot"></span>Offline';
@@ -118,7 +118,7 @@
 
     function updatePendingUI() {
       if (pendingSave) {
-        pendingInfo.textContent = "(nespremljene promjene)";
+        pendingInfo.textContent = "(nespremljene promjene" + (lastErr ? ": " + lastErr : "") + ")";
         syncBtn.style.display = isOnline ? "inline-flex" : "none";
       } else {
         pendingInfo.textContent = "";
@@ -159,6 +159,7 @@
             initFromData(local.data, d.sha);
             pendingSave = true;
             updatePendingUI();
+            syncToGitHub().catch(function() {});
           } else {
             initFromData(d.content, d.sha);
           }
@@ -339,12 +340,13 @@
     }
 
     // ========== SAVE (LOCAL + GITHUB) ==========
-    function schSave() { clearTimeout(saveT); saveT = setTimeout(save, 2000); }
+    var changed = false, syncing = null, dirty = false, retryT = null, lastErr = "";
+    function schSave() { changed = true; clearTimeout(saveT); saveT = setTimeout(function() { save().catch(function() {}); }, 2000); }
 
     function save() {
       pData.azurirano = new Date().toISOString();
       saveLocal(); // Always save locally first
-
+      changed = false;
       if (isOnline) {
         return syncToGitHub();
       } else {
@@ -354,26 +356,65 @@
       }
     }
 
-    function syncToGitHub() {
-      return GitHubStorage.writeFile("data/prijemi/" + Auth.getPoslovnicaId() + "/" + pId + ".json", pData, "Sken", pSha).then(function(r) {
-        if (r) pSha = r.content.sha;
-        pendingSave = false;
-        updatePendingUI();
-        saveLocal(); // Update local with new sha
-      }).catch(function(e) {
-        console.error("Sync failed:", e);
-        pendingSave = true;
-        updatePendingUI();
+    function dataPath() { return "data/prijemi/" + Auth.getPoslovnicaId() + "/" + pId + ".json"; }
+
+    function doWrite() {
+      return GitHubStorage.writeFile(dataPath(), pData, "Sken", pSha).then(function(r) {
+        if (r && r.content) pSha = r.content.sha;
       });
     }
+
+    // Jedan upis u isto vrijeme; ako se nesto promijeni dok traje, odmah posalji ponovo
+    function syncToGitHub() {
+      if (syncing) { dirty = true; return syncing; }
+      syncing = doWrite().catch(function(e) {
+        // SHA nije aktualan (409/422): dohvati trenutni SHA i pokusaj jos jednom
+        if (/ 409| 422/.test(e.message)) {
+          return GitHubStorage.readFile(dataPath()).then(function(d) { if (d) pSha = d.sha; return doWrite(); });
+        }
+        throw e;
+      }).then(function() {
+        syncing = null; pendingSave = false; lastErr = "";
+        updatePendingUI(); saveLocal();
+        if (dirty) { dirty = false; return syncToGitHub(); }
+        return true;
+      }, function(e) {
+        syncing = null; dirty = false; pendingSave = true;
+        var m = String(e.message || e); lastErr = m.length > 60 ? m.substring(0, 60) + "..." : m;
+        updatePendingUI(); scheduleRetry();
+        throw e;
+      });
+      return syncing;
+    }
+
+    function scheduleRetry() {
+      if (retryT) return;
+      retryT = setTimeout(function() {
+        retryT = null;
+        if (pendingSave && isOnline) syncToGitHub().catch(function() {});
+      }, 15000);
+    }
+
+    window.goBack = function() {
+      clearTimeout(saveT);
+      function go() { window.location.href = "dashboard.html"; }
+      if (!pData || (!changed && !pendingSave && !syncing)) { go(); return; }
+      toast("Spremam...", "success");
+      save().then(go, function() {
+        if (confirm("Spremanje nije uspjelo (" + lastErr + "). Podaci su sacuvani na ovom uredjaju.\n\nSvejedno izaci?")) go();
+      });
+    };
+
+    window.addEventListener("pagehide", function() { if (changed) { clearTimeout(saveT); save().catch(function() {}); } });
+    document.addEventListener("visibilitychange", function() { if (document.hidden && changed) { clearTimeout(saveT); save().catch(function() {}); } });
 
     // Manual sync button
     syncBtn.addEventListener("click", function() {
       syncBtn.textContent = "Syncing..."; syncBtn.disabled = true;
       syncToGitHub().then(function() {
         toast("Sinkronizirano!", "success");
-      }).catch(function() {
-        toast("Sync neuspjesan", "error");
+      }).catch(function(e) {
+        toast("Sync neuspjesan: " + (e && e.message ? e.message.substring(0, 80) : ""), "error");
       }).then(function() {
         syncBtn.textContent = "\u21BB Sync"; syncBtn.disabled = false;
       });
@@ -386,18 +427,21 @@
       var msg = dc ? "Razlike: " + dc + " artikala, " + td + " kom.\n\nZavrsiti ipak?" : "Zavrsiti prijem?";
       if (!confirm(msg)) return;
       pData.status = "zavrsen"; pData.zavrseno = new Date().toISOString();
-      save().then(function() { setFin(true); toast("Zavrseno!", "success"); });
+      save().then(function() { setFin(true); toast("Zavrseno!", "success"); }, function(e) {
+        pData.status = "aktivan"; delete pData.zavrseno; saveLocal();
+        alert("Prijem NIJE spremljen na server (" + lastErr + "). Ostao je aktivan. Provjeri internet i pokusaj ponovo (gumb Sync).");
+      });
     });
 
     document.getElementById("reopen-btn").addEventListener("click", function() {
       pData.status = "aktivan"; delete pData.zavrseno;
-      save().then(function() { setFin(false); render(); stats(); toast("Nastavljeno", "success"); Scanner.refocus(); });
+      save().then(function() { setFin(false); render(); stats(); toast("Nastavljeno", "success"); Scanner.refocus(); }, function() { toast("Spremanje nije uspjelo", "error"); });
     });
 
     document.getElementById("rst-btn").addEventListener("click", function() {
       if (!confirm("Resetirati sva skeniranja?")) return;
       for (var i = 0; i < items.length; i++) { items[i].skenirano = 0; pData.dokumenti[items[i].di].stavke[items[i].si].skenirano = 0; }
-      render(); stats(); save().then(function() { Scanner.refocus(); });
+      render(); stats(); save().then(function() { Scanner.refocus(); }, function() { toast("Spremanje nije uspjelo", "error"); });
     });
 
     // ========== EXPORT ==========
@@ -499,7 +543,7 @@
           items.push({ di: di, si: si, dn: pData.dokumenti[di].naziv, naziv: s.naziv, barkod: s.barkod, ocekivano: s.ocekivano, skenirano: s.skenirano || 0 });
         }
       }
-      render(); stats(); save().then(function() { toast("Dokument obrisan!", "success"); });
+      render(); stats(); save().then(function() { toast("Dokument obrisan!", "success"); }, function() { toast("Spremanje nije uspjelo", "error"); });
     };
 
     var docFilters = {}; // di -> true if filter active
