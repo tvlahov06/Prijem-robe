@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T10:16:25.238Z",
-  "azurirano": "2026-12-02T10:42:03.373Z",
+  "azurirano": "2026-12-02T10:42:16.914Z",
   "dokumenti": [
     {
       "naziv": "MSI 7883-101",
@@ -1529,7 +1529,7 @@
           "naziv": "Printer HP LaserJet M207dw, 8J9K9F",
           "barkod": "0197961893083",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Printer HP LaserJet M140w MFP",
