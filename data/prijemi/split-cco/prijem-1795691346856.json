@@ -5,7 +5,7 @@
   "datum": "2026-11-27",
   "status": "aktivan",
   "kreirano": "2026-11-27T10:33:17.118Z",
-  "azurirano": "2026-12-02T14:35:39.950Z",
+  "azurirano": "2026-12-02T14:35:44.362Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -171,77 +171,6 @@
           "barkod": "8885020629255",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "Comtrade",
-      "stavke": [
-        {
-          "naziv": "Akcijska kamera GoPro Max 2",
-          "barkod": "810116384174",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "DJI Mini 5 Pro",
-          "barkod": "6941565996091",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "DJI Osmo Action 5 Pro Standard Combo",
-          "barkod": "6941565981066",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Dron DJI Avata 360 Motion Fly More Combo (DJI Goggles N3)",
-          "barkod": "6937224137639",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Dron DJI Neo 2 (samo dron)",
-          "barkod": "6937224131767",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Dron DJI Neo 2 Motion Fly More Combo",
-          "barkod": "6937224131729",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Gimbal stabilizator za mobitele DJI Osmo Mobile 8",
-          "barkod": "6937224126817",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "GoPro Chesty (Performance Chest Mount) AGCHM-001-VN",
-          "barkod": "0810116383832",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Gopro HERO",
-          "barkod": "810116381869",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "GoPro pribor Curved + Flat Adhesive Mounts",
-          "barkod": "818279010312",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Nosac GoPro Head Strap 2.0 ACHOM-002-VN",
-          "barkod": "0810116383849",
-          "ocekivano": 2,
-          "skenirano": 2
         }
       ]
     },
