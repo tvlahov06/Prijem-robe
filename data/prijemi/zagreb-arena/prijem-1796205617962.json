@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T10:16:25.238Z",
-  "azurirano": "2026-12-02T12:50:21.148Z",
+  "azurirano": "2026-12-02T12:50:26.120Z",
   "dokumenti": [
     {
       "naziv": "MSI 7883-101",
@@ -616,13 +616,13 @@
           "naziv": "Susilo za kosu Philips BHD510/00",
           "barkod": "8710103948834",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Susilo za kosu Philips BHD530/00",
           "barkod": "8710103977209",
           "ocekivano": 4,
-          "skenirano": 1
+          "skenirano": 3
         },
         {
           "naziv": "Uvijac za kosu Philips BHA310/00",
@@ -748,7 +748,7 @@
           "naziv": "Cetka za kosu Babyliss AS965E 1000W rotirajuca 4u1",
           "barkod": "3030050185812",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "IPL depilator Braun PL5152",
