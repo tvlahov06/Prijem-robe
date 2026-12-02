@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T10:16:25.238Z",
-  "azurirano": "2026-12-02T11:17:44.885Z",
+  "azurirano": "2026-12-02T11:18:45.921Z",
   "dokumenti": [
     {
       "naziv": "MSI 7883-101",
@@ -1374,13 +1374,13 @@
           "naziv": "Star Fox Switch 2",
           "barkod": "0045496314217",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "The Legend of Zelda: Ocarina of Time Switch 2",
           "barkod": "045496315474",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         }
       ]
     },
