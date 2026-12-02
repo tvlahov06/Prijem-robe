@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T10:16:25.238Z",
-  "azurirano": "2026-12-02T12:40:14.046Z",
+  "azurirano": "2026-12-02T12:40:49.072Z",
   "dokumenti": [
     {
       "naziv": "MSI 7883-101",
@@ -109,7 +109,7 @@
           "naziv": "Prociscivac zraka Bosch Air 4000",
           "barkod": "4062321594749",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Grijalica konvektorska Bosch HC 4000-25, 2500 W",
@@ -127,7 +127,7 @@
           "naziv": "Prociscivac zraka BOSCH Air 6000i",
           "barkod": "4062321912758",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         }
       ]
     },
