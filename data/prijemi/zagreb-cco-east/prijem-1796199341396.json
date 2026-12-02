@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T20:35:53.971Z",
-  "azurirano": "2026-12-02T21:07:28.357Z",
+  "azurirano": "2026-12-02T21:07:45.998Z",
   "dokumenti": [
     {
       "naziv": "MSI 7861-101",
@@ -25,7 +25,7 @@
           "naziv": "Mis LOGITECH MX Master 4 grafit",
           "barkod": "5099206133082",
           "ocekivano": 5,
-          "skenirano": 1
+          "skenirano": 5
         },
         {
           "naziv": "Tipkovnica + mis Logitech MK120, zicana, crna",
@@ -43,7 +43,7 @@
           "naziv": "Mis Logitech G305 LIGHTSPEED, crni",
           "barkod": "5099206077829",
           "ocekivano": 4,
-          "skenirano": 1
+          "skenirano": 4
         },
         {
           "naziv": "volan LOGITECH G923 Trueforce, PC/PS4/PS5, USB, crna boja , Sim Racing volan",
@@ -55,13 +55,13 @@
           "naziv": "Mis Logitech G502 HERO, LIGHTSYNC RGB, zicani, crni",
           "barkod": "5099206080263",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Mis Logitech M196, rozi",
           "barkod": "5099206128316",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Tipkovnica Logitech MX Keys S, bezicna, HR tipke, siva",
@@ -121,13 +121,13 @@
           "naziv": "Zvucnici Logitech Z207, 2.0, crni",
           "barkod": "5099206075023",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Slusalice Logitech G G321 crne",
           "barkod": "5099206133303",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Tipkovnica + mis Logitech MK470 Slim, bezicna, siva",
@@ -145,7 +145,7 @@
           "naziv": "Web kamera Logitech MX Brio 4K Ultra HD Webcam - PALE GREY",
           "barkod": "5099206109322",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
