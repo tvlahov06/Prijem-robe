@@ -5,7 +5,7 @@
   "datum": "2026-12-02",
   "status": "aktivan",
   "kreirano": "2026-12-02T10:16:25.238Z",
-  "azurirano": "2026-12-02T13:55:34.515Z",
+  "azurirano": "2026-12-02T13:56:27.707Z",
   "dokumenti": [
     {
       "naziv": "MSI 7883-101",
@@ -233,7 +233,7 @@
           "naziv": "Usisavac Philips XC3133/01",
           "barkod": "8720389029868",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac Philips XC8055/01 Aqua Plus",
