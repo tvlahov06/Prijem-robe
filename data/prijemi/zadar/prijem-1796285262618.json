@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T08:07:42.618Z",
-  "azurirano": "2026-12-03T10:52:24.484Z",
+  "azurirano": "2026-12-03T10:52:29.071Z",
   "dokumenti": [
     {
       "naziv": "MSI 7908-101",
@@ -298,13 +298,13 @@
           "naziv": "Mobitel Samsung Galaxy A18 4GB/128GB dual SIM svijetlo plavi",
           "barkod": "8806099457006",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mobitel Samsung Galaxy A18 4GB/128GB dual SIM crni",
           "barkod": "8806099456917",
           "ocekivano": 3,
-          "skenirano": 2
+          "skenirano": 3
         },
         {
           "naziv": "Sat Samsung Galaxy Watch9 40mm bez",
