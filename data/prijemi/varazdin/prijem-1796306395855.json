@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T13:59:55.855Z",
-  "azurirano": "2026-12-03T14:18:49.229Z",
+  "azurirano": "2026-12-03T14:18:55.484Z",
   "dokumenti": [
     {
       "naziv": "MSI 7956-101",
@@ -32,7 +32,7 @@
           "naziv": "Aparat za kavu Krups KP1A3AF0 Piccolo XS taupe",
           "barkod": "3045380028180",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Aparat za kavu Krups KP1438F0 Mini Me 2 piano black",
@@ -146,7 +146,7 @@
           "naziv": "Kuhalo za vodu Bosch TWK2M163, MyMoment, crno",
           "barkod": "4242005397792",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Sokovnik Bosch MESM731M VitaExtract hladna presa",
