@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T13:59:55.855Z",
-  "azurirano": "2026-12-03T15:26:34.589Z",
+  "azurirano": "2026-12-03T15:26:46.630Z",
   "dokumenti": [
     {
       "naziv": "MSI 7956-101",
@@ -1151,7 +1151,7 @@
           "naziv": "TP-Link RE300, AC1200 WiFi pojacivac signala",
           "barkod": "1210002613798",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TP-Link RE205, pojacivac signala AC750",
