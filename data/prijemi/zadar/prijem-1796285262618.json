@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T08:07:42.618Z",
-  "azurirano": "2026-12-03T09:54:29.315Z",
+  "azurirano": "2026-12-03T09:54:32.715Z",
   "dokumenti": [
     {
       "naziv": "MSI 7908-101",
@@ -121,7 +121,7 @@
           "naziv": "Sisac za tijelo 8U1 Philips MG3940/15",
           "barkod": "8720689026611",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Brijac za glavu Philips HS7980/15",
