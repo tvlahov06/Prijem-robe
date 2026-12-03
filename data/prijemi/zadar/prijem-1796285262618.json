@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T08:07:42.618Z",
-  "azurirano": "2026-12-03T10:53:23.275Z",
+  "azurirano": "2026-12-03T10:53:37.825Z",
   "dokumenti": [
     {
       "naziv": "MSI 7908-101",
@@ -394,7 +394,7 @@
           "naziv": "Tablet Samsung Galaxy Tab S12 Ultra WiFi 12GB/256GB srebrni",
           "barkod": "8806099397777",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Pametni sat HUAWEI Watch GT7 plavi 46mm (Atum-B39FC)",
@@ -489,7 +489,7 @@
           "naziv": "Mis LOGITECH MX Master 4 grafit",
           "barkod": "5099206133082",
           "ocekivano": 6,
-          "skenirano": 3
+          "skenirano": 4
         },
         {
           "naziv": "Volan Logitech G923 Driving force + Shifter Logitech Driving Force",
