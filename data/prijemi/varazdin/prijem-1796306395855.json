@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T13:59:55.855Z",
-  "azurirano": "2026-12-03T14:23:28.698Z",
+  "azurirano": "2026-12-03T14:23:36.044Z",
   "dokumenti": [
     {
       "naziv": "MSI 7956-101",
@@ -1275,7 +1275,7 @@
           "naziv": "Susilo za kosu Rowenta HY8310F0",
           "barkod": "3121040092590",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Sisac za tijelo 20U1 Philips MG9557/15",
