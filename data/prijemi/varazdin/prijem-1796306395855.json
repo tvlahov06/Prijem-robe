@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T13:59:55.855Z",
-  "azurirano": "2026-12-03T15:26:04.700Z",
+  "azurirano": "2026-12-03T15:26:08.505Z",
   "dokumenti": [
     {
       "naziv": "MSI 7956-101",
@@ -1145,7 +1145,7 @@
           "naziv": "Mis MS NEMESIS T-106WBC",
           "barkod": "3856032100679",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TP-Link RE300, AC1200 WiFi pojacivac signala",
