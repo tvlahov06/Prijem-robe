@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T13:59:55.855Z",
-  "azurirano": "2026-12-03T15:36:39.172Z",
+  "azurirano": "2026-12-03T15:38:30.554Z",
   "dokumenti": [
     {
       "naziv": "MSI 7956-101",
@@ -199,13 +199,13 @@
           "naziv": "PS5 Dualsense Wireless controller Cosmic Red za PS5, PC, Mac i mobilni uredaj",
           "barkod": "711719023012",
           "ocekivano": 10,
-          "skenirano": 0
+          "skenirano": 10
         },
         {
           "naziv": "PS5 Dualsense Wireless Controller Rhythm Blue",
           "barkod": "711719020943",
           "ocekivano": 6,
-          "skenirano": 0
+          "skenirano": 6
         },
         {
           "naziv": "PS5 Dualsense Wireless Controller Techno Red",
@@ -235,13 +235,13 @@
           "naziv": "PS5 Dualsense Wireless controller Nova Pink za PS5, PC, Mac i mobilni uredaj",
           "barkod": "711719023043",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "PS5 Dualsense Wireless controller Galactic Purple za PS5, PC, Mac i mobilni uredaj",
           "barkod": "711719023074",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         }
       ]
     },
