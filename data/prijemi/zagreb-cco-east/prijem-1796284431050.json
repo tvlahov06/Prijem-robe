@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "",
   "datum": "2026-12-03",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-03T07:53:51.050Z",
-  "azurirano": "2026-12-03T08:20:00.674Z",
+  "azurirano": "2026-12-03T08:20:25.611Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center",
@@ -432,5 +432,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-03T08:20:25.611Z"
 }
