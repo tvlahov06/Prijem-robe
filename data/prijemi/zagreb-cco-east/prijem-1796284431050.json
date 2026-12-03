@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T07:53:51.050Z",
-  "azurirano": "2026-12-03T08:07:30.976Z",
+  "azurirano": "2026-12-03T08:07:50.752Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center",
@@ -224,13 +224,13 @@
           "naziv": "Kabel PLOOS, USB-A na Lightning, MFI, 100cm, Bijeli",
           "barkod": "8018080367854",
           "ocekivano": 4,
-          "skenirano": 2
+          "skenirano": 4
         },
         {
           "naziv": "Kabel PLOOS, USB-C na USB-C, 100cm, Bijeli",
           "barkod": "8018080371509",
           "ocekivano": 4,
-          "skenirano": 1
+          "skenirano": 4
         },
         {
           "naziv": "Kucni Punjac ANKER GaN 2x USB-C/USB-A + USB-C Kabel",
