@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T13:59:55.855Z",
-  "azurirano": "2026-12-03T15:10:43.976Z",
+  "azurirano": "2026-12-03T15:10:58.952Z",
   "dokumenti": [
     {
       "naziv": "MSI 7956-101",
@@ -673,7 +673,7 @@
           "naziv": "Mis Logitech G502 HERO, LIGHTSYNC RGB, zicani, crni",
           "barkod": "5099206080263",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Tipkovnica Logitech MX Keys S, bezicna, HR tipke, siva",
@@ -703,7 +703,7 @@
           "naziv": "Gaming mis LOGITECH PRO X3 SUPERSTRIKE",
           "barkod": "5099206139725",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
