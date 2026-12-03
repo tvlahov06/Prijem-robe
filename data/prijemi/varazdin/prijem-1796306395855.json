@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T13:59:55.855Z",
-  "azurirano": "2026-12-03T16:28:04.277Z",
+  "azurirano": "2026-12-03T16:28:10.084Z",
   "dokumenti": [
     {
       "naziv": "MSI 7956-101",
@@ -347,7 +347,7 @@
           "naziv": "TV LG 32LQ63006LA 81.3cm (32\"), LED, FHD, webOS",
           "barkod": "8806091636959",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Televizor LG OLED48C61LA 2026, 121,9 cm (48\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
@@ -389,13 +389,13 @@
           "naziv": "TCL QLED TV 43\" 43P7L, Google TV",
           "barkod": "5901292530266",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "TCL QLED TV 40\" 40S5L, Google TV",
           "barkod": "5901292530372",
           "ocekivano": 5,
-          "skenirano": 2
+          "skenirano": 3
         }
       ]
     },
