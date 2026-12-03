@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T08:07:42.618Z",
-  "azurirano": "2026-12-03T10:49:42.183Z",
+  "azurirano": "2026-12-03T10:49:51.862Z",
   "dokumenti": [
     {
       "naziv": "MSI 7908-101",
@@ -519,7 +519,7 @@
           "naziv": "Mis Logitech M196, rozi",
           "barkod": "5099206128316",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Tipkovnica Logitech MX Keys S, bezicna, HR tipke, siva",
@@ -626,7 +626,7 @@
           "naziv": "prezenter Logitech R500s",
           "barkod": "5099206090828",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Tipkovnica + mis Logitech MK295 Silent, bezicna, siva",
