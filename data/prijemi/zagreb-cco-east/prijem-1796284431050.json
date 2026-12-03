@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T07:53:51.050Z",
-  "azurirano": "2026-12-03T08:09:20.852Z",
+  "azurirano": "2026-12-03T08:09:31.183Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center",
@@ -128,13 +128,13 @@
           "naziv": "CELLULARLINE PODATKOVNI KABEL TYPE-C TO MFI 120 CM",
           "barkod": "8018080347849",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "CELLULARLINE SENSATION ZASTITNA MASKA IPHONE 16 BLACK",
           "barkod": "8018080482588",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE ZASTITNA MASKA SENSATION IPHONE 17 BLACK",
@@ -242,7 +242,7 @@
           "naziv": "Kucni Punjac PLOOS, 2A, 1xUSB-A, Kabel USB-C 100cm, Crni",
           "barkod": "8018080367663",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Maskica Cellularline Samsung Galaxy S26 Ultra, book essential",
