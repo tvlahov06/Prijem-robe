@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T08:07:42.618Z",
-  "azurirano": "2026-12-03T10:49:51.862Z",
+  "azurirano": "2026-12-03T10:49:58.119Z",
   "dokumenti": [
     {
       "naziv": "MSI 7908-101",
@@ -543,7 +543,7 @@
           "naziv": "Mis Logitech M171, crni",
           "barkod": "5099206062856",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mis Logitech M190, crni",
@@ -655,13 +655,13 @@
           "naziv": "Nintendo Switch 2 AC Adapter",
           "barkod": "0045496321352",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Bravely Default HD Switch 2",
           "barkod": "0045496312503",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
