@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "Roba navečer 02-12-2026 [MSI 7861 -> 7899]",
   "datum": "2026-12-02",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-02T20:35:53.971Z",
-  "azurirano": "2026-12-02T21:13:10.360Z",
+  "azurirano": "2026-12-03T07:12:13.571Z",
   "dokumenti": [
     {
       "naziv": "MSI 7880-101",
@@ -995,5 +995,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-03T07:12:13.571Z"
 }
