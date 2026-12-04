@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T18:37:35.968Z",
-  "azurirano": "2026-12-04T18:48:16.127Z",
+  "azurirano": "2026-12-04T18:48:23.847Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261204193805",
@@ -110,13 +110,13 @@
           "naziv": "CELLULARLINE KABEL TYPE C TO C 200 CM",
           "barkod": "8018080373633",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "CELLULARLINE KABEL TYPE-C 200CM",
           "barkod": "8018080295737",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE KABEL TYPE-C 300 CM",
