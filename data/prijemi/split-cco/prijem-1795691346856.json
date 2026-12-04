@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-04T09:18:31.944Z",
+  "azurirano": "2026-12-04T09:18:46.838Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -240,13 +240,13 @@
           "naziv": "Punjac Xiaomi 120W Charging Combo Type-A",
           "barkod": "6941812714638",
           "ocekivano": 15,
-          "skenirano": 0
+          "skenirano": 4
         },
         {
           "naziv": "Punjac XIAOMI 67W type-a combo",
           "barkod": "6941812714393",
           "ocekivano": 10,
-          "skenirano": 4
+          "skenirano": 10
         },
         {
           "naziv": "Sigurnosna kamera Xiaomi C201",
