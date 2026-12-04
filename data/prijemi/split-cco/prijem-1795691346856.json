@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "zavrsen",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-04T09:03:06.293Z",
+  "azurirano": "2026-12-04T09:03:09.853Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -188,47 +188,6 @@
           "barkod": "8590669325528",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "Mobis2",
-      "stavke": [
-        {
-          "naziv": "Mobitel XIAOMI 17T 12GB/512GB Crna",
-          "barkod": "6932554447939",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Mobitel XIAOMI 17T 12GB/512GB Ljubicasta",
-          "barkod": "6932554447991",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Mobitel XIAOMI Redmi Note 17 Pro Max 5G 8GB/256GB Black",
-          "barkod": "6939093005057",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Tablet XIAOMI Redmi Pad 2, 9,7\", 4GB/128GB, sivi",
-          "barkod": "6932554410421",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Tablet XIAOMI Redmi Pad 2, 9,7\", 4GB/64GB, sivi",
-          "barkod": "6932554449391",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Tablet XIAOMI Redmi Pad 2, 9,7\", 4GB/64GB, srebrni",
-          "barkod": "6932554449636",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
