@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T18:37:35.968Z",
-  "azurirano": "2026-12-04T18:48:34.772Z",
+  "azurirano": "2026-12-04T18:48:46.003Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261204193805",
@@ -86,7 +86,7 @@
           "naziv": "CELLULARLINE ACL SLUSALICE BT TWS CORE WHITE",
           "barkod": "8018080490606",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE BT MONO HEADSET BOLD UNIV. BLACK",
@@ -98,7 +98,7 @@
           "naziv": "CELLULARLINE FINE MASKICA IPHONE 16 PRO MAX",
           "barkod": "8018080482472",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "CELLULARLINE FM TRANSMITTER",
@@ -392,7 +392,7 @@
           "naziv": "Zastitno Staklo CELLULARLINE, Samsung Galaxy S24 FE/A36/A56/A37",
           "barkod": "8018080514753",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Zastitno staklo CELLULARLINE, Xtreme Fortified, Iphone 18 DUO",
