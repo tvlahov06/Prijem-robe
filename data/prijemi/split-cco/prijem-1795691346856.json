@@ -3,9 +3,9 @@
   "poslovnica": "split-cco",
   "naziv": "Komisija",
   "datum": "2026-12-03",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-04T07:22:42.392Z",
+  "azurirano": "2026-12-04T07:22:58.795Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -786,5 +786,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-04T07:22:58.795Z"
 }
