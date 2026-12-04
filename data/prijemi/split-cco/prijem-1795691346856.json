@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-04T09:19:26.096Z",
+  "azurirano": "2026-12-04T09:19:57.429Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -234,7 +234,7 @@
           "naziv": "Punjac XIAOMI 100W Charging Combo Type-A",
           "barkod": "6932554485337",
           "ocekivano": 10,
-          "skenirano": 0
+          "skenirano": 9
         },
         {
           "naziv": "Punjac Xiaomi 120W Charging Combo Type-A",
@@ -264,7 +264,7 @@
           "naziv": "TV box XIAOMI 3. gen",
           "barkod": "6941948704916",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Vanjska kamera XIAOMI CW100 dual",
@@ -282,7 +282,7 @@
           "naziv": "XIAOMI 67W HYPER CHARGE POWER ADAPTER (TYPE-A)",
           "barkod": "6932554423599",
           "ocekivano": 10,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     }
