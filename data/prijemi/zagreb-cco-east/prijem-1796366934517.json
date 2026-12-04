@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "",
   "datum": "2026-12-04",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-04T06:48:54.517Z",
-  "azurirano": "2026-12-04T07:34:43.646Z",
+  "azurirano": "2026-12-04T08:00:25.398Z",
   "dokumenti": [
     {
       "naziv": "MSI 7982-101",
@@ -710,5 +710,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-04T08:00:25.398Z"
 }
