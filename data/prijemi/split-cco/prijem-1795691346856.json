@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-04T07:14:15.751Z",
+  "azurirano": "2026-12-04T07:14:20.652Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -193,7 +193,7 @@
           "naziv": "ADAPTER PUTNI WORLD TO EUROPE 914",
           "barkod": "5018404009142",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "ANKER Prijenosna baterija 25.000, 165W, bijeli",
@@ -253,7 +253,7 @@
           "naziv": "CELLULARLINE KABEL TYPE-C 300 CM",
           "barkod": "8018080295751",
           "ocekivano": 7,
-          "skenirano": 2
+          "skenirano": 3
         },
         {
           "naziv": "CELLULARLINE KP USB-C I KABEL C-C 45W",
