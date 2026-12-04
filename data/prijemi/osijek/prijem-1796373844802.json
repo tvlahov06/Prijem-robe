@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T08:44:04.802Z",
-  "azurirano": "2026-12-04T14:14:44.472Z",
+  "azurirano": "2026-12-04T14:14:55.799Z",
   "dokumenti": [
     {
       "naziv": "MSI 7936-101",
@@ -318,83 +318,6 @@
           "barkod": "1200130026294",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 7979-101",
-      "stavke": [
-        {
-          "naziv": "Mis LOGITECH MX Master 4 grafit",
-          "barkod": "5099206133082",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Tipkovnica + mis Logitech MK120, zicana, crna",
-          "barkod": "5099206020573",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Tipkovnica Logitech MX Keys S, bezicna, siva",
-          "barkod": "5099206112100",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "volan LOGITECH G923 Trueforce, PC/PS4/PS5, USB, crna boja , Sim Racing volan",
-          "barkod": "5099206082793",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Mis Logitech G502 HERO, LIGHTSYNC RGB, zicani, crni",
-          "barkod": "5099206080263",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Podloga za mis Logitech Studio, crna",
-          "barkod": "5099206099470",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Mis Logitech M650, crni",
-          "barkod": "5099206097223",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Zvucnici Logitech Z207, 2.0, crni",
-          "barkod": "5099206075023",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Volan Logitech G923 Driving force + Shifter Logitech Driving Force",
-          "barkod": "5099206124745",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Mis Logitech M190, crni",
-          "barkod": "5099206091825",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Mis Logitech G102 LIGHTSYNC RGB, zicani, crni",
-          "barkod": "5099206089235",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Mis Logitech G305 LIGHTSPEED, crni",
-          "barkod": "5099206077829",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
