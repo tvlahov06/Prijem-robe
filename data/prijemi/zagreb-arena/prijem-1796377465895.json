@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T09:44:25.895Z",
-  "azurirano": "2026-12-04T10:04:47.631Z",
+  "azurirano": "2026-12-04T10:04:53.314Z",
   "dokumenti": [
     {
       "naziv": "Logista",
@@ -140,7 +140,7 @@
           "naziv": "Intellinet UTP Cat7, Cat6A,CU,S/FTP, LSOH, 3m,sivi",
           "barkod": "766623740869",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Kabel INTELLINET 740616, Mrezni, Patch, CAT7/CAT6a , RJ45, 0.5, Sivi",
@@ -158,7 +158,7 @@
           "naziv": "Kabel INTELLINET 740920, Mrezni, Patch, CAT7/CAT6a , RJ45 (M), 5m, Sivi",
           "barkod": "766623740920",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Kabel MANHATTAN HDMI 4K@60Hz Certified Premium High Speed with Ethernet, 3m",
