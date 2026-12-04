@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T08:44:04.802Z",
-  "azurirano": "2026-12-04T09:26:14.797Z",
+  "azurirano": "2026-12-04T09:27:10.292Z",
   "dokumenti": [
     {
       "naziv": "MSI 7935-101",
@@ -199,7 +199,7 @@
           "naziv": "Pegla za kosu Remington S8930E51 AIRviveTM",
           "barkod": "5038061174670",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pegla za kosu + uvijac Remington 2u1 S6606",
@@ -253,7 +253,7 @@
           "naziv": "Pegla za kosu Remington S5901 Coconut",
           "barkod": "5038061112917",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Susilo za kosu Remington D5901 Coconut",
@@ -271,7 +271,7 @@
           "naziv": "Pegla za kosu Remington S6077 ONE straight & curl styler",
           "barkod": "5038061152173",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
