@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T11:35:31.569Z",
-  "azurirano": "2026-12-04T13:02:07.730Z",
+  "azurirano": "2026-12-04T13:02:21.939Z",
   "dokumenti": [
     {
       "naziv": "MSI 7986-101",
@@ -341,7 +341,7 @@
           "naziv": "H-100 TV nosac BOF TVM H-100",
           "barkod": "2010030072609",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Radio budilica LENCO CR-18, 1.8incha LED zaslon",
