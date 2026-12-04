@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T08:44:04.802Z",
-  "azurirano": "2026-12-04T13:55:42.577Z",
+  "azurirano": "2026-12-04T13:55:52.046Z",
   "dokumenti": [
     {
       "naziv": "MSI 7935-101",
@@ -670,7 +670,7 @@
           "naziv": "Canon tinta",
           "barkod": "4549292144628",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mis HyperX Pulsefire Haste 2 black",
