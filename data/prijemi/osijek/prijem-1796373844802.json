@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T08:44:04.802Z",
-  "azurirano": "2026-12-04T14:13:08.186Z",
+  "azurirano": "2026-12-04T14:13:40.288Z",
   "dokumenti": [
     {
       "naziv": "MSI 7936-101",
@@ -318,83 +318,6 @@
           "barkod": "1200130026294",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 7959-101",
-      "stavke": [
-        {
-          "naziv": "Uncharted Collection HITS PS4 B37",
-          "barkod": "711719710516",
-          "ocekivano": 6,
-          "skenirano": 6
-        },
-        {
-          "naziv": "PS5 DualSense Charging Station",
-          "barkod": "711719374107",
-          "ocekivano": 10,
-          "skenirano": 10
-        },
-        {
-          "naziv": "Marvel's Spider-Man: Miles Morales PS5 D31",
-          "barkod": "711719836025",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Sackboy A Big Adventure! PS5 B36",
-          "barkod": "711719824121",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "PS5 Disc Drive (Slim D chassis)",
-          "barkod": "711719580584",
-          "ocekivano": 10,
-          "skenirano": 10
-        },
-        {
-          "naziv": "Bigben Tempered zastitno staklo za PS Portal GLASS",
-          "barkod": "3665962024661",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Lego Horizon Adventures PS5",
-          "barkod": "711719584506",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Marvel's Wolverine PS5",
-          "barkod": "711719073222",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Paladone Fortnite salica s termo efektom",
-          "barkod": "5056577756647",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Paladone Minecraft Cat GloBuddies svjetiljka",
-          "barkod": "5056577776164",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Paladone Minecraft Creeper dekica i jastuk",
-          "barkod": "5056577740226",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Paladone Minecraft Jack O Lantern Pumpkin svjetiljka",
-          "barkod": "5056577779424",
-          "ocekivano": 2,
-          "skenirano": 2
         }
       ]
     },
