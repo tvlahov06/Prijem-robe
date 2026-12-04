@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T06:48:54.517Z",
-  "azurirano": "2026-12-04T07:31:42.690Z",
+  "azurirano": "2026-12-04T07:31:49.418Z",
   "dokumenti": [
     {
       "naziv": "MSI 7982-101",
@@ -676,7 +676,7 @@
           "naziv": "Mis MS NEMESIS T-105WBC",
           "barkod": "3856032100686",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Adapter za napajanje LENOVO USB-C 100W AC Adapter EU",
