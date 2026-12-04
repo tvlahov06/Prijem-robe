@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T08:44:04.802Z",
-  "azurirano": "2026-12-04T14:13:49.727Z",
+  "azurirano": "2026-12-04T14:14:44.472Z",
   "dokumenti": [
     {
       "naziv": "MSI 7936-101",
@@ -318,35 +318,6 @@
           "barkod": "1200130026294",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 7965-101",
-      "stavke": [
-        {
-          "naziv": "Grijalica konvektorska ELIT Con-09S",
-          "barkod": "3871250006572",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Kalorifer ELIT CAL-06",
-          "barkod": "3871250004219",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Prociscivac zraka Dreame AP10",
-          "barkod": "6978515256806",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Prociscivac zraka Bosch Air 4000",
-          "barkod": "4062321594749",
-          "ocekivano": 2,
-          "skenirano": 2
         }
       ]
     },
