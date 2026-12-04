@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-04T07:14:00.981Z",
+  "azurirano": "2026-12-04T07:14:06.456Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -247,7 +247,7 @@
           "naziv": "CELLULARLINE KABEL TYPE C TO C 300 CM",
           "barkod": "8018080373664",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE KABEL TYPE-C 300 CM",
@@ -289,7 +289,7 @@
           "naziv": "CELLULARLINE PODATKOVNI KABEL TYPE-C TO MFI 120 CM",
           "barkod": "8018080347849",
           "ocekivano": 4,
-          "skenirano": 2
+          "skenirano": 4
         },
         {
           "naziv": "CELLULARLINE PRIJENOSNA BATERIJA THUNDER 10.000 BLACK",
