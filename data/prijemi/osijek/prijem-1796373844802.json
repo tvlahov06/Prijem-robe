@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T08:44:04.802Z",
-  "azurirano": "2026-12-04T13:58:16.505Z",
+  "azurirano": "2026-12-04T13:58:28.193Z",
   "dokumenti": [
     {
       "naziv": "MSI 7935-101",
@@ -376,7 +376,7 @@
           "naziv": "USB STICK Kingston DataTraveler Exodia M 64GB, USB3.2",
           "barkod": "740617326260",
           "ocekivano": 10,
-          "skenirano": 0
+          "skenirano": 10
         },
         {
           "naziv": "WHITE SHARK GK-2022 Shinobi, bijela, mehanicka HR Blue Switch | Gaming tipkovnica",
@@ -442,7 +442,7 @@
           "naziv": "Podloga za mis White Shark ESL-MP7 ASHIKAGA L 45x40x0,3cm",
           "barkod": "0736373269767",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 3
         },
         {
           "naziv": "Memorijska kartica ADATA microSDXC, Class10, L10A1-RA1 100/25MBs, 128GB",
@@ -520,7 +520,7 @@
           "naziv": "Podloga za mis HyperX Pulsefire XL HMPM1-XL",
           "barkod": "196188567333",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Eksterni disk Seagate Expansion Portable 2TB",
@@ -550,7 +550,7 @@
           "naziv": "Podloga za mis White Shark PL 45x40x0,3cm SHIKORO L",
           "barkod": "0736373269743",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TP-Link Bluetooth adapter 5.0 UB500",
