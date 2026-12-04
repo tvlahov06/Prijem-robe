@@ -5,7 +5,7 @@
   "datum": "2026-12-04",
   "status": "aktivan",
   "kreirano": "2026-12-04T18:37:35.968Z",
-  "azurirano": "2026-12-04T18:53:56.467Z",
+  "azurirano": "2026-12-04T18:54:11.095Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261204193805",
@@ -200,7 +200,7 @@
           "naziv": "Kabel INTELLINET 740920, Mrezni, Patch, CAT7/CAT6a , RJ45 (M), 5m, Sivi",
           "barkod": "766623740920",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Kabel MANHATTAN HDMI 4K@30Hz High Speed with Ethernet, 2m",
@@ -266,7 +266,7 @@
           "naziv": "Postolje za hladenje racunala Trust Cyclone do 16\"",
           "barkod": "8713439178661",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Prijenosna baterija ANKER MagGo, Slim, 10000 mAh, 15W, Wireless, Qi2, crna",
@@ -308,13 +308,13 @@
           "naziv": "Slusalice TRUST GXT499 FORTA , Gaming, Bezicne, PS5, Black",
           "barkod": "8713439259773",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Slusalice TRUST GXT499 FORTA , Gaming, Bezicne, PS5, White",
           "barkod": "8713439259780",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "TRUST GM GAMEPAD WLESS MUTA GXT542",
