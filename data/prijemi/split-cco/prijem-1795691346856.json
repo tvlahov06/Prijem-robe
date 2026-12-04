@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "zavrsen",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-04T09:03:00.122Z",
+  "azurirano": "2026-12-04T09:03:02.822Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -188,53 +188,6 @@
           "barkod": "8590669325528",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "Mobis1",
-      "stavke": [
-        {
-          "naziv": "Ovlazivac zraka XIAOMI Humidifier 2",
-          "barkod": "6934177783982",
-          "ocekivano": 6,
-          "skenirano": 6
-        },
-        {
-          "naziv": "Ovlazivac zraka XIAOMI Mijia Smart Evaporative Humidifier Pro EU",
-          "barkod": "6932554439644",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Ovlazivac zraka Xiaomi Smart Humidifier 2 Lite EU",
-          "barkod": "6934177799785",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Prociscivac zraka XIAOMI Mijia Smart Air Purifier 6",
-          "barkod": "6932554469139",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Prociscivac zraka Xiaomi Smart Air Purifier 4 Compact",
-          "barkod": "6934177775345",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Prociscivac zraka Xiaomi Smart Air Purifier 4 Elite",
-          "barkod": "6934177793394",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Prociscivac zraka Xiaomi Smart Air Purifier 4 Lite",
-          "barkod": "6934177751158",
-          "ocekivano": 4,
-          "skenirano": 4
         }
       ]
     },
