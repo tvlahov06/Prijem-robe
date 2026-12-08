@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-04T09:33:16.828Z",
+  "azurirano": "2026-12-08T19:17:53.899Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -188,101 +188,6 @@
           "barkod": "8590669325528",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "Mobis4",
-      "stavke": [
-        {
-          "naziv": "Kabel Xiaomi 6A Type-A to Type-C",
-          "barkod": "6934177784262",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Pametna kamera XIAOMI C500",
-          "barkod": "6932554446871",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Pametna kamera XIAOMI C701",
-          "barkod": "6932554432454",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Power Bank Xiaomi Mi 20000 mAh, 18W Fast Charge, crni",
-          "barkod": "6934177716874",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Powerbank Xiaomi  212W  25000mAh USB-A x1, USB-C x2",
-          "barkod": "6932554418410",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Powerbank Xiaomi 20000 mAh 33W plavi",
-          "barkod": "6941812795651",
-          "ocekivano": 10,
-          "skenirano": 10
-        },
-        {
-          "naziv": "Punjac XIAOMI 100W Charging Combo Type-A",
-          "barkod": "6932554485337",
-          "ocekivano": 10,
-          "skenirano": 10
-        },
-        {
-          "naziv": "Punjac Xiaomi 120W Charging Combo Type-A",
-          "barkod": "6941812714638",
-          "ocekivano": 15,
-          "skenirano": 15
-        },
-        {
-          "naziv": "Punjac XIAOMI 67W type-a combo",
-          "barkod": "6941812714393",
-          "ocekivano": 10,
-          "skenirano": 10
-        },
-        {
-          "naziv": "Sigurnosna kamera Xiaomi C201",
-          "barkod": "6932554469870",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Sigurnosna kamera Xiaomi CW500 Dual vanjska",
-          "barkod": "6941812713006",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "TV box XIAOMI 3. gen",
-          "barkod": "6941948704916",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Vanjska kamera XIAOMI CW100 dual",
-          "barkod": "6932554428877",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Vanjska kamera XIAOMI CW300",
-          "barkod": "6941812767603",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "XIAOMI 67W HYPER CHARGE POWER ADAPTER (TYPE-A)",
-          "barkod": "6932554423599",
-          "ocekivano": 10,
-          "skenirano": 10
         }
       ]
     }
