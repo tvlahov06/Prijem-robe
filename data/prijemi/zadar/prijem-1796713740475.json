@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "aktivan",
   "kreirano": "2026-12-08T07:09:00.475Z",
-  "azurirano": "2026-12-08T10:01:55.967Z",
+  "azurirano": "2026-12-08T10:02:11.181Z",
   "dokumenti": [
     {
       "naziv": "MSI 7993-101",
@@ -1125,7 +1125,7 @@
           "naziv": "Ledomat Gorenje IMD 1200 W",
           "barkod": "3838782497315",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Blender Bosch MMB6172S VitaPower Serie 4",
