@@ -5,7 +5,7 @@
   "datum": "2026-12-07",
   "status": "aktivan",
   "kreirano": "2026-12-07T22:06:16.250Z",
-  "azurirano": "2026-12-08T06:52:11.468Z",
+  "azurirano": "2026-12-08T06:55:34.915Z",
   "dokumenti": [
     {
       "naziv": "MSI 8013-101",
@@ -285,7 +285,7 @@
           "naziv": "Televizor LG OLED55C61LA 2026, 139,7 cm (55\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
           "barkod": "8806096685792",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "TCL QLED TV 40\" 40S5L, Google TV",
@@ -303,7 +303,7 @@
           "naziv": "Televizor TCL 55P7L 2026, 55\", QLED, Google TV",
           "barkod": "5901292530242",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor HISENSE 32A5S 2026, 81,3 cm (32\"), Hi-QLED, FHD, Smart TV, VIDAA OS",
@@ -321,13 +321,13 @@
           "naziv": "Televizor LG 50QNED72B3B 2026, 127 cm (50\"), QNED, 4K AEU UHD, Smart TV, webOS",
           "barkod": "8806096733790",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TCL QLED TV 65\" 65P7L, Google TV",
           "barkod": "5901292530235",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
