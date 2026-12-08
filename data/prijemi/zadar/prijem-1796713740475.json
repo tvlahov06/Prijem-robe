@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "aktivan",
   "kreirano": "2026-12-08T07:09:00.475Z",
-  "azurirano": "2026-12-08T10:21:15.824Z",
+  "azurirano": "2026-12-08T10:21:31.193Z",
   "dokumenti": [
     {
       "naziv": "MSI 8047-101",
@@ -141,125 +141,6 @@
           "barkod": "4549292219470",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8059-101",
-      "stavke": [
-        {
-          "naziv": "Film za Fujifilm Instax Mini - 2 paketa",
-          "barkod": "4547410364866",
-          "ocekivano": 20,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Kabel Duracell 100W, 2m, USB-C",
-          "barkod": "5056889400085",
-          "ocekivano": 20,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Punjac Asus 65W USB Type-C GaN, 90XB09AN-BPW010",
-          "barkod": "4711387472804",
-          "ocekivano": 10,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Mobitel Samsung Galaxy A17 4GB/128GB dual SIM sivi",
-          "barkod": "8806097651079",
-          "ocekivano": 10,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Pametni sat HUAWEI Watch GT7 crni 46mm (Atum-B39F)",
-          "barkod": "6942711308607",
-          "ocekivano": 5,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Sat Samsung Galaxy Watch9 44mm srebrni",
-          "barkod": "8806099326777",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Mobitel Apple iPhone 18 Pro 256GB Burgundy",
-          "barkod": "195951415680",
-          "ocekivano": 3,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Pametni sat HUAWEI Watch GT7 Pro crni 46mm (Atum-B49F)",
-          "barkod": "6942711308645",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Mobitel Apple iPhone 17 Pro 256GB Deep Blue",
-          "barkod": "195950627596",
-          "ocekivano": 3,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Apple Watch SE3 v2 GPS 40mm Starlight Aluminium Case with Sand Sport Band - S/M",
-          "barkod": "195951258577",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Dron DJI Neo Fly More Combo",
-          "barkod": "6941565988294",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Apple 60W USB-C Charge Cable (1m)",
-          "barkod": "195949371905",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Tablet Apple 11\" iPad (A16) Wi-Fi 128GB - Pink",
-          "barkod": "195950086867",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Tablet Apple 11\" iPad (A16) Wi-Fi 128GB - Silver",
-          "barkod": "195950086171",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Mobitel Samsung Galaxy A37 5G 6GB/128GB dual SIM sivi",
-          "barkod": "8806099035259",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Apple Watch SE3 v2 GPS 40mm Midnight Aluminium Case with Navy Blue Sport Band - M/L",
-          "barkod": "195951259208",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Apple AirTag (2. generacije), pakiranje 1 kom",
-          "barkod": "195950667363",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Dodatni PeakForm remen za Samsung Galaxy Watch Ultra2 sivi",
-          "barkod": "8806099288167",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Dodatni Marine remen za Samsung Galaxy Watch Ultra2 maslinasto zeleni",
-          "barkod": "8806099287863",
-          "ocekivano": 1,
-          "skenirano": 0
         }
       ]
     }
