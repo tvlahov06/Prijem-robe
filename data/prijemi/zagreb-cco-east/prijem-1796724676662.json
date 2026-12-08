@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "aktivan",
   "kreirano": "2026-12-08T10:11:16.662Z",
-  "azurirano": "2026-12-08T12:37:36.890Z",
+  "azurirano": "2026-12-08T12:37:56.141Z",
   "dokumenti": [
     {
       "naziv": "MSI 8024-101",
@@ -447,13 +447,13 @@
           "naziv": "Kuhalo za vodu Gorenje K15DWW",
           "barkod": "3838782473739",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Kuhalo za vodu Gorenje K15DWBK",
           "barkod": "3838782483240",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Sokovnik Hurom H320N mat zeleni",
