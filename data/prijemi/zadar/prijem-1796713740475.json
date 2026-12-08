@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "aktivan",
   "kreirano": "2026-12-08T07:09:00.475Z",
-  "azurirano": "2026-12-08T09:49:46.367Z",
+  "azurirano": "2026-12-08T09:49:48.113Z",
   "dokumenti": [
     {
       "naziv": "MSI 7993-101",
@@ -69,6 +69,83 @@
           "barkod": "711719023074",
           "ocekivano": 4,
           "skenirano": 4
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 7994-101",
+      "stavke": [
+        {
+          "naziv": "Slusalice bluetooth potpuno bezicne JBL TUNE FLEX 2 crne",
+          "barkod": "1200130016233",
+          "ocekivano": 5,
+          "skenirano": 5
+        },
+        {
+          "naziv": "Slusalice bluetooth bezicne JBL TUNE 780NC crne",
+          "barkod": "1200130030482",
+          "ocekivano": 5,
+          "skenirano": 5
+        },
+        {
+          "naziv": "Slusalice Razer Kraken Kitty V2 crne, USB 0-R3M1",
+          "barkod": "8887910060254",
+          "ocekivano": 3,
+          "skenirano": 3
+        },
+        {
+          "naziv": "Razer Barracuda gaming bezicne slusalice, crne 0-R3M1",
+          "barkod": "8886419378860",
+          "ocekivano": 3,
+          "skenirano": 3
+        },
+        {
+          "naziv": "HP HyperX Cloud III S Wireless Headset Black",
+          "barkod": "198415435590",
+          "ocekivano": 2,
+          "skenirano": 2
+        },
+        {
+          "naziv": "DENON DP29F, crna boja",
+          "barkod": "4988001514985",
+          "ocekivano": 2,
+          "skenirano": 2
+        },
+        {
+          "naziv": "RIG 300 PRO HS gaming slusalice crne",
+          "barkod": "3665962009231",
+          "ocekivano": 3,
+          "skenirano": 3
+        },
+        {
+          "naziv": "Soundbar Hisense HS3100",
+          "barkod": "6942351409085",
+          "ocekivano": 1,
+          "skenirano": 1
+        },
+        {
+          "naziv": "Kovceg za vinilne ploce Lenco",
+          "barkod": "8711902065258",
+          "ocekivano": 1,
+          "skenirano": 1
+        },
+        {
+          "naziv": "Hisense Soundbar AX3120Q",
+          "barkod": "6942351423432",
+          "ocekivano": 1,
+          "skenirano": 1
+        },
+        {
+          "naziv": "Gramofon LENCO TT-110, sa zvucnicima, bluetooth, retro, plavi",
+          "barkod": "8711902044895",
+          "ocekivano": 1,
+          "skenirano": 1
+        },
+        {
+          "naziv": "Slusalice Huawei Freeclip 2 crne",
+          "barkod": "6942103169434",
+          "ocekivano": 1,
+          "skenirano": 1
         }
       ]
     },
@@ -572,7 +649,7 @@
           "naziv": "Brijaci aparat Philips OneBlade Pro QP6552/15 Face & Body",
           "barkod": "8720689027199",
           "ocekivano": 8,
-          "skenirano": 0
+          "skenirano": 8
         },
         {
           "naziv": "Brijaci aparat Philips OneBlade Pro QP6652/61 Face & Body",
@@ -1405,7 +1482,7 @@
           "naziv": "Usisavac stapni Dyson V10 Cyclone + low-reach adaptor",
           "barkod": "5025155137642",
           "ocekivano": 6,
-          "skenirano": 3
+          "skenirano": 4
         },
         {
           "naziv": "Dyson ventilator, grije i hladi, Hot + Cool HF1",
