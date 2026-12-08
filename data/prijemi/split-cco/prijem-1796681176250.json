@@ -5,7 +5,7 @@
   "datum": "2026-12-07",
   "status": "aktivan",
   "kreirano": "2026-12-07T22:06:16.250Z",
-  "azurirano": "2026-12-08T12:00:13.786Z",
+  "azurirano": "2026-12-08T12:00:18.781Z",
   "dokumenti": [
     {
       "naziv": "MSI 8022-101",
@@ -368,77 +368,6 @@
           "barkod": "8720389034503",
           "ocekivano": 2,
           "skenirano": 2
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8040-101",
-      "stavke": [
-        {
-          "naziv": "Laptop HP 200 G2a 16 E6KW4ET, 40.6cm (16\") WUXGA, AMD Ryzen 5 216, 16 GB RAM, 512 GB SSD, AMD Radeon",
-          "barkod": "885981663426",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Laptop ASUS Vivobook Go 15 E1504FA-BQA5337W, 39.6cm F90 (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 512 GB",
-          "barkod": "4711636496544",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop LENOVO IdeaPad Slim 3, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 512 GB SSD, AMD",
-          "barkod": "2010033340668",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop LENOVO IdeaPad Slim 3, 82XQ01CUSC, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 1 TB",
-          "barkod": "199274826765",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 15 NX.JXTEX.002, 39.6 cm (15.6\") IPS Full HD, AMD Ryzen 3 5400U, 8 GB RAM, 256 GB SSD,",
-          "barkod": "4711474955425",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 14 NX.DPREX.003, 35.6 cm (14.0\") IPS WUXGA, AMD Ryzen 3 5400U, 8GB RAM,",
-          "barkod": "4711721083550",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Monitor 27\" ACER PREDATOR XB273U X2, UM.HX3EE.219, IPS 2K/WQHD, 210Hz, 0.5ms, AMD FreeSync Premium,",
-          "barkod": "4711474917980",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop LENOVO IdeaPad Slim 3, 82XM01ACSC, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 16 GB RAM, 512",
-          "barkod": "199276322814",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Laptop ASUS Zenbook 14 UX3480QA-U1102W, 35.6 cm A60 (14.0\") OLED WUXGA 60Hz, Snapdragon X X1-26-100, 16",
-          "barkod": "4711636707398",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Laptop ACER Nitro V15, NH.QZ7EX.01K, 15.6\" IPS Full HD",
-          "barkod": "4711721390467",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Laptop LENOVO LOQ, 83TN0069SC, 38.9cm (15.3\") IPS WUXGA, AMD Ryzen 7 250, 16 GB RAM, 512 GB SSD,",
-          "barkod": "199276323002",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
