@@ -5,7 +5,7 @@
   "datum": "2026-12-07",
   "status": "aktivan",
   "kreirano": "2026-12-07T22:06:16.250Z",
-  "azurirano": "2026-12-08T11:59:44.795Z",
+  "azurirano": "2026-12-08T11:59:47.786Z",
   "dokumenti": [
     {
       "naziv": "MSI 8022-101",
@@ -135,107 +135,6 @@
           "barkod": "8806099013479",
           "ocekivano": 2,
           "skenirano": 2
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8031-101",
-      "stavke": [
-        {
-          "naziv": "TV LG 43NU850B3LA 109.2cm (43\"), LED, 4K UHD Smart AEU TV, webOS",
-          "barkod": "8806096714867",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Televizor HISENSE 43A6S 2026, 109,2 cm (43\"), DLED, 4K UHD, Smart TV, VIDAA OS",
-          "barkod": "6942351430102",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "TV PHILIPS 32PHS5500, 81.3cm (32\"), LED, HD",
-          "barkod": "8718863048160",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "TCL QLED TV 43\" 43P7L, Google TV",
-          "barkod": "5901292530266",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor SAMSUNG UE55M72HAUXXH 2026, 139 cm (55\"), XH Mini LED, 4K Ultra HD, Smart TV, Tizen OS",
-          "barkod": "8806097963745",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Philips 32PHS6050/12 TV, 2K LED TV",
-          "barkod": "8718863048177",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor TCL 32S5L 2026, 32\", QLED, Google TV",
-          "barkod": "5901292530389",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor HISENSE 43E7S 2026, 109,2 cm (43\"), Hi-QLED, 4K UHD, Smart TV, VIDAA OS",
-          "barkod": "6942351430973",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor LG OLED55C61LA 2026, 139,7 cm (55\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
-          "barkod": "8806096685792",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "TCL QLED TV 40\" 40S5L, Google TV",
-          "barkod": "5901292530372",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor SAMSUNG UE55M70HAUXXH 2026, 139 cm (55\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
-          "barkod": "8806097977674",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor TCL 55P7L 2026, 55\", QLED, Google TV",
-          "barkod": "5901292530242",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Televizor HISENSE 32A5S 2026, 81,3 cm (32\"), Hi-QLED, FHD, Smart TV, VIDAA OS",
-          "barkod": "6942351429441",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Televizor HISENSE 32A4S 2026, 81,3 cm (32\"), DLED, HD, Smart TV, VIDAA OS",
-          "barkod": "6942351429205",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Televizor LG 50QNED72B3B 2026, 127 cm (50\"), QNED, 4K AEU UHD, Smart TV, webOS",
-          "barkod": "8806096733790",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "TCL QLED TV 65\" 65P7L, Google TV",
-          "barkod": "5901292530235",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
