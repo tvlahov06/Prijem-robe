@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "aktivan",
   "kreirano": "2026-12-08T10:11:16.662Z",
-  "azurirano": "2026-12-08T12:40:34.074Z",
+  "azurirano": "2026-12-08T12:40:46.208Z",
   "dokumenti": [
     {
       "naziv": "MSI 8024-101",
@@ -524,7 +524,7 @@
           "naziv": "Slusalice bezicne JBL TUNE 680NC crne",
           "barkod": "1200130030444",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Slusalice Sony bezicne s funkcijom blokade buke 7 WH-CH720N/L",
@@ -542,7 +542,7 @@
           "naziv": "Slusalice JBL Live 780NC crne LK",
           "barkod": "1200130033469",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
