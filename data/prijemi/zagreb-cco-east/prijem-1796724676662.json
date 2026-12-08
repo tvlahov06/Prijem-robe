@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "Roba [MSI 8024 -> MSI 8056]",
   "datum": "2026-12-08",
-  "status": "zavrsen",
+  "status": "aktivan",
   "kreirano": "2026-12-08T10:11:16.662Z",
-  "azurirano": "2026-12-08T12:58:22.635Z",
+  "azurirano": "2026-12-08T12:58:32.432Z",
   "dokumenti": [
     {
       "naziv": "MSI 8024-101",
@@ -867,6 +867,5 @@
         }
       ]
     }
-  ],
-  "zavrseno": "2026-12-08T12:58:22.635Z"
+  ]
 }
