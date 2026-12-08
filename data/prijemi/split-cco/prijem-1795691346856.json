@@ -5,7 +5,7 @@
   "datum": "2026-12-03",
   "status": "aktivan",
   "kreirano": "2026-12-03T00:07:07.211Z",
-  "azurirano": "2026-12-08T19:17:53.899Z",
+  "azurirano": "2026-12-08T19:17:57.169Z",
   "dokumenti": [
     {
       "naziv": "Microline 10889",
@@ -169,23 +169,6 @@
         {
           "naziv": "Pametna vanjska sigurnosna kamera Tapo C545D (3K)",
           "barkod": "8885020629255",
-          "ocekivano": 1,
-          "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "Logista2",
-      "stavke": [
-        {
-          "naziv": "Ovlazivac zraka SENCOR SHF 2080WH",
-          "barkod": "8590669308415",
-          "ocekivano": 4,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Prociscivac i odvlazivac zraka SENCOR SDH 1210WH",
-          "barkod": "8590669325528",
           "ocekivano": 1,
           "skenirano": 0
         }
