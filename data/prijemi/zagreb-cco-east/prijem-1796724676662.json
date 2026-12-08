@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "aktivan",
   "kreirano": "2026-12-08T10:11:16.662Z",
-  "azurirano": "2026-12-08T12:36:59.289Z",
+  "azurirano": "2026-12-08T12:37:07.304Z",
   "dokumenti": [
     {
       "naziv": "MSI 8024-101",
@@ -309,7 +309,7 @@
           "naziv": "Usisavac stapni Gorenje SVC296449NMBL",
           "barkod": "3838783075871",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac robot Roborock Qrevo Edge 2 Pro",
