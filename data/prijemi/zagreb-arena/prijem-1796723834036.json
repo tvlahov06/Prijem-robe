@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "aktivan",
   "kreirano": "2026-12-08T09:57:14.036Z",
-  "azurirano": "2026-12-08T12:06:02.647Z",
+  "azurirano": "2026-12-08T12:06:09.714Z",
   "dokumenti": [
     {
       "naziv": "MSI 8011-101",
@@ -90,7 +90,7 @@
           "naziv": "Televizor SAMSUNG UE55M72HAUXXH 2026, 139 cm (55\"), XH Mini LED, 4K Ultra HD, Smart TV, Tizen OS",
           "barkod": "8806097963745",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Televizor SAMSUNG UE55M80HAUXXH 2026, 139 cm (55\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
@@ -138,13 +138,13 @@
           "naziv": "TV TCL 65C6K 164cm (65\") QD-Mini LED Google TV",
           "barkod": "5901292525798",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TCL QLED TV 65\" 65P7L, Google TV",
           "barkod": "5901292530235",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor HISENSE 32A5S 2026, 81,3 cm (32\"), Hi-QLED, FHD, Smart TV, VIDAA OS",
@@ -168,7 +168,7 @@
           "naziv": "Televizor SAMSUNG QE65S85HAEXXH 2026, 164 cm (65\"), H OLED, 4K UHD, Smart TV, Tizen OS",
           "barkod": "8806097963646",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor SAMSUNG QE55QN80HAUXXH 2026, 139 cm XXH (55\"), Neo QLED, 4K UHD, Smart TV, Tizen OS",
