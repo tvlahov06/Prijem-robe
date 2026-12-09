@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T14:47:12.014Z",
+  "azurirano": "2026-12-09T14:47:40.736Z",
   "dokumenti": [
     {
       "naziv": "MSI 8054-101",
@@ -716,7 +716,7 @@
           "naziv": "Usisavac stapni Dyson V15s Detect Submarine",
           "barkod": "5025155136218",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "usisavac Dyson V8 Cyclone + Furniture Cleaning Kit",
