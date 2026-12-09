@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T17:26:29.279Z",
+  "azurirano": "2026-12-09T17:26:43.873Z",
   "dokumenti": [
     {
       "naziv": "MSI 8092-101",
@@ -21,59 +21,6 @@
           "barkod": "2010033361700",
           "ocekivano": 3,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8114-101",
-      "stavke": [
-        {
-          "naziv": "Laptop HP 200 G2a 16 E6KW4ET, 40.6cm (16\") WUXGA, AMD Ryzen 5 216, 16 GB RAM, 512 GB SSD, AMD Radeon",
-          "barkod": "885981663426",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 15, NX.DTJEX.003, 39.6cm (15.6\") IPS Full HD, Intel Core Ultra 5 115U, 16 GB RAM, 1 TB",
-          "barkod": "4711474971869",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop ASUS Vivobook Go 15 E1504FA-BQA5337W, 39.6cm F90 (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 512 GB",
-          "barkod": "4711636496544",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop LENOVO IdeaPad Slim 3, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 512 GB SSD, AMD",
-          "barkod": "2010033340668",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Laptop LENOVO ThinkBook 16 G8, 21SK00FQSC, 40.6cm (16\") IPS WUXGA, Intel Core Ultra 5 135H, 16 GB RAM,",
-          "barkod": "199274052522",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Laptop HP 250R G9 B3AG3AT, 39.6cm (15.6\") Full HD, Intel Core 7 150U, 16 GB RAM, 512 GB SSD, Intel",
-          "barkod": "199642488922",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Monitor 27\" ACER Nitro XF270U P1, UM.HX0EE.114, IPS 2K/WQHD, 144Hz, 1ms, AMD FreeSync, DisplayPort, 2x",
-          "barkod": "4711721097700",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Monitor 23.8\" LENOVO ThinkVision S24-4e, 64B5KAT1EU, IPS Full HD, 100Hz, 4ms, VGA, HDMI",
-          "barkod": "0198156628701",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
