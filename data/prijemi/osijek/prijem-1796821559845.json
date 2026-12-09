@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T13:14:07.573Z",
+  "azurirano": "2026-12-09T13:14:46.894Z",
   "dokumenti": [
     {
       "naziv": "MSI 8054-101",
@@ -85,7 +85,7 @@
           "naziv": "Usisavac Philips XD8152/12",
           "barkod": "8720389037955",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac Rowenta RO4B63EA",
@@ -235,7 +235,7 @@
           "naziv": "Friteza na vruci zrak Philips NA462/70 Airfryer vertikalni",
           "barkod": "8720389072239",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Friteza na vruci zrak Ninja AS101EUCY Crispi Pro 7u1 Cyber Space",
