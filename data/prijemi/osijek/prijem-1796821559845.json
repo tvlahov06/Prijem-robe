@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T17:24:45.065Z",
+  "azurirano": "2026-12-09T17:25:00.261Z",
   "dokumenti": [
     {
       "naziv": "MSI 8092-101",
@@ -21,17 +21,6 @@
           "barkod": "2010033361700",
           "ocekivano": 3,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8095-101",
-      "stavke": [
-        {
-          "naziv": "Perilica rublja HISENSE WF3S9045BW1",
-          "barkod": "6901101834591",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
