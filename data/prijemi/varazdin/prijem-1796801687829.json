@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T07:34:47.829Z",
-  "azurirano": "2026-12-09T08:30:45.707Z",
+  "azurirano": "2026-12-09T08:30:53.304Z",
   "dokumenti": [
     {
       "naziv": "MSI 8088-101",
@@ -127,7 +127,7 @@
           "naziv": "Osvjezivac odjece Philips STH5020/20",
           "barkod": "8720389043772",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Friteza na vruci zrak Philips NA231/00 Airfryer",
@@ -199,7 +199,7 @@
           "naziv": "Kuhalo za vodu Gorenje K15DWBK",
           "barkod": "3838782483240",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Ledomat Gorenje IMD 1200 W",
