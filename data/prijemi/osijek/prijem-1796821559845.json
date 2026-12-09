@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T17:25:00.261Z",
+  "azurirano": "2026-12-09T17:25:19.808Z",
   "dokumenti": [
     {
       "naziv": "MSI 8092-101",
@@ -21,95 +21,6 @@
           "barkod": "2010033361700",
           "ocekivano": 3,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8096-101",
-      "stavke": [
-        {
-          "naziv": "Slusalice zicane JBL TUNE 310C USB-C bijela",
-          "barkod": "1200130011153",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Slusalice bezicne JBL VIBE FLEX 2 crna",
-          "barkod": "1200130015212",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Slusalice bezicne JBL WAVE FLEX 2 crna",
-          "barkod": "1200130015137",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Slusalice JBL TUNE 110E crne",
-          "barkod": "1200130022722",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Slusalice bluetooth JBL TUNE 730BT crne",
-          "barkod": "1200130029837",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice JBL TUNE 110E bijele",
-          "barkod": "1200130022739",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice bluetooth bezicne JBL TUNE 780NC crne",
-          "barkod": "1200130030482",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Mikrofon JBL Easy Sing Mics ICS",
-          "barkod": "1200130032752",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice zicane JBL TUNE 530C USB-C bijele",
-          "barkod": "1200130030062",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Slusalice JBL TUNE 530C USB-C bez",
-          "barkod": "1200130030086",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Slusalice JBL TUNE 530C USB-C plave",
-          "barkod": "1200130030079",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Slusalice bezicne JBL TUNE 235 crne",
-          "barkod": "1200130025969",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL FLIP 7 plavi",
-          "barkod": "1200130019289",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL PARTYBOX 720 crni 20EU",
-          "barkod": "1200130025822",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
