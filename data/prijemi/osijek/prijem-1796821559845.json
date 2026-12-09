@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T14:18:51.225Z",
+  "azurirano": "2026-12-09T14:18:59.308Z",
   "dokumenti": [
     {
       "naziv": "MSI 8054-101",
@@ -1408,7 +1408,7 @@
           "naziv": "Slusalice bezicne SHOKZ Openrun Pro 2 sive",
           "barkod": "0810092678922",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Soundbar Sony",
@@ -1420,7 +1420,7 @@
           "naziv": "Radio budilica LENCO CR-28BK, FM/AM, crna",
           "barkod": "8711902090618",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     }
