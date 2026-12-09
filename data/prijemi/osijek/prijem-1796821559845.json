@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T14:40:01.577Z",
+  "azurirano": "2026-12-09T14:40:06.969Z",
   "dokumenti": [
     {
       "naziv": "MSI 8054-101",
@@ -645,7 +645,7 @@
           "naziv": "Mis Logitech M196, rozi",
           "barkod": "5099206128316",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mis Logitech M650 L, crni",
@@ -693,7 +693,7 @@
           "naziv": "Mis Logitech M240 Silent Blueooth, grafit",
           "barkod": "5099206111998",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Tipkovnica + mis Logitech MK235, bezicna, siva",
