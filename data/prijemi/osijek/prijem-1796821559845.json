@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T13:50:13.957Z",
+  "azurirano": "2026-12-09T13:50:23.546Z",
   "dokumenti": [
     {
       "naziv": "MSI 8054-101",
@@ -109,7 +109,7 @@
           "naziv": "Usisavac Rowenta RH1833E0 X-Force 8.80",
           "barkod": "3221616176485",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac robot Roborock Qrevo Edge 2 Pro",
