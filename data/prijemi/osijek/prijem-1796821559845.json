@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T13:16:05.755Z",
+  "azurirano": "2026-12-09T13:16:20.310Z",
   "dokumenti": [
     {
       "naziv": "MSI 8054-101",
@@ -139,7 +139,7 @@
           "naziv": "Aparat za kavu Philips EP2331/10 espresso",
           "barkod": "8720389030307",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Aparat za kavu Philips EP8757/12 espresso, Cafe Aromis",
@@ -151,7 +151,7 @@
           "naziv": "Aparat za kavu Philips EP5549/70 espresso",
           "barkod": "8720389032271",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Aparat za kavu DeLonghi ECAM 290.61.B Magnifica Evo",
