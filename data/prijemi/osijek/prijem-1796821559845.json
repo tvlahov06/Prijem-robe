@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T17:24:15.885Z",
+  "azurirano": "2026-12-09T17:24:28.853Z",
   "dokumenti": [
     {
       "naziv": "MSI 8092-101",
@@ -21,17 +21,6 @@
           "barkod": "2010033361700",
           "ocekivano": 3,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8093-101",
-      "stavke": [
-        {
-          "naziv": "Soundbar Samsung",
-          "barkod": "8806097091905",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
