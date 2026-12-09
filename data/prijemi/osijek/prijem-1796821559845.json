@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T13:57:04.324Z",
+  "azurirano": "2026-12-09T14:02:03.096Z",
   "dokumenti": [
     {
       "naziv": "MSI 8054-101",
@@ -14,7 +14,7 @@
           "naziv": "TV PHILIPS 32PHS5500, 81.3cm (32\"), LED, HD",
           "barkod": "8718863048160",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TV LG 43NU850B3LA 109.2cm (43\"), LED, 4K UHD Smart AEU TV, webOS",
@@ -50,13 +50,13 @@
           "naziv": "Televizor SONY K55S25M2PB 2026, 139 cm (55\"), Bravia 2 EI II, 4K Google TV",
           "barkod": "4548736180345",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor LG OLED55C61LA 2026, 139,7 cm (55\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
           "barkod": "8806096685792",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor LG 55QNED72B3B 2026, 139,7 cm (55\"), QNED, AEU 4K UHD, Smart TV, webOS",
@@ -68,7 +68,7 @@
           "naziv": "Philips 32PHS6050/12 TV, 2K LED TV",
           "barkod": "8718863048177",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
