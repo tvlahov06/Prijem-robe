@@ -5,7 +5,7 @@
   "datum": "2026-12-09",
   "status": "aktivan",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T14:30:17.723Z",
+  "azurirano": "2026-12-09T14:30:37.118Z",
   "dokumenti": [
     {
       "naziv": "MSI 8054-101",
@@ -1010,7 +1010,7 @@
           "naziv": "Cetkica za zube Philips Sonicare HX7109/01 Sonicare Series 5300 DUO, Black & White",
           "barkod": "8720689021418",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Cetkica za zube Philips Sonicare HX7101/02 Sonicare Series 5300 Black",
@@ -1070,7 +1070,7 @@
           "naziv": "Sisac za kosu Philips HC5722/15",
           "barkod": "8720689057592",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 2
         }
       ]
     },
