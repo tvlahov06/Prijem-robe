@@ -3,9 +3,9 @@
   "poslovnica": "osijek",
   "naziv": "09.12.",
   "datum": "2026-12-09",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-09T13:05:59.845Z",
-  "azurirano": "2026-12-09T17:26:43.873Z",
+  "azurirano": "2026-12-09T17:27:21.562Z",
   "dokumenti": [
     {
       "naziv": "MSI 8092-101",
@@ -95,5 +95,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-09T17:27:21.562Z"
 }
