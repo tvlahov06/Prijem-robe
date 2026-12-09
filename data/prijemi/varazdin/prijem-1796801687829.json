@@ -3,9 +3,9 @@
   "poslovnica": "varazdin",
   "naziv": "ROBA 09.12.2026",
   "datum": "2026-12-09",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-09T07:34:47.829Z",
-  "azurirano": "2026-12-09T11:07:31.199Z",
+  "azurirano": "2026-12-09T11:08:05.217Z",
   "dokumenti": [
     {
       "naziv": "MSI 8088-101",
@@ -1388,5 +1388,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-09T11:08:05.217Z"
 }
