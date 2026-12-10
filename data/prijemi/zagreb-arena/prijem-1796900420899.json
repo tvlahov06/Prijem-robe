@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T11:20:47.722Z",
+  "azurirano": "2026-12-10T11:21:49.826Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -241,13 +241,13 @@
           "naziv": "Osvjezivac odjece Philips STH5020/40",
           "barkod": "8720389050084",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Osvjezivac odjece Philips STH5020/20",
           "barkod": "8720389043772",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 4
         },
         {
           "naziv": "Friteza na vruci zrak Philips NA462/70 Airfryer vertikalni",
