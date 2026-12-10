@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:01:39.248Z",
+  "azurirano": "2026-12-10T13:03:24.811Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -498,7 +498,7 @@
           "naziv": "Tipkovnica + mis Logitech MK540 Advanced, bezicna, siva",
           "barkod": "5099206077522",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mis Logitech G305 LIGHTSPEED, crni",
@@ -546,13 +546,13 @@
           "naziv": "Tipkovnica + mis Logitech MK270, bezicna, crna",
           "barkod": "5099206039384",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 4
         },
         {
           "naziv": "Tipkovnica + mis Logitech MK120, zicana, crna",
           "barkod": "5099206020573",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Mis Logitech Lift Vertical Ergonomic, graphite",
@@ -576,7 +576,7 @@
           "naziv": "Tipkovnica + mis Logitech MK235, bezicna, siva",
           "barkod": "5099206064485",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "HP DeskJet 2923 All-in-One (89F99B) Color Inkjet MF pisac - Print, Scan, Copy, Wi-Fi, USB, A4 - Instant Ink",
