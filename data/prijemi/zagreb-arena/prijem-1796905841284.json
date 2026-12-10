@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T12:30:41.284Z",
-  "azurirano": "2026-12-10T12:47:53.924Z",
+  "azurirano": "2026-12-10T12:48:04.300Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261210132857",
@@ -133,13 +133,13 @@
           "naziv": "Adapter Putni SKROSS, EU To UK, 1.500230C-E",
           "barkod": "7640326821236",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 5
         },
         {
           "naziv": "Adapter Putni SKROSS, World To Europe, 1.500211C-E",
           "barkod": "7640326820260",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 5
         },
         {
           "naziv": "CELLULARLINE KABEL C-C 100W DISPLAY 200 CM BLACK",
@@ -355,7 +355,7 @@
           "naziv": "Putni adapter Skross EU - SAD",
           "barkod": "7640166320050",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Slusalice SOUNDCORE TWS R60i NC Bluetooth Crne",
