@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:52:20.861Z",
+  "azurirano": "2026-12-10T13:52:31.947Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -864,7 +864,7 @@
           "naziv": "Apple AirPods 5 with Wireless Charging Case",
           "barkod": "195951378718",
           "ocekivano": 8,
-          "skenirano": 0
+          "skenirano": 8
         },
         {
           "naziv": "Apple AirPods Pro3 with MagSafe Case (USB-C)",
@@ -888,7 +888,7 @@
           "naziv": "Slusalice Huawei FreeBuds 7i Black",
           "barkod": "6942103164781",
           "ocekivano": 3,
-          "skenirano": 3
+          "skenirano": 4
         },
         {
           "naziv": "BLAUPUNKT FM PRIJENOSNI RADIO PR5BL, FM/MP3/USB/microSD",
