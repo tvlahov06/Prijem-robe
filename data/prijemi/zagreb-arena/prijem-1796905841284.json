@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T12:30:41.284Z",
-  "azurirano": "2026-12-10T12:38:40.720Z",
+  "azurirano": "2026-12-10T12:38:47.603Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261210132857",
@@ -55,7 +55,7 @@
           "naziv": "CELLULARLINE PODATKOVNI KABEL MFI 120 CM",
           "barkod": "8018080175466",
           "ocekivano": 8,
-          "skenirano": 0
+          "skenirano": 8
         },
         {
           "naziv": "CELLULARLINE KABEL MFI 200CM",
@@ -163,7 +163,7 @@
           "naziv": "CELLULARLINE KABEL TYPE C TO C 300 CM",
           "barkod": "8018080373664",
           "ocekivano": 4,
-          "skenirano": 2
+          "skenirano": 4
         },
         {
           "naziv": "CELLULARLINE KUCNI PUNJAC IPHONE USB-C I KABEL C TO LIGHTNING 20W",
