@@ -1,0 +1,837 @@
+{
+  "id": "prijem-1796905841284",
+  "poslovnica": "zagreb-arena",
+  "naziv": "Logista 10.12",
+  "datum": "2026-12-10",
+  "status": "aktivan",
+  "kreirano": "2026-12-10T12:30:41.284Z",
+  "azurirano": "2026-12-10T12:30:41.284Z",
+  "dokumenti": [
+    {
+      "naziv": "Narudžba_Control_Center_261210132857",
+      "stavke": [
+        {
+          "naziv": "Grijalica konvektorska SENCOR SCF 2101BK",
+          "barkod": "8590669269303",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Ovlazivac zraka SENCOR SHF 950WH",
+          "barkod": "8590669308392",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Ovlazivac zraka SENCOR SHF 7647WH",
+          "barkod": "8590669360048",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Grijalica konvektorska SENCOR SCF 4740WH",
+          "barkod": "8590669320677",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "Narudžba_Control_Center_261210133017",
+      "stavke": [
+        {
+          "naziv": "CELLULARLINE PODATKOVNI KABEL TYPE-C 120 CM",
+          "barkod": "8018080270413",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL TYPE C TO C 200 CM",
+          "barkod": "8018080373633",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PODATKOVNI KABEL MFI 120 CM",
+          "barkod": "8018080175466",
+          "ocekivano": 8,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL MFI 200CM",
+          "barkod": "8018080201912",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PODATKOVNI KABEL TYPE-C TO MFI 120 CM",
+          "barkod": "8018080347849",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PODATKOVNI KABEL TYPE C-C 120 CM",
+          "barkod": "8018080270420",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ACL SLUSALICE IPHONE MFI EAGLE",
+          "barkod": "8018080446030",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Punjac ANKER 511 CHARGER NANO 3, 30W: BIJELA-PUNJAC",
+          "barkod": "0194644103538",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE AUTO DRZAC DRZAC HANDY WING PRO",
+          "barkod": "8018080308338",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE DRZAC HANDY DRIVE",
+          "barkod": "8018080251238",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL MFI 60CM",
+          "barkod": "8018080268830",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL TYPE-C 300 CM",
+          "barkod": "8018080295751",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL SPIRAL C-C",
+          "barkod": "8018080493805",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Auto Punjac CELLULARLINE GaN+ 67W 2x USB-C/USB-A + USB-C Kabel",
+          "barkod": "8018080513435",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kucni Punjac PLOOS, Dual, 2A, 2xUSB-A, Crni",
+          "barkod": "8018080367809",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Adapter Putni SKROSS, EU To UK, 1.500230C-E",
+          "barkod": "7640326821236",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Adapter Putni SKROSS, World To Europe, 1.500211C-E",
+          "barkod": "7640326820260",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL C-C 100W DISPLAY 200 CM BLACK",
+          "barkod": "8018080456145",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PODATKOVNI KABEL MICRO USB 120 CM",
+          "barkod": "8018080131745",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL MICRO USB 200CM",
+          "barkod": "8018080203947",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL TYPE C TO C 300 CM",
+          "barkod": "8018080373664",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KUCNI PUNJAC IPHONE USB-C I KABEL C TO LIGHTNING 20W",
+          "barkod": "8018080398476",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kucni Punjac CELLULARLINE GaN+ Slim Dual 45W",
+          "barkod": "8018080514272",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE SLUSALICE TYPE-C SPARROW BLACK",
+          "barkod": "8018080353970",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bezicne ANKER SOUNDCORE BT K20i crne",
+          "barkod": "0194644037635",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bluetooth Anker Soundcore Q20I crne",
+          "barkod": "0194644127008",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PC KABEL USB-C/HDMI,CALYX",
+          "barkod": "8713439256307",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Adapter putni ANKER, Nano 5u1, 20W",
+          "barkod": "0194644272333",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "ANKER Kabel USB-C, 90cm, 60W, Pleteni bijeli",
+          "barkod": "0194644133108",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "ANKER kucni punjac 33W, 1xUSB-C/1xUSB-A, bijeli",
+          "barkod": "0194644115524",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kucni punjac ANKER Zolo, 70W, 3xUSB-C, 1xUSB-A, GaN, A121CG11",
+          "barkod": "0194644261405",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE AUTO ADAPTER USB-A TO USB-C",
+          "barkod": "8018080399534",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE AUDIO ADAPTER AUX-TYPE-C",
+          "barkod": "8018080351518",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE DRZAC HANDY WING",
+          "barkod": "8018080251252",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KABEL C-C 3.1 150 CM WHITE",
+          "barkod": "8018080477218",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KUCNI PUNJAC IPHONE DUAL USB-A I USB-C 20W",
+          "barkod": "8018080414091",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE KUCNI PUNJAC USB-C 25W",
+          "barkod": "8018080367182",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kucni Punjac CELLULARLINE GaN+ USB-C 100W",
+          "barkod": "8018080513930",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PAMETNI SAT ION PRO SQUARE",
+          "barkod": "8018080483851",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PRIJENOSNA BATERIJA THUNDER 10.000 RED",
+          "barkod": "8018080423260",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PRIJENOSNA BATERIJA ELITE 10.000 BLUE",
+          "barkod": "8018080484636",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PRIJENOSNA BATERIJA ELITE 20.000 BLUE",
+          "barkod": "8018080484629",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PRIJENOSNA BATERIJA ENTRY 20.000 BLACK",
+          "barkod": "8018080481963",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Selfie Svjetlo CELLULARLINE Clip",
+          "barkod": "8018080510113",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Selfie stap CELLULARLINE Sparkle Bluetooth Tripod Crni",
+          "barkod": "8018080454523",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Cellularline bluetooth TRANSMITTER",
+          "barkod": "8018080467028",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitna maska Cellularline, Clear Protect, Iphone 18 Pro Max",
+          "barkod": "8018080520891",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitna maska Cellularline, Ultra Slim Mag, Iphone 18 Pro",
+          "barkod": "8018080526619",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno staklo Cellularline, Iphone 18 Pro",
+          "barkod": "8018080522444",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno Staklo PANZERGLASS, Samsung Galaxy S26 ULTRA, Ultra Wide Fit",
+          "barkod": "5715685033841",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kabel PLOOS, USB-A na Micro USB, 100cm, Crni",
+          "barkod": "8018080371547",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kabel PLOOS, USB-C na Lightning, MFI, 100cm, Bijeli",
+          "barkod": "8018080367762",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Putni adapter Skross EU - SAD",
+          "barkod": "7640166320050",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice SOUNDCORE TWS R60i NC Bluetooth Crne",
+          "barkod": "0194644269470",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tipkovnica i mis Trust ODY II Wireless",
+          "barkod": "8713439253665",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice TRUST GAMING MULTIPLATFORM,WLESS,CARUS,WHITE,GXT493W",
+          "barkod": "8713439255348",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Citac Pametnih Kartica TRUST Primo 26253, PC, USB-C",
+          "barkod": "8713439262537",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Prijenosna baterija Anker Nano 10.000 mAh s ugradenim USB-C kabelom",
+          "barkod": "194644209599",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ACL MUSIC BT RECEIVER BLACK",
+          "barkod": "8018080327285",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Drzac za Mobitel CELLULARLINE Slide Fit",
+          "barkod": "8018080443701",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLUARLINE FACECAM DRZAC, BT",
+          "barkod": "8018080491276",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ACL AUDIO KABEL 3.5 MM NA MFI",
+          "barkod": "8018080342370",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE IZVLACIVI KABEL C-C, 100W, 1m, Crna",
+          "barkod": "8018080503801",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Punjac Cellularline 40W PD USB-C",
+          "barkod": "8018080513237",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE PRIJENOSNA BATERIJA ENTRY 10.000 BLACK",
+          "barkod": "8018080481956",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Selfie Ring CELLULARLINE Light Foldy Multi Color",
+          "barkod": "8018080508783",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Magnetsko Ring CELLULARLINE Svjetlo",
+          "barkod": "8018080500923",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLUARLINE SELFIE DRZAC BT MAX QUADRIPOD",
+          "barkod": "8018080491269",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLUARLINE GIMBAL STABILIZATOR",
+          "barkod": "8018080491283",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ACL SLUSALICE BT TWS LITE WHITE",
+          "barkod": "8018080488726",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastita Preklopna CELLULARLINE, Book Essential, Samsung Galaxy A37, Crna",
+          "barkod": "8018080514739",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Maskica Cellularline Samsung Galaxy S26, tvrda, prozirna",
+          "barkod": "8018080510267",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNA MASKA CLEAR STRONG IPHONE 17 AIR",
+          "barkod": "8018080499616",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNA MASKA CLEAR STRONG IPHONE 17 PRO MAX",
+          "barkod": "8018080499586",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitna Maska CELLULARLINE, Fine, Samsung Galaxy  A57, Prozirna",
+          "barkod": "8018080514555",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Maskica Cellularline Samsung Galaxy S26, silikonska",
+          "barkod": "8018080510519",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE FINE MASKICA IPHONE 16 PRO MAX",
+          "barkod": "8018080482472",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE FINE ZASTITNA MASKA IPHONE 16",
+          "barkod": "8018080482502",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNA MASKA FINE IPHONE 17",
+          "barkod": "8018080499579",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE SENSATION MASKICA IPHONE 16 PRO BLACK",
+          "barkod": "8018080482557",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNA MASKA SENSATION IPHONE 17 PRO BLACK",
+          "barkod": "8018080499661",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNA MASKA SENSATION IPHONE 17 PINK",
+          "barkod": "8018080499715",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNA MASKA SENSATION IPHONE 17 PRO MAX BLACK",
+          "barkod": "8018080499630",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNA MASKA SOFT GALAXY A17",
+          "barkod": "8018080505508",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitna Maska CELLULARLINE, Soft,Samsung Galaxy A27, Clear",
+          "barkod": "8018080520822",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitna Maska CELLULARLINE, Ultra Slim MAG, Iphone 18 DUO",
+          "barkod": "8018080528231",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitna maska CELLULARLINE, Sensation Mag, Iphone 18 DUO",
+          "barkod": "8018080526657",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitna maska CELLULARLINE, Ultra Slim Mag, Iphone 18 PRO MAX",
+          "barkod": "8018080526602",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNO STAKLO IPHONE 17 AIR",
+          "barkod": "8018080501784",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno Staklo CELLULARLINE, Samsung Galaxy S24 FE/A36/A56/A37",
+          "barkod": "8018080514753",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNO STAKLO GALAXY S24 FE/A36/A56",
+          "barkod": "8018080487897",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno staklo Cellularline Samsung Galaxy S26",
+          "barkod": "8018080511585",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno staklo Cellularline Samsung Galaxy S26 Ultra",
+          "barkod": "8018080511592",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "CELLULARLINE ZASTITNO STAKLO IPHONE 16 PRO MAX",
+          "barkod": "8018080483042",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno staklo Cellularline, Iphone 18 Pro Max",
+          "barkod": "8018080522437",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitna Maska PANZERGLASS, SL1M MagSafe Apple iPhone 17/18 Pro, Prozirna",
+          "barkod": "5715685044458",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PANZER GLASS PG ZASTITNO STAKLO IPHONE 17 PRO MAX ULTRA WIDE FIT",
+          "barkod": "5715685025709",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PANZER GLASS PG ZASTITNO STAKLO IPHONE 17 PRO ULTRA WIDE FIT",
+          "barkod": "5715685025815",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno Staklo PANZERGLASS, Samsung Galaxy S26 ULTRA, Ultra Wide Fit Privacy",
+          "barkod": "5715685033902",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno Staklo PANZERGLASS, Apple iPhone 18 Duo, Ultra Wide Fit, Privacy",
+          "barkod": "5715685054327",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zastitno Staklo PANZERGLASS, Apple iPhone 18 Duo, Ultra Wide Fit",
+          "barkod": "5715685054310",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kucni Punjac PLOOS, Za Apple, 1xUSB-A, Kabel Lightning 100cm, Crni",
+          "barkod": "8018080368288",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Putni adapter Skross Pro World",
+          "barkod": "7640166323556",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice SOUNDCORE, Liberty 5 PRO, In-ear, Bluetooth, White",
+          "barkod": "0194644308018",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice SOUNDCORE TWS R60i NC Bluetooth Bijele",
+          "barkod": "0194644269487",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Bezicne slusalice ANKER Soundcore Space 2, crne",
+          "barkod": "0194644306502",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni Anker Soundcore Glow mini crni",
+          "barkod": "0194644158903",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "ADAPTER PUTNI WORLD TO EUROPE 914",
+          "barkod": "5018404009142",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST PC ADAPTER USB-C 3U1 DALYX",
+          "barkod": "8713439237726",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST PC ADAPTER USB-C U HDMI",
+          "barkod": "8713439237740",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tipkovnica Trust bluetooth, HR layout",
+          "barkod": "8713439262100",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "GM POSTOLJE ZA HLADENJE PR.RACUNALA DO 17.3'' YOZU GXT278",
+          "barkod": "8713439208177",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST PC USB-C HUB i CITAC KARTICA",
+          "barkod": "8713439241914",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST GM MIS,FELOX,BLUE,GXT109",
+          "barkod": "8713439250671",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST GM MIS WLESS,FELOX,WHITE,GXT110W",
+          "barkod": "8713439250695",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST PC MIS WLESS,SILENT CLICK,MYDO,BLUE",
+          "barkod": "8713439250411",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST PC MIS WLESS,SILENT CLICK,MYDO,BLACK",
+          "barkod": "8713439250848",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis TRUST Seronm, 26018, Bezicni, Punjivi, Black",
+          "barkod": "8713439260182",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST PC PODLOGA ZA MIS M BOYE BLUE",
+          "barkod": "8713439247442",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Podloga za mis Trust GXT758 XXL",
+          "barkod": "8713439215694",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST PC PREZENTER WIRELESS KAZUN",
+          "barkod": "8713439233339",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "GM SILIKONSKA ZASTITA ZA KONTROLER PS5 CAMO GXT748",
+          "barkod": "8713439241723",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST GAMING SLUSALICE,ZIROX,WHITE,GXT415",
+          "barkod": "8713439251470",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST SLUSALICE ZA PS5, FORTA, CRNE GXT498",
+          "barkod": "8713439247152",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tipkovnica Trust Primo HR/SI",
+          "barkod": "8713439241518",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TRUST PC ADAPTER USB-C/4x USB-A,HALYX",
+          "barkod": "8713439249484",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Putni adapter Skross EU/AUS/UK/SAD + USB-A/USB-C",
+          "barkod": "7640166323709",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice Trust Zirox GXT416S",
+          "barkod": "8713439254235",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kabel MANHATTAN HDMI 8K@60Hz Certified Ultra High Speed with Ethernet, 3m",
+          "barkod": "766623394970",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kabel MANHATTAN DisplayPort 4K@60Hz (DP), 2m",
+          "barkod": "766623356800",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kabel MANHATTAN HDMI 8K@60Hz Certified Ultra High Speed with Ethernet, 1m",
+          "barkod": "766623394956",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Kabel INTELLINET 740920, Mrezni, Patch, CAT7/CAT6a , RJ45 (M), 5m, Sivi",
+          "barkod": "766623740920",
+          "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    }
+  ]
+}
