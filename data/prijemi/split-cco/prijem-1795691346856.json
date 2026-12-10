@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "aktivan",
   "kreirano": "2026-12-08T19:20:14.621Z",
-  "azurirano": "2026-12-10T16:45:48.156Z",
+  "azurirano": "2026-12-10T16:45:51.788Z",
   "dokumenti": [
     {
       "naziv": "Agram",
@@ -359,41 +359,6 @@
           "naziv": "Pribor Garmin kabel za napajanje/prijenos podataka za Fenix 1m",
           "barkod": "753759254445",
           "ocekivano": 5,
-          "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "Msan",
-      "stavke": [
-        {
-          "naziv": "Prociscivac zraka VIVAX AP-150MB",
-          "barkod": "3856032100167",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Prociscivac zraka VIVAX AP-150MG",
-          "barkod": "3856032100150",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Prociscivac zraka VIVAX AP-150MW",
-          "barkod": "3856032100143",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Prociscivac zraka VIVAX AP-250MW",
-          "barkod": "3856032100174",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Prociscivac zraka VIVAX AP-400MW",
-          "barkod": "3856032100181",
-          "ocekivano": 1,
           "skenirano": 0
         }
       ]
