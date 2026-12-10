@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "zavrsen",
   "kreirano": "2026-12-08T10:11:16.662Z",
-  "azurirano": "2026-12-10T07:39:09.010Z",
+  "azurirano": "2026-12-10T07:39:10.666Z",
   "dokumenti": [
     {
       "naziv": "MSI 8024-101",
@@ -543,95 +543,6 @@
           "barkod": "1200130033469",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8056-101",
-      "stavke": [
-        {
-          "naziv": "Laptop HP 200 G2a 16 E6KW4ET, 40.6cm (16\") WUXGA, AMD Ryzen 5 216, 16 GB RAM, 512 GB SSD, AMD Radeon",
-          "barkod": "885981663426",
-          "ocekivano": 4,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ASUS Vivobook Go 15 E1504FA-BQA5337W, 39.6cm F90 (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 512 GB",
-          "barkod": "4711636496544",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 15 NX.JXTEX.002, 39.6 cm (15.6\") IPS Full HD, AMD Ryzen 3 5400U, 8 GB RAM, 256 GB SSD,",
-          "barkod": "4711474955425",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 15, NX.DTJEX.003, 39.6cm (15.6\") IPS Full HD, Intel Core Ultra 5 115U, 16 GB RAM, 1 TB",
-          "barkod": "4711474971869",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 14 NX.DPREX.003, 35.6 cm (14.0\") IPS WUXGA, AMD Ryzen 3 5400U, 8GB RAM,",
-          "barkod": "4711721083550",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop Apple Macbook Air Starlight, mdha4cr/a, /M5/16GB/512GB-CRO",
-          "barkod": "195950688627",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ASUS Zenbook 14 UX3480QA-U1102W, 35.6 cm A60 (14.0\") OLED WUXGA 60Hz, Snapdragon X X1-26-100, 16",
-          "barkod": "4711636707398",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ASUS Vivobook 16 X1607CA-MB192W Ultra 7-255H, SV0 16GB, SSD 512GB, 16\" WUXGA 1920x1200, Intel Graphics,",
-          "barkod": "4711636621410",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop HP 200 G2i, DZ5J1ET, 40.6cm (16\") WUXGA, Intel Core 5 120U, 16 GB RAM, 512 GB SSD, Intel Graphics,",
-          "barkod": "826581890737",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Monitor 27\" ACER PREDATOR XB273U X2, UM.HX3EE.219, IPS 2K/WQHD, 210Hz, 0.5ms, AMD FreeSync Premium,",
-          "barkod": "4711474917980",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop Apple Macbook Pro Space Black, mhwt4cr/a, 14/M6 12C CPU/12C GPU/16GB/1TB SSD",
-          "barkod": "195951080123",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ACER Aspire Go 15 NX.J7XEX.00S, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 32 GB RAM, 512 GB",
-          "barkod": "4711474403223",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop Apple Macbook Air Silver, mdh74cr/a, /M5/16GB/512GB-CRO",
-          "barkod": "195950687217",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Monitor 27\" ACER CE27QX, UM.GCXEE.X01, 2K/QHD, 240Hz, 0.03ms, AMD FreeSync Premium, 2x",
-          "barkod": "4711474846679",
-          "ocekivano": 1,
-          "skenirano": 0
         }
       ]
     }
