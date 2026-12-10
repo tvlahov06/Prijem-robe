@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T13:50:19.937Z",
-  "azurirano": "2026-12-10T13:51:07.113Z",
+  "azurirano": "2026-12-10T13:51:17.575Z",
   "dokumenti": [
     {
       "naziv": "logista 01",
@@ -86,7 +86,7 @@
           "naziv": "CELLULARLINE KABEL MFI 200CM",
           "barkod": "8018080201912",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE KABEL TYPE-C 200CM",
@@ -140,7 +140,7 @@
           "naziv": "Kabel PLOOS, USB-A na Micro USB, 100cm, Crni",
           "barkod": "8018080371547",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Kucni Punjac CELLULARLINE GaN+ Slim Dual 65W",
