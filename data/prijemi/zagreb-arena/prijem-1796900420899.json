@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T11:13:30.512Z",
+  "azurirano": "2026-12-10T11:14:22.567Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -109,7 +109,7 @@
           "naziv": "Usisavac Philips XC8055/01 Aqua Plus",
           "barkod": "8720389022425",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac stapni JIMMY H10 Flex",
@@ -127,7 +127,7 @@
           "naziv": "Usisavac Rowenta RH7A32E0 X-Force Flex 10.80",
           "barkod": "3221616182011",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac robot Roborock Qrevo Edge 2 Pro",
