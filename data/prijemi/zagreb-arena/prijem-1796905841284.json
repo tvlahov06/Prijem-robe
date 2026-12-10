@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T12:30:41.284Z",
-  "azurirano": "2026-12-10T12:38:31.973Z",
+  "azurirano": "2026-12-10T12:38:40.720Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261210132857",
@@ -115,7 +115,7 @@
           "naziv": "CELLULARLINE KABEL SPIRAL C-C",
           "barkod": "8018080493805",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 5
         },
         {
           "naziv": "Auto Punjac CELLULARLINE GaN+ 67W 2x USB-C/USB-A + USB-C Kabel",
@@ -247,13 +247,13 @@
           "naziv": "CELLULARLINE KABEL C-C 3.1 150 CM WHITE",
           "barkod": "8018080477218",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "CELLULARLINE KUCNI PUNJAC IPHONE DUAL USB-A I USB-C 20W",
           "barkod": "8018080414091",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "CELLULARLINE KUCNI PUNJAC USB-C 25W",
