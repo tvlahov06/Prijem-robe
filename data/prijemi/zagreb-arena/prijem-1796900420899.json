@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:11:06.448Z",
+  "azurirano": "2026-12-10T13:11:22.133Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -606,7 +606,7 @@
           "naziv": "Printer HP LaserJet M140w MFP",
           "barkod": "194850677267",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
