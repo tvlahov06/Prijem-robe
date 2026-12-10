@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:37:47.167Z",
+  "azurirano": "2026-12-10T13:41:39.416Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -739,7 +739,7 @@
           "naziv": "Pegla za kosu Remington S9001 Hydraluxe Pro",
           "barkod": "5038061110456",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Uvijac za kosu Remington AS8606 Curl&Straight Styler Pack",
@@ -751,7 +751,7 @@
           "naziv": "Susilo za kosu Remington D5901 Coconut",
           "barkod": "5038061112795",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Brijaci aparat Philips OneBlade Pro QP4631/65 Face & Body",
@@ -775,19 +775,19 @@
           "naziv": "Cetkica za zube Philips Sonicare nastavak HX6064/88 Optimal White 4/1 black",
           "barkod": "8720689035064",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Cetkica za zube Philips Sonicare nastavak HX9094/87 Premium All-In-One White 4/1",
           "barkod": "8720689037389",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Cetkica za zube Philips Sonicare nastavak HX6054/87 Sensitive Standard 4/1",
           "barkod": "8720689036870",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Sisac za tijelo 20U1 Philips MG9557/15",
@@ -799,7 +799,7 @@
           "naziv": "Brijaci aparat Philips OneBlade QP235/50 nastavci lice",
           "barkod": "8720689045612",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Uvijac za kosu Revlon 2U1 SALON + Revlon Uniq One tretman za kosu",
@@ -811,13 +811,13 @@
           "naziv": "Set Remington = Sisac za kosu, nos HC910",
           "barkod": "5038061135688",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Remington ONE Dry & Style digitalno susilo za kosu EC6077",
           "barkod": "5038061182408",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Sisac za kosu Philips HC7722/15",
@@ -829,7 +829,7 @@
           "naziv": "Cetkica za zube Philips Sonicare HX6600/13 For Kids",
           "barkod": "8720689060356",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Susilo za kosu Rowenta HY9430E0, Maestria 4 You Ultimate Experience",
