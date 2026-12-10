@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "Logista",
   "datum": "2026-12-10",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-10T13:50:19.937Z",
-  "azurirano": "2026-12-10T13:57:47.824Z",
+  "azurirano": "2026-12-10T13:57:53.594Z",
   "dokumenti": [
     {
       "naziv": "logista 01",
@@ -305,5 +305,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-10T13:57:53.594Z"
 }
