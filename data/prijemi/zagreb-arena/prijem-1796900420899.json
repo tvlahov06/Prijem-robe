@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:00:04.230Z",
+  "azurirano": "2026-12-10T13:00:53.921Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -432,7 +432,7 @@
           "naziv": "Bezicni mis Logitech M850 L",
           "barkod": "5099206134683",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Podloga za mis Logitech Desk Mat Studio, siva",
@@ -516,7 +516,7 @@
           "naziv": "Mis Logitech M196, rozi",
           "barkod": "5099206128316",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Mis Logitech M650 L, crni",
@@ -564,13 +564,13 @@
           "naziv": "Mis Logitech G402 Hyperion Fury, zicani",
           "barkod": "5099206051768",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 4
         },
         {
           "naziv": "Mis Logitech M240 Silent Blueooth, grafit",
           "barkod": "5099206111998",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Tipkovnica + mis Logitech MK235, bezicna, siva",
