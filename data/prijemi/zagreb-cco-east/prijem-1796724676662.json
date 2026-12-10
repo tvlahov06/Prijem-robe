@@ -5,7 +5,7 @@
   "datum": "2026-12-08",
   "status": "zavrsen",
   "kreirano": "2026-12-08T10:11:16.662Z",
-  "azurirano": "2026-12-10T07:39:07.413Z",
+  "azurirano": "2026-12-10T07:39:09.010Z",
   "dokumenti": [
     {
       "naziv": "MSI 8024-101",
@@ -543,65 +543,6 @@
           "barkod": "1200130033469",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8055-101",
-      "stavke": [
-        {
-          "naziv": "Pegla za kosu + uvijac Remington 2u1 S6606",
-          "barkod": "4008496985296",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Susilo za kosu Remington AC8820 Keratin Protect, 2200W",
-          "barkod": "4008496938353",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Uvijac za kosu Remington AS8810 Keratin Therapy",
-          "barkod": "4008496938384",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Pegla za kosu Remington S9001 Hydraluxe Pro",
-          "barkod": "5038061110456",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Uvijac za kosu Philips BHA310/00",
-          "barkod": "8720689002790",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Brijaci aparat Philips OneBlade Pro QP4631/65 Face & Body",
-          "barkod": "8720689020558",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Brijaci aparat Philips OneBlade Pro QP6542/15 Face & Body",
-          "barkod": "8720689027137",
-          "ocekivano": 3,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Cetkica za zube Philips Sonicare HX6600/13 For Kids",
-          "barkod": "8720689060356",
-          "ocekivano": 3,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Susilo za kosu Rowenta HY9430E0, Maestria 4 You Ultimate Experience",
-          "barkod": "3121040096017",
-          "ocekivano": 3,
-          "skenirano": 0
         }
       ]
     },
