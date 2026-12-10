@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:59:20.251Z",
+  "azurirano": "2026-12-10T14:00:23.270Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -1543,13 +1543,13 @@
           "naziv": "poklon Equa boca",
           "barkod": "2010033361687",
           "ocekivano": 11,
-          "skenirano": 0
+          "skenirano": 11
         },
         {
           "naziv": "The Golden Spartan krema",
           "barkod": "2010033361700",
           "ocekivano": 6,
-          "skenirano": 0
+          "skenirano": 6
         }
       ]
     }
