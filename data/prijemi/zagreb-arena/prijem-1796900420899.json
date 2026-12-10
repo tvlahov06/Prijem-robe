@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:16:25.667Z",
+  "azurirano": "2026-12-10T13:17:24.445Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -629,7 +629,7 @@
           "naziv": "Laptop LENOVO IdeaPad Slim 3, 82XQ01CUSC, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 1 TB",
           "barkod": "199274826765",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Laptop ACER Aspire Lite 15 NX.JXTEX.002, 39.6 cm (15.6\") IPS Full HD, AMD Ryzen 3 5400U, 8 GB RAM, 256 GB SSD,",
@@ -653,7 +653,7 @@
           "naziv": "Laptop ASUS Zenbook S 14 UX5406SA-PZ631W, 35.6cm 2N0 (14\") OLED 3K 120Hz Touch, Intel Core Ultra 7 256V, 16",
           "barkod": "4711636640862",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Laptop HP 200 G2a, DZ5Q4ET, 40.6cm (16\") WUXGA, AMD Ryzen 5 220, 16 GB RAM, 512 GB SSD, AMD Radeon 740M",
@@ -671,7 +671,7 @@
           "naziv": "Laptop LENOVO ThinkBook 16 G8, 21SK00FQSC, 40.6cm (16\") IPS WUXGA, Intel Core Ultra 5 135H, 16 GB RAM,",
           "barkod": "199274052522",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Laptop ACER Nitro V 15, NH.QZ7EX.01J, 15.6\" IPS Full HD",
@@ -689,7 +689,7 @@
           "naziv": "Laptop ASUS Zenbook S 14 OLED, UX5406SA-PZ628X, A70 35.6cm (14\") 3K OLED Touch 120Hz, Intel Core Ultra 7",
           "barkod": "4711636673037",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
