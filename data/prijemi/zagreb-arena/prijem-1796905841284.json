@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T12:30:41.284Z",
-  "azurirano": "2026-12-10T12:35:39.298Z",
+  "azurirano": "2026-12-10T12:38:21.479Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261210132857",
@@ -43,7 +43,7 @@
           "naziv": "CELLULARLINE PODATKOVNI KABEL TYPE-C 120 CM",
           "barkod": "8018080270413",
           "ocekivano": 10,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "CELLULARLINE KABEL TYPE C TO C 200 CM",
@@ -91,7 +91,7 @@
           "naziv": "CELLULARLINE AUTO DRZAC DRZAC HANDY WING PRO",
           "barkod": "8018080308338",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 5
         },
         {
           "naziv": "CELLULARLINE DRZAC HANDY DRIVE",
@@ -157,13 +157,13 @@
           "naziv": "CELLULARLINE KABEL MICRO USB 200CM",
           "barkod": "8018080203947",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 4
         },
         {
           "naziv": "CELLULARLINE KABEL TYPE C TO C 300 CM",
           "barkod": "8018080373664",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE KUCNI PUNJAC IPHONE USB-C I KABEL C TO LIGHTNING 20W",
@@ -391,7 +391,7 @@
           "naziv": "CELLULARLINE ACL MUSIC BT RECEIVER BLACK",
           "barkod": "8018080327285",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Drzac za Mobitel CELLULARLINE Slide Fit",
@@ -463,7 +463,7 @@
           "naziv": "Zastita Preklopna CELLULARLINE, Book Essential, Samsung Galaxy A37, Crna",
           "barkod": "8018080514739",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Maskica Cellularline Samsung Galaxy S26, tvrda, prozirna",
@@ -535,7 +535,7 @@
           "naziv": "CELLULARLINE ZASTITNA MASKA SENSATION IPHONE 17 PRO MAX BLACK",
           "barkod": "8018080499630",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE ZASTITNA MASKA SOFT GALAXY A17",
@@ -649,7 +649,7 @@
           "naziv": "Kucni Punjac PLOOS, Za Apple, 1xUSB-A, Kabel Lightning 100cm, Crni",
           "barkod": "8018080368288",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Putni adapter Skross Pro World",
