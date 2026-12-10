@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:03:24.811Z",
+  "azurirano": "2026-12-10T13:04:11.320Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -414,13 +414,13 @@
           "naziv": "Mis Logitech G502 X, LIGHTSPEED, crni",
           "barkod": "5099206096370",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Podloga za mis Logitech Studio, crna",
           "barkod": "5099206099470",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Gaming mis Logitech G305 X SUPERLIGHT, crni",
@@ -462,7 +462,7 @@
           "naziv": "Zvucnici Logitech Z150, 2.0, bijeli",
           "barkod": "5099206048799",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Zvucnici Logitech Z906, 5.1 crni, THX, DD, DTS, 500W RMS",
@@ -474,7 +474,7 @@
           "naziv": "Slusalice Logitech G Pro X SE zicne",
           "barkod": "5099206125575",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mis Logitech M190, crni",
