@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T11:00:20.899Z",
-  "azurirano": "2026-12-10T13:31:22.884Z",
+  "azurirano": "2026-12-10T13:31:27.644Z",
   "dokumenti": [
     {
       "naziv": "MSI 8144-101",
@@ -733,7 +733,7 @@
           "naziv": "Uvijac za kosu Remington AS8810 Keratin Therapy",
           "barkod": "4008496938384",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pegla za kosu Remington S9001 Hydraluxe Pro",
@@ -793,7 +793,7 @@
           "naziv": "Sisac za tijelo 20U1 Philips MG9557/15",
           "barkod": "8720689045094",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 3
         },
         {
           "naziv": "Brijaci aparat Philips OneBlade QP235/50 nastavci lice",
