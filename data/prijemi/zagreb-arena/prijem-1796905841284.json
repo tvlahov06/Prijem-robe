@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T12:30:41.284Z",
-  "azurirano": "2026-12-10T12:30:41.284Z",
+  "azurirano": "2026-12-10T12:32:19.951Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261210132857",
@@ -145,7 +145,7 @@
           "naziv": "CELLULARLINE KABEL C-C 100W DISPLAY 200 CM BLACK",
           "barkod": "8018080456145",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "CELLULARLINE PODATKOVNI KABEL MICRO USB 120 CM",
@@ -439,7 +439,7 @@
           "naziv": "Magnetsko Ring CELLULARLINE Svjetlo",
           "barkod": "8018080500923",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLUARLINE SELFIE DRZAC BT MAX QUADRIPOD",
