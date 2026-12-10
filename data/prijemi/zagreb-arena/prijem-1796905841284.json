@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T12:30:41.284Z",
-  "azurirano": "2026-12-10T12:53:19.104Z",
+  "azurirano": "2026-12-10T12:53:33.432Z",
   "dokumenti": [
     {
       "naziv": "Narudžba_Control_Center_261210132857",
@@ -14,7 +14,7 @@
           "naziv": "Grijalica konvektorska SENCOR SCF 2101BK",
           "barkod": "8590669269303",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Ovlazivac zraka SENCOR SHF 950WH",
@@ -32,7 +32,7 @@
           "naziv": "Grijalica konvektorska SENCOR SCF 4740WH",
           "barkod": "8590669320677",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
