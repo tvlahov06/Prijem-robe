@@ -1,0 +1,28 @@
+{
+  "id": "prijem-1796975668038",
+  "poslovnica": "zagreb-cco-east",
+  "naziv": "",
+  "datum": "2026-12-11",
+  "status": "aktivan",
+  "kreirano": "2026-12-11T07:54:28.038Z",
+  "azurirano": "2026-12-11T07:54:28.038Z",
+  "dokumenti": [
+    {
+      "naziv": "Narudžba_Control_Center",
+      "stavke": [
+        {
+          "naziv": "Philips in-ear BT slusalice TAT2200WT, bijele",
+          "barkod": "4895229178137",
+          "ocekivano": 20,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Philips in-ear BT slusalice TAT2200BK, crne",
+          "barkod": "4895229178120",
+          "ocekivano": 30,
+          "skenirano": 0
+        }
+      ]
+    }
+  ]
+}
