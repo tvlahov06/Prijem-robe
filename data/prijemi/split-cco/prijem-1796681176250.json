@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T16:50:26.197Z",
-  "azurirano": "2026-12-11T07:12:26.534Z",
+  "azurirano": "2026-12-11T07:12:32.222Z",
   "dokumenti": [
     {
       "naziv": "MSI 8022-101",
@@ -789,13 +789,13 @@
           "naziv": "Apple AirPods 5",
           "barkod": "195951379036",
           "ocekivano": 8,
-          "skenirano": 6
+          "skenirano": 8
         },
         {
           "naziv": "Apple AirPods 5 with Wireless Charging Case",
           "barkod": "195951378718",
           "ocekivano": 6,
-          "skenirano": 4
+          "skenirano": 6
         },
         {
           "naziv": "Slusalice Huawei FreeBuds SE 3 Black (ULC-CT020)",
