@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T16:50:26.197Z",
-  "azurirano": "2026-12-11T07:09:36.560Z",
+  "azurirano": "2026-12-11T07:09:41.204Z",
   "dokumenti": [
     {
       "naziv": "MSI 8022-101",
@@ -539,7 +539,7 @@
           "naziv": "Brijaci aparat Philips S7886/58",
           "barkod": "8720689010931",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Uvijac za kosu Philips BHB887/00 tulip SenseIQ",
@@ -611,7 +611,7 @@
           "naziv": "Brijac za tijelo Philips BG3480/15",
           "barkod": "8720689026871",
           "ocekivano": 3,
-          "skenirano": 2
+          "skenirano": 3
         },
         {
           "naziv": "Sisac za kosu Philips HC7722/15",
