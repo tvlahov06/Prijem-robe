@@ -1,0 +1,105 @@
+{
+  "id": "prijem-1796984573856",
+  "poslovnica": "zagreb-arena",
+  "naziv": "Isporuka 11.12.2026",
+  "datum": "2026-12-11",
+  "status": "aktivan",
+  "kreirano": "2026-12-11T10:22:53.856Z",
+  "azurirano": "2026-12-11T10:22:53.856Z",
+  "dokumenti": [
+    {
+      "naziv": "MSI 8192-101",
+      "stavke": [
+        {
+          "naziv": "Slusalice bezicne Shokz Openrun Pro 2 mini crne",
+          "barkod": "0810092679639",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bezicne Shokz Openrun USB-C crne",
+          "barkod": "0810092679837",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bezicne Shokz Openrun mini USB-C crne",
+          "barkod": "0810092679868",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bezicne SHOKZ Openrun Pro 2 sive",
+          "barkod": "0810092678922",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8198-101",
+      "stavke": [
+        {
+          "naziv": "Usisavac stapni Dyson V12 Detect Slim Absolute (494876)",
+          "barkod": "5025155136294",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac robot Roborock Qrevo S Pro bijela",
+          "barkod": "6936905906304",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Uredaj za oblikovanje kose Dyson Airwrap i.d. (492319) Plum/Copper Straight+Wavy",
+          "barkod": "5025155129791",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Cetka za oblikovanje kose Dyson Airsmooth (493078) Ceramic Pink/Rose Gold",
+          "barkod": "5025155140376",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Brijaci aparat Philips OneBlade Pro QP6652/61 Face & Body",
+          "barkod": "8720689027298",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Remington WASHUP rotacijski brijac RC4380",
+          "barkod": "5038061184136",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL FLIP 7 Tomorrowland",
+          "barkod": "1200130028274",
+          "ocekivano": 7,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bluetooth potpuno bezicne JBL TUNE FLEX 2 crne",
+          "barkod": "1200130016233",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL CHARGE 6 crni",
+          "barkod": "1200130019555",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "LOGITECH G29 za PS3, PS4, PS5 i PC, igraci volan",
+          "barkod": "5099206057302",
+          "ocekivano": 3,
+          "skenirano": 0
+        }
+      ]
+    }
+  ]
+}
