@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T16:50:26.197Z",
-  "azurirano": "2026-12-11T07:15:13.862Z",
+  "azurirano": "2026-12-11T07:15:18.110Z",
   "dokumenti": [
     {
       "naziv": "MSI 8022-101",
@@ -521,13 +521,13 @@
           "naziv": "Uvijac za kosu Remington AS5901 Coconut Airstyler",
           "barkod": "5038061138290",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Uvijac za kosu Remington AS7580 1000W Rotating Airstyler",
           "barkod": "5038061142235",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Brijaci aparat Philips S5885/35",
