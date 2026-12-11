@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "",
   "datum": "2026-12-11",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-11T08:29:45.921Z",
-  "azurirano": "2026-12-11T08:33:04.728Z",
+  "azurirano": "2026-12-11T08:33:23.320Z",
   "dokumenti": [
     {
       "naziv": "GARMIN",
@@ -120,5 +120,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-11T08:33:23.320Z"
 }
