@@ -5,7 +5,7 @@
   "datum": "2026-12-11",
   "status": "aktivan",
   "kreirano": "2026-12-11T07:07:41.170Z",
-  "azurirano": "2026-12-11T07:31:29.882Z",
+  "azurirano": "2026-12-11T07:31:41.030Z",
   "dokumenti": [
     {
       "naziv": "MSI 8157-101",
@@ -405,7 +405,7 @@
           "naziv": "Kabel Duracell 100W, 2m, USB-C",
           "barkod": "5056889400085",
           "ocekivano": 20,
-          "skenirano": 2
+          "skenirano": 5
         },
         {
           "naziv": "Punjac Asus 65W USB Type-C GaN + 150cm USB-C kabel, 010 90XB09",
@@ -518,13 +518,13 @@
           "naziv": "Apple AirPods 5",
           "barkod": "195951379036",
           "ocekivano": 8,
-          "skenirano": 7
+          "skenirano": 8
         },
         {
           "naziv": "Apple AirPods 5 with Wireless Charging Case",
           "barkod": "195951378718",
           "ocekivano": 6,
-          "skenirano": 4
+          "skenirano": 5
         },
         {
           "naziv": "Razer Barracuda gaming bezicne slusalice, crne 0-R3M1",
