@@ -5,7 +5,7 @@
   "datum": "2026-12-11",
   "status": "aktivan",
   "kreirano": "2026-12-11T07:07:41.170Z",
-  "azurirano": "2026-12-11T07:59:05.740Z",
+  "azurirano": "2026-12-11T07:59:26.097Z",
   "dokumenti": [
     {
       "naziv": "MSI 8157-101",
@@ -508,95 +508,6 @@
           "barkod": "8806099287863",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8137-101",
-      "stavke": [
-        {
-          "naziv": "Nintendo Switch Sports C10 SW",
-          "barkod": "045496429584",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "EA SPORTS WRC PS5 C30",
-          "barkod": "5030949125163",
-          "ocekivano": 8,
-          "skenirano": 8
-        },
-        {
-          "naziv": "F1 25 PS5",
-          "barkod": "5030937125380",
-          "ocekivano": 8,
-          "skenirano": 8
-        },
-        {
-          "naziv": "EA Sports UFC 6 PS5",
-          "barkod": "5030943125466",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Paladone Fortnite stolni stalak za slusalice sa svjetlom",
-          "barkod": "5056577754810",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Paladone Fortnite Durrr Burger Posable svjetiljka",
-          "barkod": "5056577775853",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Paladone Fortnite Cuddle Team Leader Squishy svjetiljka",
-          "barkod": "5056577773835",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Paladone Fortnite Port a Fort 3D sat s alarmom",
-          "barkod": "5056577774375",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Paladone Harry Potter Hogwarts igrace karte u kutiji V3",
-          "barkod": "5056577709032",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Paladone Harry Potter Lord Voldemort stapici za jelo u kutiji",
-          "barkod": "5056577780192",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Paladone Harry Potter Hedwig Gnome svjetiljka",
-          "barkod": "5056577778977",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Paladone Minecraft Cat GloBuddies svjetiljka",
-          "barkod": "5056577776164",
-          "ocekivano": 6,
-          "skenirano": 6
-        },
-        {
-          "naziv": "Paladone Minecraft Jack O Lantern Pumpkin svjetiljka",
-          "barkod": "5056577779424",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Paladone Super Mario Super Mushroom Icon sat s alarmom",
-          "barkod": "5056577733266",
-          "ocekivano": 3,
-          "skenirano": 3
         }
       ]
     }
