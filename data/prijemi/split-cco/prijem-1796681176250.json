@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T16:50:26.197Z",
-  "azurirano": "2026-12-11T08:35:31.466Z",
+  "azurirano": "2026-12-11T08:36:10.226Z",
   "dokumenti": [
     {
       "naziv": "MSI 8022-101",
@@ -1045,83 +1045,6 @@
           "barkod": "195951226064",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8171-101",
-      "stavke": [
-        {
-          "naziv": "Mikrofon JBL EasySing Mic Mini",
-          "barkod": "1200130038693",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Party light JBL BEAM",
-          "barkod": "1200130012938",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Radio JBL TUNER 3 crni",
-          "barkod": "1200130024047",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Slusalice bezicne JBL ENDURANCE PEAK 4 crne BLKG",
-          "barkod": "1200130027611",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Slusalice bezicne JBL WAVE BEAM 2 True Wireless crne",
-          "barkod": "1200130015250",
-          "ocekivano": 6,
-          "skenirano": 6
-        },
-        {
-          "naziv": "Soundbar JBL BAR 580",
-          "barkod": "1200130009259",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL Go 5 ljubicasti",
-          "barkod": "1200130034329",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL GO 5 rozi",
-          "barkod": "1200130034343",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL PULSE 6 crni",
-          "barkod": "1200130037139",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Slusalice bluetooth bezicne JBL TUNE 780NC crne",
-          "barkod": "1200130030482",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Slusalice bluetooth JBL TUNE 730BT crne",
-          "barkod": "1200130029837",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL BOOMBOX 4 crni BLKEP",
-          "barkod": "1200130024221",
-          "ocekivano": 3,
-          "skenirano": 3
         }
       ]
     },
