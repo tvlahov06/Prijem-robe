@@ -1,0 +1,76 @@
+{
+  "id": "prijem-1797065984535",
+  "poslovnica": "osijek",
+  "naziv": "jbl roba",
+  "datum": "2026-12-12",
+  "status": "aktivan",
+  "kreirano": "2026-12-12T08:59:44.535Z",
+  "azurirano": "2026-12-12T08:59:44.535Z",
+  "dokumenti": [
+    {
+      "naziv": "MSI 8184-101",
+      "stavke": [
+        {
+          "naziv": "Mikrofon JBL EasySing Mic Mini",
+          "barkod": "1200130038693",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Party light JBL BEAM",
+          "barkod": "1200130012938",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Radio JBL TUNER 3 crni",
+          "barkod": "1200130024047",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bezicne JBL WAVE BEAM 2 True Wireless crne",
+          "barkod": "1200130015250",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Soundbar JBL BAR 580",
+          "barkod": "1200130009259",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL GO 5 rozi",
+          "barkod": "1200130034343",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL PULSE 6 crni",
+          "barkod": "1200130037139",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bluetooth bezicne JBL TUNE 780NC crne",
+          "barkod": "1200130030482",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bluetooth JBL TUNE 730BT crne",
+          "barkod": "1200130029837",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL BOOMBOX 4 crni BLKEP",
+          "barkod": "1200130024221",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    }
+  ]
+}
