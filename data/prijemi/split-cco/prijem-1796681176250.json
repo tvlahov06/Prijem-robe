@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T16:50:26.197Z",
-  "azurirano": "2026-12-12T07:30:50.276Z",
+  "azurirano": "2026-12-12T07:44:08.852Z",
   "dokumenti": [
     {
       "naziv": "MSI 8191-101",
@@ -115,7 +115,7 @@
           "naziv": "Pecnica ugradbena Whirlpool OMK58HU1B",
           "barkod": "8003437939235",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Pecnica ugradbena WHIRLPOOL WOI5S8PM2SWA",
@@ -133,7 +133,7 @@
           "naziv": "Gorenje ugradbena perilica posuda GV642E90",
           "barkod": "3838782723155",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "3M27 C Perilica posuda ugradbena 45 cm Whirlpool WSIC 3M27 C",
@@ -145,7 +145,7 @@
           "naziv": "Perilica posuda ugradbena Bosch SMV4ECX28E",
           "barkod": "4242005484386",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica rublja HISENSE WF1I8042BWP2",
@@ -211,49 +211,49 @@
           "naziv": "Perilica rublja GORENJE WG694A11",
           "barkod": "3838783084330",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica susilica Hisense WD3S9045BW3",
           "barkod": "6901101830081",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Susilica rublja Bosch WTH83256BY",
           "barkod": "4242005471263",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Susilica rublja GORENJE DG41DP",
           "barkod": "3838783089588",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica rublja SAMSUNG WW80FG5L32TELE ELE",
           "barkod": "8806097907817",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "7N2B-S Susilica rublja CANDY GDS 7N2B-S",
           "barkod": "8059019116143",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica rublja Samsung WW90DG6U8FLKU4 KU4",
           "barkod": "8806095582962",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Susilica rublja GORENJE DG69D",
           "barkod": "3838783091895",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Susilica rublja Bosch WRB247CNBY",
@@ -265,7 +265,7 @@
           "naziv": "Perilica rublja s gornjim punjenjem ELECTROLUX EW6T827E",
           "barkod": "7333394162010",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Ploca ugradbena indukcija Gorenje ISC645BSC",
