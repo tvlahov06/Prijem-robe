@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T16:50:26.197Z",
-  "azurirano": "2026-12-12T07:10:16.403Z",
+  "azurirano": "2026-12-12T07:14:21.043Z",
   "dokumenti": [
     {
       "naziv": "MSI 8191-101",
@@ -103,13 +103,13 @@
           "naziv": "Pecnica ugradbena Hisense HI4A8647DG",
           "barkod": "3838782878374",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pecnica ugradbena ELECTROLUX LOF7P16K",
           "barkod": "7333394145426",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pecnica ugradbena Whirlpool OMK58HU1B",
@@ -157,7 +157,7 @@
           "naziv": "Perilica rublja HISENSE WF3S9045BW1",
           "barkod": "6901101834591",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica rublja GORENJE W3NGPI61SAS Slim",
@@ -199,7 +199,7 @@
           "naziv": "Perilica rublja Hisense WF5I8043BWF Slim",
           "barkod": "6901101832481",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica susilica rublja GORENJE WD2PA1X64ADW",
@@ -271,7 +271,7 @@
           "naziv": "Ploca ugradbena indukcija Gorenje ISC645BSC",
           "barkod": "3838782685767",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Ploca ugradbena Bosch PIX631HC1E",
