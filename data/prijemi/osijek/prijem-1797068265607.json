@@ -5,7 +5,7 @@
   "datum": "2026-12-12",
   "status": "aktivan",
   "kreirano": "2026-12-12T09:37:45.607Z",
-  "azurirano": "2026-12-12T09:46:21.508Z",
+  "azurirano": "2026-12-12T09:46:25.695Z",
   "dokumenti": [
     {
       "naziv": "MSI 8185-101",
@@ -212,13 +212,13 @@
           "naziv": "USB STICK Kingston DataTraveler microDuo 3C 64GB, USB GB 3.2, USB-A+C",
           "barkod": "740617328219",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "USB stick ADATA C008, 16GB, USB2.0, crno-crveni",
           "barkod": "4718050609604",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Tipkovnica MS ELITE-501C",
