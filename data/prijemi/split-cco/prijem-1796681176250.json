@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T16:50:26.197Z",
-  "azurirano": "2026-12-12T07:24:15.760Z",
+  "azurirano": "2026-12-12T07:30:50.276Z",
   "dokumenti": [
     {
       "naziv": "MSI 8191-101",
@@ -139,7 +139,7 @@
           "naziv": "3M27 C Perilica posuda ugradbena 45 cm Whirlpool WSIC 3M27 C",
           "barkod": "8003437232954",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Perilica posuda ugradbena Bosch SMV4ECX28E",
@@ -169,7 +169,7 @@
           "naziv": "Perilica rublja Bosch WGG244Z5BY",
           "barkod": "4242005449163",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica rublja Hisense WF7S1247BW",
@@ -259,7 +259,7 @@
           "naziv": "Susilica rublja Bosch WRB247CNBY",
           "barkod": "4242005528462",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Perilica rublja s gornjim punjenjem ELECTROLUX EW6T827E",
