@@ -5,7 +5,7 @@
   "datum": "2026-12-10",
   "status": "aktivan",
   "kreirano": "2026-12-10T16:50:26.197Z",
-  "azurirano": "2026-12-12T07:15:58.306Z",
+  "azurirano": "2026-12-12T07:24:15.760Z",
   "dokumenti": [
     {
       "naziv": "MSI 8191-101",
@@ -85,19 +85,19 @@
           "naziv": "Hladnjak kombinirani Gorenje NRK6182PS4",
           "barkod": "3838782421556",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Hladnjak kombinirani Hisense RB372N4AC2",
           "barkod": "6921727047427",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mikrovalna pecnica Hisense H23MOBS4HI",
           "barkod": "3838782853937",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Pecnica ugradbena Hisense HI4A8647DG",
@@ -151,7 +151,7 @@
           "naziv": "Perilica rublja HISENSE WF1I8042BWP2",
           "barkod": "6901101840226",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica rublja HISENSE WF3S9045BW1",
@@ -187,7 +187,7 @@
           "naziv": "Perilica rublja GORENJE WG484A31",
           "barkod": "3838783091871",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica rublja Hisense WF5S1045BW",
