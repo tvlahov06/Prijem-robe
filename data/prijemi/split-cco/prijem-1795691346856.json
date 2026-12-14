@@ -5,7 +5,7 @@
   "datum": "2026-12-14",
   "status": "aktivan",
   "kreirano": "2026-12-14T07:19:29.026Z",
-  "azurirano": "2026-12-14T07:33:36.114Z",
+  "azurirano": "2026-12-14T07:33:50.825Z",
   "dokumenti": [
     {
       "naziv": "Asbisc",
@@ -312,13 +312,13 @@
           "naziv": "CELLULARLINE KP IPHONE ADAPTER DUAL 2xUSB-C 35W",
           "barkod": "8018080453809",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE KUCNI PUNJAC IPHONE DUAL USB-A I USB-C 20W",
           "barkod": "8018080414091",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "CELLULARLINE PODATKOVNI KABEL MFI 120 CM",
@@ -348,7 +348,7 @@
           "naziv": "Kucni Punjac CELLULARLINE GaN+ Slim Dual 65W",
           "barkod": "8018080514067",
           "ocekivano": 5,
-          "skenirano": 1
+          "skenirano": 5
         },
         {
           "naziv": "Mis bezicni Trust Helox GXT929W bijeli",
