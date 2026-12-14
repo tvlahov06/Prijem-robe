@@ -5,7 +5,7 @@
   "datum": "2026-12-14",
   "status": "aktivan",
   "kreirano": "2026-12-14T07:19:29.026Z",
-  "azurirano": "2026-12-14T07:34:11.065Z",
+  "azurirano": "2026-12-14T07:34:21.143Z",
   "dokumenti": [
     {
       "naziv": "Asbisc",
@@ -282,13 +282,13 @@
           "naziv": "CELLULARLINE KABEL C-C 100W DISPLAY 200 CM BLACK",
           "barkod": "8018080456145",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "CELLULARLINE KABEL C-C 3.1 150 CM WHITE",
           "barkod": "8018080477218",
           "ocekivano": 8,
-          "skenirano": 7
+          "skenirano": 8
         },
         {
           "naziv": "CELLULARLINE KABEL MFI 60CM",
@@ -492,7 +492,7 @@
           "naziv": "USB-C na USB-C Kabel CELLULARLINE GaN+ 240W 120 cm Black",
           "barkod": "8018080513725",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 3
         },
         {
           "naziv": "Zastitna maska Cellularline, Clear Protect, Iphone 18 Pro Max",
