@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T06:36:31.937Z",
-  "azurirano": "2026-12-15T07:28:08.035Z",
+  "azurirano": "2026-12-15T07:28:11.082Z",
   "dokumenti": [
     {
       "naziv": "MSI 8210-101",
@@ -564,23 +564,6 @@
           "barkod": "4548736161481",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8237-101",
-      "stavke": [
-        {
-          "naziv": "HP Smart Tank 580 All-in-One (1F3Y2A) Color Inkjet MF pisac - Print, Scan, Copy, Wi-Fi, USB, CISS, A4",
-          "barkod": "196188530313",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Printer HP LaserJet M207dw, 8J9K9F",
-          "barkod": "0197961893083",
-          "ocekivano": 1,
-          "skenirano": 0
         }
       ]
     },
