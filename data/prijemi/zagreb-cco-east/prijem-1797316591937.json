@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T06:36:31.937Z",
-  "azurirano": "2026-12-15T07:28:18.306Z",
+  "azurirano": "2026-12-15T07:28:20.082Z",
   "dokumenti": [
     {
       "naziv": "MSI 8210-101",
@@ -564,41 +564,6 @@
           "barkod": "4548736161481",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8241-101",
-      "stavke": [
-        {
-          "naziv": "Televizor HISENSE 58E7S 2026, 147,3 cm (58\"), Hi-QLED, 4K UHD, Smart TV, VIDAA OS",
-          "barkod": "6942351431420",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Televizor HISENSE 50A6S 2026, 127 cm (50\"), DLED, 4K UHD, Smart TV, VIDAA OS",
-          "barkod": "6942351430263",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Televizor HISENSE 55E7S 2026, 139,7 cm (55\"), Hi-QLED, 4K Ultra HD 60 Hz, Smart TV, VIDAA OS",
-          "barkod": "6942351431352",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Televizor LG 55QNED72B3B 2026, 139,7 cm (55\"), QNED, AEU 4K UHD, Smart TV, webOS",
-          "barkod": "8806096715642",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "TCL QLED TV 43\" 43P7L, Google TV",
-          "barkod": "5901292530266",
-          "ocekivano": 2,
-          "skenirano": 0
         }
       ]
     }
