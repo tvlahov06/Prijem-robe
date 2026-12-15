@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T07:03:59.355Z",
-  "azurirano": "2026-12-15T08:55:30.460Z",
+  "azurirano": "2026-12-15T08:56:34.661Z",
   "dokumenti": [
     {
       "naziv": "MSI 8208-101",
@@ -32,19 +32,19 @@
           "naziv": "Televizor SAMSUNG UE43U8072HUXXH 2026, 109 cm XH (43\"), UHD, Smart TV, Tizen OS",
           "barkod": "8806097968962",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Televizor SAMSUNG UE43M70HAUXXH 2026, 109 cm (43\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
           "barkod": "8806097966722",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 3
         },
         {
           "naziv": "Televizor SAMSUNG UE65M70HAUXXH 2026, 164 cm (65\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
           "barkod": "8806097977728",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Televizor SAMSUNG QE65S90HAEXXH 2026, 164 cm (65\"), H* OLED, 4K UHD, Smart TV, Tizen OS",
@@ -62,13 +62,13 @@
           "naziv": "Televizor PHILIPS 65PUS7001 2026, 165,1 cm (65\"), LED, UHD 4K, Smart TV, Titan OS",
           "barkod": "8718863051634",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor PHILIPS 55PQS7801/12 2026, 139,7 cm (55\"), QLED, UHD 4K, Smart TV, Titan OS",
           "barkod": "8718863051672",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor HISENSE 32A5S 2026, 81,3 cm (32\"), Hi-QLED, FHD, Smart TV, VIDAA OS",
@@ -80,19 +80,19 @@
           "naziv": "Televizor HISENSE 43E7S 2026, 109,2 cm (43\"), Hi-QLED, 4K UHD, Smart TV, VIDAA OS",
           "barkod": "6942351430973",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TV LG 65NU850B3LA 165.1cm (65\"), LED, 4K UHD Smart AEU TV, webOS",
           "barkod": "8806096704585",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor SAMSUNG UE65U8072HUXXH 2026, 164 cm XH (65\"), UHD, Smart TV, Tizen OS",
           "barkod": "8806097969020",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor SAMSUNG QE50QN70HAUXXH 2026, 127 cm XXH (50\"), Neo QLED, 4K UHD, Smart TV, Tizen OS",
@@ -104,7 +104,7 @@
           "naziv": "Televizor SAMSUNG QE48S90HAEXXH 2026, 122 cm (48\"), H OLED, 4K UHD, Smart TV, Tizen OS",
           "barkod": "8806097952961",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor SAMSUNG QE55S90HAEXXH 2026, 139,7 cm H (55\"), OLED, 4K UHD, Smart TV, Tizen OS",
@@ -181,7 +181,7 @@
           "naziv": "Televizor SAMSUNG UE43M70HAUXXH 2026, 109 cm (43\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
           "barkod": "8806097966722",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor HISENSE 58E7S 2026, 147,3 cm (58\"), Hi-QLED, 4K UHD, Smart TV, VIDAA OS",
@@ -235,7 +235,7 @@
           "naziv": "Televizor LG OLED65C61LA 2026, 165,1 cm (65\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
           "barkod": "8806096685969",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Televizor LG OLED55G61LW 2026, 139,7 cm (55\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
@@ -247,7 +247,7 @@
           "naziv": "Televizor SAMSUNG QE65S90HAEXXH 2026, 164 cm (65\"), H* OLED, 4K UHD, Smart TV, Tizen OS",
           "barkod": "8806097962564",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         }
       ]
     },
