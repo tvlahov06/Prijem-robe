@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T07:03:59.355Z",
-  "azurirano": "2026-12-15T07:29:32.953Z",
+  "azurirano": "2026-12-15T07:29:38.524Z",
   "dokumenti": [
     {
       "naziv": "MSI 8208-101",
@@ -696,7 +696,7 @@
           "naziv": "Perilica rublja Bosch WGG242Z6BY",
           "barkod": "4242005449668",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Susilica rublja Gorenje G2DP8DW Slim",
@@ -738,7 +738,7 @@
           "naziv": "Susilica rublja Bosch WTH83256BY",
           "barkod": "4242005471263",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Susilica rublja ELECTROLUX EW7D394UE",
@@ -750,7 +750,7 @@
           "naziv": "Susilica rublja BOSCH WQN246D9BY, Serie 6, 9 kg susenje, toplinska pumpa, samocisteci kondenzator",
           "barkod": "4242005592623",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     }
