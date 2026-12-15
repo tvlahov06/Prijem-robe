@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T07:04:47.277Z",
-  "azurirano": "2026-12-15T08:51:44.753Z",
+  "azurirano": "2026-12-15T08:52:11.837Z",
   "dokumenti": [
     {
       "naziv": "MSI 8207-101",
@@ -438,7 +438,7 @@
           "naziv": "Sisac za bradu Philips BT7670/15",
           "barkod": "8720689029421",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "IPL depilator Philips BRC344/00 Lumea",
@@ -456,7 +456,7 @@
           "naziv": "Sisac za tijelo 20U1 Philips MG9557/15",
           "barkod": "8720689045094",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         }
       ]
     },
