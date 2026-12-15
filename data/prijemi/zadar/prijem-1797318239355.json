@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T07:03:59.355Z",
-  "azurirano": "2026-12-15T08:53:34.841Z",
+  "azurirano": "2026-12-15T08:53:45.478Z",
   "dokumenti": [
     {
       "naziv": "MSI 8208-101",
@@ -452,7 +452,7 @@
           "naziv": "USB STICK Kingston DataTraveler Exodia M 128GB, USB3.2",
           "barkod": "740617326376",
           "ocekivano": 10,
-          "skenirano": 1
+          "skenirano": 4
         },
         {
           "naziv": "Asus USB-C Mini Dock DC100",
@@ -560,7 +560,7 @@
           "naziv": "ADATA C906, 64GB, USB 2.0 plavi",
           "barkod": "4711085945082",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TP-Link UE300C USB Type-C na Ethernet adapter, USB 3.0 port, 10/100/1000",
