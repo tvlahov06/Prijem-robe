@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T06:36:31.937Z",
-  "azurirano": "2026-12-15T07:28:15.778Z",
+  "azurirano": "2026-12-15T07:28:18.306Z",
   "dokumenti": [
     {
       "naziv": "MSI 8210-101",
@@ -564,53 +564,6 @@
           "barkod": "4548736161481",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8240-101",
-      "stavke": [
-        {
-          "naziv": "Nintendo Switch 2 Carrying Case And Screen Protector",
-          "barkod": "045496321437",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Nintendo Switch 2 Console - Light Blue & Light Red Joy-Con",
-          "barkod": "5949106280914",
-          "ocekivano": 6,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Nintendo Switch 2 Joy-Con Wheel Pair",
-          "barkod": "0045496321383",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Super Mario Jamboree Switch 2",
-          "barkod": "0045496312855",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "The Legend of Zelda: Breath Of The Wild Switch 2",
-          "barkod": "0045496312664",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "The Legend of Zelda: Tears of the Kingdom Switch 2",
-          "barkod": "0045496312572",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Yoshi And The Mysterious Book Switch 2",
-          "barkod": "0045496314118",
-          "ocekivano": 1,
-          "skenirano": 0
         }
       ]
     },
