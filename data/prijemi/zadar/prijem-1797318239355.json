@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T07:03:59.355Z",
-  "azurirano": "2026-12-15T08:09:54.387Z",
+  "azurirano": "2026-12-15T08:10:00.126Z",
   "dokumenti": [
     {
       "naziv": "MSI 8208-101",
@@ -424,13 +424,13 @@
           "naziv": "Set Remington = Sisac za kosu, nos HC910",
           "barkod": "5038061135688",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Sisac za bradu Philips BT7670/15",
           "barkod": "8720689029421",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         }
       ]
     },
