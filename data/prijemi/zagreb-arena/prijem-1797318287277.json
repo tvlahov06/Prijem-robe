@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T07:04:47.277Z",
-  "azurirano": "2026-12-15T08:51:14.884Z",
+  "azurirano": "2026-12-15T08:51:44.753Z",
   "dokumenti": [
     {
       "naziv": "MSI 8207-101",
@@ -390,7 +390,7 @@
           "naziv": "Brijaci aparat Philips S3244/12",
           "barkod": "8720689018609",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Cetkica za zube Philips Sonicare HX7419/01 Sonicare Series 6500 DUO, Black & White",
@@ -402,7 +402,7 @@
           "naziv": "Sisac za tijelo 8U1 Philips MG3940/15",
           "barkod": "8720689026611",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pegla za kosu Loreal Professionnel Steampod 4.0",
