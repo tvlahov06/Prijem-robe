@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T06:36:31.937Z",
-  "azurirano": "2026-12-15T07:28:11.082Z",
+  "azurirano": "2026-12-15T07:28:13.034Z",
   "dokumenti": [
     {
       "naziv": "MSI 8210-101",
@@ -564,101 +564,6 @@
           "barkod": "4548736161481",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8238-101",
-      "stavke": [
-        {
-          "naziv": "Laptop ASUS Vivobook 15 X1504MA-BQ254W, 15.6\" IPS PU0 Full HD, Intel Core 5 320, 16 GB RAM, 512 GB SSD, Intel",
-          "barkod": "4711636786454",
-          "ocekivano": 4,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop LENOVO IdeaPad Slim 3, 82XQ01CUSC, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 1 TB",
-          "barkod": "199274826765",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop HP OmniBook 3 16-by0029nmx, 40.6cm (16\") IPS 2K, AMD Ryzen 5 40, 16 GB RAM, 512 GB SSD, AMD",
-          "barkod": "2010033340491",
-          "ocekivano": 3,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ASUS Vivobook 15 X1504VA-BQ4105, 15.6\" IPS Full EZ0 HD, Intel Core 5 120U, 16 GB RAM, 512 GB SSD, Intel",
-          "barkod": "4711636350433",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 15 NX.JXTEX.002, 39.6 cm (15.6\") IPS Full HD, AMD Ryzen 3 5400U, 8 GB RAM, 256 GB SSD,",
-          "barkod": "4711474955425",
-          "ocekivano": 3,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop Apple Macbook Neo Indigo, mhfg4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/512GB-CRO",
-          "barkod": "195950853049",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop Apple Macbook Neo Blush, mhfh4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
-          "barkod": "195950853513",
-          "ocekivano": 3,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 15 NX.DLPEX.002, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 16 GB RAM, 1 TB SSD,",
-          "barkod": "4711474830203",
-          "ocekivano": 4,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop HP 200 G2i, DZ5J1ET, 40.6cm (16\") WUXGA, Intel Core 5 120U, 16 GB RAM, 512 GB SSD, Intel Graphics,",
-          "barkod": "826581890737",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop Apple Macbook Neo Indigo, mhff4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
-          "barkod": "195950852578",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Laptop ACER Nitro V 15 NH.QZAEX.009, 39.6cm (15.6\") IPS Full HD 165Hz, Intel Core 9 270H, 16 GB RAM, 1 TB",
-          "barkod": "4711474900760",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Monitor 27\" ACER Nitro XF270U P1, UM.HX0EE.114, IPS 2K/WQHD, 144Hz, 1ms, AMD FreeSync, DisplayPort, 2x",
-          "barkod": "4711721097700",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Monitor 27\" ACER PREDATOR XB273U X2, UM.HX3EE.219, IPS 2K/WQHD, 210Hz, 0.5ms, AMD FreeSync Premium,",
-          "barkod": "4711474917980",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Monitor 23.8\" LENOVO ThinkVision S24-4e, 64B5KAT1EU, IPS Full HD, 100Hz, 4ms, VGA, HDMI",
-          "barkod": "0198156628701",
-          "ocekivano": 1,
-          "skenirano": 0
-        },
-        {
-          "naziv": "DELL 27\" monitor SE2726H, IPS Full HD, 144Hz, 4ms, ComfortView Plus, AMD FreeSync, 2x HDMI",
-          "barkod": "5397321028734",
-          "ocekivano": 1,
-          "skenirano": 0
         }
       ]
     },
