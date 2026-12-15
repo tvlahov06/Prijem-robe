@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T06:36:31.937Z",
-  "azurirano": "2026-12-15T07:07:46.250Z",
+  "azurirano": "2026-12-15T07:07:50.700Z",
   "dokumenti": [
     {
       "naziv": "MSI 8210-101",
@@ -300,7 +300,7 @@
           "naziv": "Tipkovnica Logitech K270 bezicna, USB, crna",
           "barkod": "5099206032842",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Podloga za mis Logitech Desk Mat Studio, siva",
@@ -318,7 +318,7 @@
           "naziv": "Tipkovnica Logitech MX Mechanical, bezicna, siva",
           "barkod": "5099206103122",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Tipkovnica Logitech G515 TKL black US",
