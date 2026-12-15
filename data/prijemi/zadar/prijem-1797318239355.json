@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T07:03:59.355Z",
-  "azurirano": "2026-12-15T08:46:15.398Z",
+  "azurirano": "2026-12-15T08:46:19.224Z",
   "dokumenti": [
     {
       "naziv": "MSI 8208-101",
@@ -672,13 +672,13 @@
           "naziv": "Ploca ugradbena Bosch PIX631HC1E",
           "barkod": "4242005394111",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pecnica ugradbena HISENSE BI64213SEPBG",
           "barkod": "3838782924477",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pecnica ugradbena Hisense HI4A8647DG",
