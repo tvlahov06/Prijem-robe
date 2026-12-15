@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T06:36:31.937Z",
-  "azurirano": "2026-12-15T07:28:13.034Z",
+  "azurirano": "2026-12-15T07:28:15.778Z",
   "dokumenti": [
     {
       "naziv": "MSI 8210-101",
@@ -564,47 +564,6 @@
           "barkod": "4548736161481",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8239-101",
-      "stavke": [
-        {
-          "naziv": "Ghost of Yotei PS5",
-          "barkod": "711719020233",
-          "ocekivano": 2,
-          "skenirano": 0
-        },
-        {
-          "naziv": "PS5 Pulse Explore wireless earbuds+",
-          "barkod": "711719598503",
-          "ocekivano": 4,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Paladone Playstation stolni nosac za slusalice sa svjetlom",
-          "barkod": "5056577751413",
-          "ocekivano": 3,
-          "skenirano": 0
-        },
-        {
-          "naziv": "Rayman Legends Retold Launch Edition PS5",
-          "barkod": "3307216313403",
-          "ocekivano": 5,
-          "skenirano": 0
-        },
-        {
-          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2",
-          "barkod": "711719028925",
-          "ocekivano": 12,
-          "skenirano": 0
-        },
-        {
-          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2 Midnight Black",
-          "barkod": "711719028888",
-          "ocekivano": 12,
-          "skenirano": 0
         }
       ]
     },
