@@ -5,7 +5,7 @@
   "datum": "2026-12-16",
   "status": "aktivan",
   "kreirano": "2026-12-16T07:28:38.882Z",
-  "azurirano": "2026-12-16T08:15:12.378Z",
+  "azurirano": "2026-12-16T08:15:18.297Z",
   "dokumenti": [
     {
       "naziv": "MSI 8290-101",
@@ -788,13 +788,13 @@
           "naziv": "Mobitel Apple iPhone 17 512GB Lavender",
           "barkod": "195950645132",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mobitel Apple iPhone 18 Pro Max 512GB Silver",
           "barkod": "195951410074",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
