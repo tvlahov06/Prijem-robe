@@ -5,7 +5,7 @@
   "datum": "2026-12-16",
   "status": "aktivan",
   "kreirano": "2026-12-16T07:28:38.882Z",
-  "azurirano": "2026-12-16T07:59:14.842Z",
+  "azurirano": "2026-12-16T07:59:27.838Z",
   "dokumenti": [
     {
       "naziv": "MSI 8290-101",
@@ -520,7 +520,7 @@
           "naziv": "Brijaci aparat Philips X3001/00",
           "barkod": "8720689018920",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Pegla za kosu Loreal Professionnel Steampod 4.0",
@@ -550,7 +550,7 @@
           "naziv": "Brijaci aparat Philips OneBlade QP235/50 nastavci lice",
           "barkod": "8720689045612",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         }
       ]
     },
