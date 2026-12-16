@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-16T17:24:56.057Z",
+  "azurirano": "2026-12-16T17:25:32.807Z",
   "dokumenti": [
     {
       "naziv": "MSI 8213-101",
@@ -903,7 +903,7 @@
           "naziv": "Soundbar Sony HT-B600 BRAVIA Theatre Bar 6 Dolby Atmos",
           "barkod": "4548736165328",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Slusalice Sony bezicne s funkcijom ponistavanja buke E7 WH-CH730N/C",
@@ -1365,7 +1365,7 @@
           "naziv": "Soundbar Sony HT-B600 BRAVIA Theatre Bar 6 Dolby Atmos",
           "barkod": "4548736165328",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
