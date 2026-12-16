@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-16T19:13:14.102Z",
+  "azurirano": "2026-12-16T19:13:33.301Z",
   "dokumenti": [
     {
       "naziv": "MSI 8214-101",
@@ -1277,13 +1277,13 @@
           "naziv": "Splatoon Raiders Switch 2",
           "barkod": "0045496314309",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "The Legend of Zelda: Tears of the Kingdom Switch 2",
           "barkod": "0045496312572",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
