@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "Roba u dolasku [MSI 8236 -> MSI 8241]",
   "datum": "2026-12-15",
-  "status": "zavrsen",
+  "status": "aktivan",
   "kreirano": "2026-12-15T13:42:53.929Z",
-  "azurirano": "2026-12-16T08:31:47.864Z",
+  "azurirano": "2026-12-16T08:34:41.436Z",
   "dokumenti": [
     {
       "naziv": "MSI 8236-101",
@@ -427,6 +427,5 @@
         }
       ]
     }
-  ],
-  "zavrseno": "2026-12-16T08:31:47.864Z"
+  ]
 }
