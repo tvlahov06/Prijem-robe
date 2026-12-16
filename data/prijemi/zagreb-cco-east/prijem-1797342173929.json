@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T13:42:53.929Z",
-  "azurirano": "2026-12-16T08:20:19.112Z",
+  "azurirano": "2026-12-16T08:20:25.061Z",
   "dokumenti": [
     {
       "naziv": "MSI 8236-101",
@@ -26,7 +26,7 @@
           "naziv": "Usisavac robot Philips XU2100/25",
           "barkod": "8720389064999",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Aparat za kavu Philips EP2331/10 espresso",
