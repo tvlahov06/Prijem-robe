@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-16T19:28:30.905Z",
+  "azurirano": "2026-12-16T19:28:53.702Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -750,113 +750,6 @@
           "barkod": "5025155117187",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8293-101",
-      "stavke": [
-        {
-          "naziv": "Laptop ASUS Vivobook 15 X1504MA-BQ254W, 15.6\" IPS PU0 Full HD, Intel Core 5 320, 16 GB RAM, 512 GB SSD, Intel",
-          "barkod": "4711636786454",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Laptop LENOVO IdeaPad Slim 3, 82XQ01CUSC, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 1 TB",
-          "barkod": "199274826765",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Laptop HP 200 G2a, E6KW4ET, 40.6cm (16\") WUXGA, AMD Ryzen 5 216, 16 GB RAM, 512 GB SSD, AMD Radeon 740M",
-          "barkod": "885981663426",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Laptop HP OmniBook 3 16-by0029nmx, 40.6cm (16\") IPS 2K, AMD Ryzen 5 40, 16 GB RAM, 512 GB SSD, AMD",
-          "barkod": "2010033340491",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Laptop ASUS Vivobook 15 X1504VA-BQ4105, 15.6\" IPS Full EZ0 HD, Intel Core 5 120U, 16 GB RAM, 512 GB SSD, Intel",
-          "barkod": "4711636350433",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop HP 255R G10 CV4Q5ET, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 7735U, 16 GB RAM, 1 TB SSD, AMD",
-          "barkod": "199764603715",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop Apple Macbook Neo Indigo, mhfg4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/512GB-CRO",
-          "barkod": "195950853049",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop Apple Macbook Neo Blush, mhfh4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
-          "barkod": "195950853513",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Laptop ACER Aspire Lite 15 NX.DLPEX.002, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 16 GB RAM, 1 TB SSD,",
-          "barkod": "4711474830203",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Laptop ASUS Vivobook S14 S5408QA-TM274W, 14\" IPS PH0 WUXGA, Snapdragon X X1-26-101, 8 GB RAM, 256 GB",
-          "barkod": "4711636681476",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Laptop LENOVO LOQ Essential, 83S000A7SC, 39.6cm (15.6\") IPS Full HD 144Hz, AMD Ryzen 5 150, 16 GB RAM,",
-          "barkod": "199274270841",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Laptop Apple Macbook Air Starlight, mdvd4cr/a, /M5/16GB/512GB-CRO",
-          "barkod": "195950695502",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Monitor 27\" ACER Nitro XF270U P1, UM.HX0EE.114, IPS 2K/WQHD, 144Hz, 1ms, AMD FreeSync, DisplayPort, 2x",
-          "barkod": "4711721097700",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Monitor 27\" ACER PREDATOR XB273U X2, UM.HX3EE.219, IPS 2K/WQHD, 210Hz, 0.5ms, AMD FreeSync Premium,",
-          "barkod": "4711474917980",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Monitor 27\" ACER Nitro KG270 W5, UM.HX0EE.506, IPS Full HD, 260Hz, 0.5ms, AMD FreeSync Premium, DisplayPort,",
-          "barkod": "4711474998835",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Monitor 23.8\" LENOVO ThinkVision S24-4e, 64B5KAT1EU, IPS Full HD, 100Hz, 4ms, VGA, HDMI",
-          "barkod": "0198156628701",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "DELL 27\" monitor SE2726H, IPS Full HD, 144Hz, 4ms, ComfortView Plus, AMD FreeSync, 2x HDMI",
-          "barkod": "5397321028734",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
