@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-16T18:01:00.627Z",
+  "azurirano": "2026-12-16T18:01:25.376Z",
   "dokumenti": [
     {
       "naziv": "MSI 8214-101",
@@ -1142,17 +1142,6 @@
           "barkod": "194850677267",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8283-101",
-      "stavke": [
-        {
-          "naziv": "GTA VI PS5",
-          "barkod": "5026555439800",
-          "ocekivano": 45,
-          "skenirano": 45
         }
       ]
     },
