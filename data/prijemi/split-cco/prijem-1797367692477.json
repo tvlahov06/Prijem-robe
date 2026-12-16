@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-16T17:45:56.498Z",
+  "azurirano": "2026-12-16T17:55:44.766Z",
   "dokumenti": [
     {
       "naziv": "MSI 8213-101",
@@ -903,7 +903,7 @@
           "naziv": "Soundbar Sony HT-B600 BRAVIA Theatre Bar 6 Dolby Atmos",
           "barkod": "4548736165328",
           "ocekivano": 1,
-          "skenirano": 1
+          "skenirano": 0
         },
         {
           "naziv": "Slusalice Sony bezicne s funkcijom ponistavanja buke E7 WH-CH730N/C",
@@ -1301,7 +1301,7 @@
           "naziv": "Televizor PHILIPS 65PQS8501 2026, 165,1 cm (65\"), QLED, UHD 4K, Smart TV, Titan OS, Ambilight",
           "barkod": "8718863051764",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TV LG 32LQ63006LA 81.3cm (32\"), LED, FHD, webOS",
@@ -1342,7 +1342,7 @@
           "naziv": "GTA VI PS5",
           "barkod": "5026555439800",
           "ocekivano": 45,
-          "skenirano": 0
+          "skenirano": 14
         }
       ]
     },
@@ -1365,7 +1365,7 @@
           "naziv": "Soundbar Sony HT-B600 BRAVIA Theatre Bar 6 Dolby Atmos",
           "barkod": "4548736165328",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         }
       ]
     },
