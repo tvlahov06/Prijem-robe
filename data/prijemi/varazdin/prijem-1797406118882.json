@@ -5,7 +5,7 @@
   "datum": "2026-12-16",
   "status": "aktivan",
   "kreirano": "2026-12-16T07:28:38.882Z",
-  "azurirano": "2026-12-16T08:11:27.838Z",
+  "azurirano": "2026-12-16T08:11:57.307Z",
   "dokumenti": [
     {
       "naziv": "MSI 8290-101",
@@ -650,19 +650,19 @@
           "naziv": "Mobitel Samsung Galaxy A37 5G 6GB/128GB dual SIM ljubicasti",
           "barkod": "8806099035341",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Mobitel Samsung Galaxy A18 4GB/128GB dual SIM crni",
           "barkod": "8806099456917",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Sat Samsung Galaxy Watch9 44mm srebrni",
           "barkod": "8806099326777",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "fotoaparat Fujifilm Instax Mini 13 zeleni",
@@ -716,7 +716,7 @@
           "naziv": "Mobitel Samsung Galaxy A37 5G 6GB/128GB dual SIM sivi",
           "barkod": "8806099113476",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Tablet Samsung Galaxy Tab S12 Ultra WiFi 12GB/256GB sivi",
