@@ -5,7 +5,7 @@
   "datum": "2026-12-16",
   "status": "aktivan",
   "kreirano": "2026-12-16T07:28:38.882Z",
-  "azurirano": "2026-12-16T08:08:33.656Z",
+  "azurirano": "2026-12-16T08:09:14.637Z",
   "dokumenti": [
     {
       "naziv": "MSI 8290-101",
@@ -626,19 +626,19 @@
           "naziv": "Mobitel Samsung Galaxy A17 4GB/128GB dual SIM sivi",
           "barkod": "8806097651079",
           "ocekivano": 10,
-          "skenirano": 0
+          "skenirano": 10
         },
         {
           "naziv": "Mobitel Samsung Galaxy A17 4GB/128GB dual SIM crni",
           "barkod": "8806097651000",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 5
         },
         {
           "naziv": "Mobitel Samsung Galaxy A37 5G 6GB/128GB dual SIM sivi",
           "barkod": "8806099035259",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Sat Samsung Galaxy Watch Ultra2 srebrni",
