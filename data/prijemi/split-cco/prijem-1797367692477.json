@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-16T19:29:14.523Z",
+  "azurirano": "2026-12-16T19:29:38.237Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -750,65 +750,6 @@
           "barkod": "5025155117187",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8295-101",
-      "stavke": [
-        {
-          "naziv": "Minecraft Starter Collection Refresh PS4 F33",
-          "barkod": "711719704096",
-          "ocekivano": 10,
-          "skenirano": 10
-        },
-        {
-          "naziv": "Star Wars Jedi: Survivor PS5 D15",
-          "barkod": "5030948124303",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "PlayStation Portal remote player",
-          "barkod": "711719582267",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Ghost of Yotei PS5",
-          "barkod": "711719020233",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Paladone Astrobot Embossed 3D salica",
-          "barkod": "5056577769623",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Rayman Legends Retold Launch Edition PS5",
-          "barkod": "3307216313403",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Paladone Minecraft Creeper dekica i jastuk",
-          "barkod": "5056577740226",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2",
-          "barkod": "711719028925",
-          "ocekivano": 12,
-          "skenirano": 12
-        },
-        {
-          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2 Midnight Black",
-          "barkod": "711719028888",
-          "ocekivano": 12,
-          "skenirano": 12
         }
       ]
     }
