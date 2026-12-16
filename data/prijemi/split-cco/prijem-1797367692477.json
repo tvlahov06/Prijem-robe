@@ -5,7 +5,7 @@
   "datum": "2026-12-15",
   "status": "aktivan",
   "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-16T19:28:53.702Z",
+  "azurirano": "2026-12-16T19:29:14.523Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -750,41 +750,6 @@
           "barkod": "5025155117187",
           "ocekivano": 1,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8294-101",
-      "stavke": [
-        {
-          "naziv": "Nintendo Switch 2 Carrying Case And Screen Protector",
-          "barkod": "045496321437",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Nintendo Switch 2 Console - Light Blue & Light Red Joy-Con",
-          "barkod": "5949106280914",
-          "ocekivano": 6,
-          "skenirano": 6
-        },
-        {
-          "naziv": "Nintendo Switch 2 Joy-Con Wheel Pair",
-          "barkod": "0045496321383",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Splatoon Raiders Switch 2",
-          "barkod": "0045496314309",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "The Legend of Zelda: Tears of the Kingdom Switch 2",
-          "barkod": "0045496312572",
-          "ocekivano": 1,
-          "skenirano": 1
         }
       ]
     },
