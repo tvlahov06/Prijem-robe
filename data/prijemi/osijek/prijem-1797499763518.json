@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T09:29:23.518Z",
-  "azurirano": "2026-12-17T11:51:53.430Z",
+  "azurirano": "2026-12-17T11:52:09.095Z",
   "dokumenti": [
     {
       "naziv": "MSI 8227-101",
@@ -197,7 +197,7 @@
           "naziv": "Mobitel Samsung Galaxy A17 4GB/128GB dual SIM crni",
           "barkod": "8806097651000",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 5
         },
         {
           "naziv": "Mobitel Samsung Galaxy A18 4GB/128GB dual SIM srebrni",
@@ -227,7 +227,7 @@
           "naziv": "Mobitel Samsung Galaxy A37 5G 6GB/128GB dual SIM tamno zeleni",
           "barkod": "8806099035426",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 3
         },
         {
           "naziv": "Mobitel Samsung Galaxy A37 5G 6GB/128GB dual SIM ljubicasti",
@@ -461,7 +461,7 @@
           "naziv": "Mobitel Apple iPhone 18 Pro Max 512GB Black",
           "barkod": "195951410067",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Akcijska kamera Insta360 X5 Standard Bundle",
