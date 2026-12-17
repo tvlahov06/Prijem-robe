@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T15:28:51.504Z",
-  "azurirano": "2026-12-17T15:41:28.348Z",
+  "azurirano": "2026-12-17T15:41:42.386Z",
   "dokumenti": [
     {
       "naziv": "logista1712",
@@ -62,7 +62,7 @@
           "naziv": "ANKER kucni punjac 33W, 1xUSB-C/1xUSB-A, crni",
           "barkod": "0194644125639",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "CELLULARLINE ZASTITNO STAKLO GALAXY A16 4G/5G",
@@ -212,7 +212,7 @@
           "naziv": "Kabel MANHATTAN HDMI 8K@60Hz Certified Ultra High Speed with Ethernet, 1m",
           "barkod": "766623394956",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Kabel MANHATTAN HDMI 8K@60Hz Certified Ultra High Speed with Ethernet, 3m",
@@ -224,7 +224,7 @@
           "naziv": "Slusalice SOUNDCORE TWS R60i NC Bluetooth Bijele",
           "barkod": "0194644269487",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Slusalice SOUNDCORE TWS R60i NC Bluetooth Crne",
@@ -272,7 +272,7 @@
           "naziv": "Zastitna Maska PANZERGLASS, Urban Combat Samsung Galaxy S26 ULTRA, Prozirna",
           "barkod": "5715685034190",
           "ocekivano": 6,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     }
