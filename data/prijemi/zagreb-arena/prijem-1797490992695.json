@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T07:03:12.695Z",
-  "azurirano": "2026-12-17T13:38:36.444Z",
+  "azurirano": "2026-12-17T13:38:49.705Z",
   "dokumenti": [
     {
       "naziv": "MSI 8274-101",
@@ -859,13 +859,13 @@
           "naziv": "Laptop LENOVO IdeaPad Slim 3, 82XM01ACSC, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 16 GB RAM, 512",
           "barkod": "199276322814",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Laptop ASUS Vivobook 15 X1504MA-BQ254W, 15.6\" IPS PU0 Full HD, Intel Core 5 320, 16 GB RAM, 512 GB SSD, Intel",
           "barkod": "4711636786454",
           "ocekivano": 5,
-          "skenirano": 4
+          "skenirano": 5
         },
         {
           "naziv": "Laptop HP OmniBook 3 16-by0029nmx, 40.6cm (16\") IPS 2K, AMD Ryzen 5 40, 16 GB RAM, 512 GB SSD, AMD",
@@ -919,7 +919,7 @@
           "naziv": "Laptop ACER Aspire Lite 15 NX.DLPEX.002, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 16 GB RAM, 1 TB SSD,",
           "barkod": "4711474830203",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Laptop HP 200 G2i, DZ5J1ET, 40.6cm (16\") WUXGA, Intel Core 5 120U, 16 GB RAM, 512 GB SSD, Intel Graphics,",
@@ -931,13 +931,13 @@
           "naziv": "Laptop LENOVO Yoga Slim 7 83QS001WSC, 35.6cm (14\") OLED WUXGA, AMD Ryzen AI 5 430, 16 GB RAM, 1 TB SSD,",
           "barkod": "199274383077",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Laptop Apple Macbook Neo Indigo, mhff4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
           "barkod": "195950852578",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Laptop ACER Aspire Go 15 NX.J7XEX.00S, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 32 GB RAM, 512 GB",
@@ -949,7 +949,7 @@
           "naziv": "Laptop ACER Nitro V 15 NH.QZAEX.009, 39.6cm (15.6\") IPS Full HD 165Hz, Intel Core 9 270H, 16 GB RAM, 1 TB",
           "barkod": "4711474900760",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Laptop HP 255R G10, CV4Q2ET, 39.6 cm (15.6\") IPS FHD, AMD Ryzen 7 7735U, 16 GB RAM, 512 GB SSD, AMD",
@@ -979,7 +979,7 @@
           "naziv": "Laptop Apple Macbook Neo Silver, mhfc4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/512GB-CRO",
           "barkod": "195950851168",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Monitor 27\" ACER Nitro XF270U P1, UM.HX0EE.114, IPS 2K/WQHD, 144Hz, 1ms, AMD FreeSync, DisplayPort, 2x",
