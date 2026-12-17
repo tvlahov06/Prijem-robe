@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T10:14:08.099Z",
-  "azurirano": "2026-12-17T14:49:02.246Z",
+  "azurirano": "2026-12-17T14:49:16.045Z",
   "dokumenti": [
     {
       "naziv": "MSI 8302-101",
@@ -156,7 +156,7 @@
           "naziv": "Mikrofon VIVAX MC-2",
           "barkod": "3856032101454",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "USB STICK Kingston DataTraveler Exodia M 128GB, USB3.2",
