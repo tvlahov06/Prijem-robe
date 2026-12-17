@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T15:28:51.504Z",
-  "azurirano": "2026-12-17T15:41:04.390Z",
+  "azurirano": "2026-12-17T15:41:12.276Z",
   "dokumenti": [
     {
       "naziv": "logista1712",
@@ -194,7 +194,7 @@
           "naziv": "Kabel MANHATTAN DisplayPort 4K@60Hz (DP), 1m",
           "barkod": "766623356794",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Kabel MANHATTAN HDMI 4K@30Hz High Speed with Ethernet, 1m",
@@ -218,7 +218,7 @@
           "naziv": "Kabel MANHATTAN HDMI 8K@60Hz Certified Ultra High Speed with Ethernet, 3m",
           "barkod": "766623394970",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 3
         },
         {
           "naziv": "Slusalice SOUNDCORE TWS R60i NC Bluetooth Bijele",
