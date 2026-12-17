@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T07:03:12.695Z",
-  "azurirano": "2026-12-17T11:50:14.668Z",
+  "azurirano": "2026-12-17T11:53:05.812Z",
   "dokumenti": [
     {
       "naziv": "MSI 8274-101",
@@ -284,7 +284,7 @@
           "naziv": "Apple Watch Series 12 GPS 46mm Black Aluminium Case with Black Sport Band - M/L",
           "barkod": "195951227269",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mobitel Apple iPhone 18 Pro Max 512GB Black",
@@ -356,13 +356,13 @@
           "naziv": "Apple Watch SE3 v2 GPS 40mm Midnight Aluminium Case with Navy Blue Sport Band - S/M",
           "barkod": "195951258997",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Apple Watch Series 12 GPS 46mm Space Grey Aluminium Case with Navy Blue Sport Band - M/L",
           "barkod": "195951226866",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
