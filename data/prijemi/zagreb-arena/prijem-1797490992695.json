@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T07:03:12.695Z",
-  "azurirano": "2026-12-17T11:58:16.557Z",
+  "azurirano": "2026-12-17T11:58:22.461Z",
   "dokumenti": [
     {
       "naziv": "MSI 8274-101",
@@ -397,7 +397,7 @@
           "naziv": "Televizor SONY K43S25M2PB 2026, 108 cm (43\"), Bravia 2 EI II, 4K Google TV",
           "barkod": "4548736180420",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TV SONY K50XR35M2PB, 126 cm (50''), Bravia 3 II, 4K CEI Google TV",
@@ -421,13 +421,13 @@
           "naziv": "Soundbar Sony HT-B600 BRAVIA Theatre Bar 6 Dolby Atmos",
           "barkod": "4548736165328",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Soundbar Sony HT-S60 BRAVIA Theatre System 6 Dolby Atmos",
           "barkod": "4548736165427",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Soundbar Sony HT-A9000 BRAVIA Theatre Bar 9 Dolby Atmos",
