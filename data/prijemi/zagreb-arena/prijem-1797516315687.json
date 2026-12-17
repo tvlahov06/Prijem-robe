@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-arena",
   "naziv": "17.12.",
   "datum": "2026-12-17",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-17T14:05:15.687Z",
-  "azurirano": "2026-12-17T14:30:04.083Z",
+  "azurirano": "2026-12-17T14:36:36.154Z",
   "dokumenti": [
     {
       "naziv": "MSI 8378-101",
@@ -143,5 +143,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-17T14:36:36.154Z"
 }
