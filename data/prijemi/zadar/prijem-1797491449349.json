@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T07:10:49.349Z",
-  "azurirano": "2026-12-17T09:01:02.744Z",
+  "azurirano": "2026-12-17T09:01:05.841Z",
   "dokumenti": [
     {
       "naziv": "MSI 8249-101",
@@ -961,7 +961,7 @@
           "naziv": "Mis MS NEMESIS T-101C",
           "barkod": "3856032100723",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TP-Link RE500X, AX1500, Wi-Fi pojacivac signala, gigabit",
