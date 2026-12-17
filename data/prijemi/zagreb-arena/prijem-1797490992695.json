@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T07:03:12.695Z",
-  "azurirano": "2026-12-17T12:19:00.993Z",
+  "azurirano": "2026-12-17T12:20:40.829Z",
   "dokumenti": [
     {
       "naziv": "MSI 8274-101",
@@ -478,7 +478,7 @@
           "naziv": "Glacalo Tefal FV8042E0",
           "barkod": "3121040086469",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Parna postaja Gorenje SGK3000BKB",
@@ -490,7 +490,7 @@
           "naziv": "Osvjezivac odjece Philips STH5010/70",
           "barkod": "8720389043819",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         }
       ]
     },
