@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T09:29:23.518Z",
-  "azurirano": "2026-12-17T13:51:39.528Z",
+  "azurirano": "2026-12-17T13:51:47.910Z",
   "dokumenti": [
     {
       "naziv": "MSI 8227-101",
@@ -866,7 +866,7 @@
           "naziv": "Usisavac robot Philips XU2100/25",
           "barkod": "8720389064999",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Uredaj za uklanjanje mrlja Rowenta IN7021F0 Clean It Hot & Cold",
@@ -1016,7 +1016,7 @@
           "naziv": "Mikser rucni Philips HR3740/00 bijelo-sivi 450W",
           "barkod": "8710103795582",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Aparat za izradu tjestenine Philips HR2665/96",
