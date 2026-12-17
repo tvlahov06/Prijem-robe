@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T07:03:12.695Z",
-  "azurirano": "2026-12-17T12:48:47.070Z",
+  "azurirano": "2026-12-17T12:48:54.943Z",
   "dokumenti": [
     {
       "naziv": "MSI 8274-101",
@@ -895,13 +895,13 @@
           "naziv": "Laptop Apple Macbook Neo Indigo, mhfg4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/512GB-CRO",
           "barkod": "195950853049",
           "ocekivano": 4,
-          "skenirano": 1
+          "skenirano": 4
         },
         {
           "naziv": "Laptop Apple Macbook Neo Blush, mhfh4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
           "barkod": "195950853513",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 4
         },
         {
           "naziv": "Laptop ASUS TUF Gaming F16 FX607VU-TU446, 16\" IPS XM0 WUXGA 144Hz, Intel Core 5 210H, 16 GB RAM, 512 GB",
@@ -913,7 +913,7 @@
           "naziv": "Laptop Apple Macbook Neo Silver, mhfa4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
           "barkod": "195950850697",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Laptop ACER Aspire Lite 15 NX.DLPEX.002, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 16 GB RAM, 1 TB SSD,",
