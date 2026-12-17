@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T09:29:23.518Z",
-  "azurirano": "2026-12-17T12:31:58.495Z",
+  "azurirano": "2026-12-17T12:39:50.200Z",
   "dokumenti": [
     {
       "naziv": "MSI 8227-101",
@@ -20,7 +20,7 @@
           "naziv": "Televizor SAMSUNG UE55M80HAUXXH 2026, 139 cm (55\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
           "barkod": "8806099014230",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Televizor SAMSUNG UE43U8072HUXXH 2026, 109 cm XH (43\"), UHD, Smart TV, Tizen OS",
@@ -50,7 +50,7 @@
           "naziv": "Televizor LG 50QNED72B3B 2026, 127 cm (50\"), QNED, 4K AEU UHD, Smart TV, webOS",
           "barkod": "8806096733790",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "TV LG 55NU850B3LA 139.7cm (55\"), LED, 4K UHD Smart AEU TV, webOS",
@@ -98,7 +98,7 @@
           "naziv": "Televizor SAMSUNG UE50U8072HUXXH 2026, 127 cm XH (50\"), UHD, Smart TV, Tizen OS",
           "barkod": "8806097978244",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         }
       ]
     },
