@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T09:29:23.518Z",
-  "azurirano": "2026-12-17T13:56:03.311Z",
+  "azurirano": "2026-12-17T13:56:30.111Z",
   "dokumenti": [
     {
       "naziv": "MSI 8288-101",
@@ -468,41 +468,6 @@
         {
           "naziv": "Kompletno rjesenje za glacanje Philips AIS8540 All-In-One",
           "barkod": "8720389023026",
-          "ocekivano": 2,
-          "skenirano": 2
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8304-101",
-      "stavke": [
-        {
-          "naziv": "Televizor HISENSE 58E7S 2026, 147,3 cm (58\"), Hi-QLED, 4K UHD, Smart TV, VIDAA OS",
-          "barkod": "6942351431420",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Televizor SONY K43S25M2PB 2026, 108 cm (43\"), Bravia 2 EI II, 4K Google TV",
-          "barkod": "4548736180420",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "TV LG 32LQ63006LA 81.3cm (32\"), LED, FHD, webOS",
-          "barkod": "8806091636959",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor LG OLED48C61LA 2026, 121,9 cm (48\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
-          "barkod": "8806096706046",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Televizor TCL 32S5L 2026, 32\", QLED, Google TV",
-          "barkod": "5901292530389",
           "ocekivano": 2,
           "skenirano": 2
         }
