@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T07:10:49.349Z",
-  "azurirano": "2026-12-17T09:01:23.398Z",
+  "azurirano": "2026-12-17T09:01:29.432Z",
   "dokumenti": [
     {
       "naziv": "MSI 8249-101",
@@ -841,7 +841,7 @@
           "naziv": "USB STICK Kingston DataTraveler Exodia M 64GB, USB3.2",
           "barkod": "740617326260",
           "ocekivano": 5,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Asus USB-C Mini Dock DC100",
@@ -883,7 +883,7 @@
           "naziv": "Memorijska kartica Kingston 64GB micSDHC Canvas Select Plus G3 100R+A",
           "barkod": "740617348408",
           "ocekivano": 5,
-          "skenirano": 4
+          "skenirano": 5
         },
         {
           "naziv": "White Shark TIPKOVNICA GK-006112 NAGAMAKI R-RED.SW Crna-Mehanicka / HR-RED.SW",
@@ -943,7 +943,7 @@
           "naziv": "USB STICK Kingston DataTraveler Exodia M 256GB, USB3.2",
           "barkod": "740617326383",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "HP HyperX PF Has 2 Core Wireless - Gaming Mouse Black",
