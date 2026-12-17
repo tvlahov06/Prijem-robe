@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T10:14:08.099Z",
-  "azurirano": "2026-12-17T14:06:46.383Z",
+  "azurirano": "2026-12-17T14:06:58.801Z",
   "dokumenti": [
     {
       "naziv": "MSI 8302-101",
@@ -567,7 +567,7 @@
           "naziv": "Punjac Asus 65W USB Type-C GaN + 150cm USB-C kabel, 010 90XB09",
           "barkod": "4711387472804",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Zastitna folija za Samsung Galaxy Z Flip7 2 komada",
@@ -627,7 +627,7 @@
           "naziv": "fotoaparat Fujifilm Instax Mini 13 zeleni",
           "barkod": "4547410564860",
           "ocekivano": 5,
-          "skenirano": 1
+          "skenirano": 5
         },
         {
           "naziv": "Mobitel Samsung Galaxy S26 5G 12/256GB crni",
@@ -783,7 +783,7 @@
           "naziv": "ANKER GaN Prime punjac, 67W, 2xUSB-C/1xUSB-A, sivi",
           "barkod": "0194644187576",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Zastitna folija za Samsung Galaxy Fold8 Ultra prozirna 2 komada",
@@ -801,7 +801,7 @@
           "naziv": "Instant fotoaparat Fujifilm Instax Mini 12 bijeli",
           "barkod": "4547410489095",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Silikonska maska s remenom za Samsung Galaxy S25 siva",
