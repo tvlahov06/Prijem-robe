@@ -5,7 +5,7 @@
   "datum": "2026-12-17",
   "status": "aktivan",
   "kreirano": "2026-12-17T09:29:23.518Z",
-  "azurirano": "2026-12-17T10:45:52.819Z",
+  "azurirano": "2026-12-17T10:45:55.952Z",
   "dokumenti": [
     {
       "naziv": "MSI 8227-101",
@@ -1307,13 +1307,13 @@
           "naziv": "TV LG 32LQ63006LA 81.3cm (32\"), LED, FHD, webOS",
           "barkod": "8806091636959",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor LG OLED48C61LA 2026, 121,9 cm (48\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
           "barkod": "8806096706046",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor TCL 32S5L 2026, 32\", QLED, Google TV",
