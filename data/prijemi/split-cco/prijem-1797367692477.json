@@ -3,9 +3,9 @@
   "poslovnica": "split-cco",
   "naziv": "Roba u dolasku",
   "datum": "2026-12-15",
-  "status": "zavrsen",
+  "status": "aktivan",
   "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-16T19:56:10.876Z",
+  "azurirano": "2026-12-18T06:30:16.747Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -753,6 +753,5 @@
         }
       ]
     }
-  ],
-  "zavrseno": "2026-12-16T19:56:10.876Z"
+  ]
 }
