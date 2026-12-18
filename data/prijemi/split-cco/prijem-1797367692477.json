@@ -5,7 +5,7 @@
   "datum": "2026-12-18",
   "status": "aktivan",
   "kreirano": "2026-12-18T11:10:56.793Z",
-  "azurirano": "2026-12-18T19:08:28.038Z",
+  "azurirano": "2026-12-18T19:08:33.203Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -492,7 +492,7 @@
           "naziv": "Usisavac Rowenta RO4B63EA",
           "barkod": "3221616093133",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac Philips XC8057/01 Aqua Plus",
