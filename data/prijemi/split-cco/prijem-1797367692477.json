@@ -2,10 +2,10 @@
   "id": "prijem-1797367692477",
   "poslovnica": "split-cco",
   "naziv": "Roba u dolasku",
-  "datum": "2026-12-15",
+  "datum": "2026-12-18",
   "status": "aktivan",
-  "kreirano": "2026-12-15T20:48:12.477Z",
-  "azurirano": "2026-12-18T06:30:16.747Z",
+  "kreirano": "2026-12-18T11:10:56.793Z",
+  "azurirano": "2026-12-18T11:10:56.793Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -749,6 +749,490 @@
           "naziv": "Uredaj za oblikovanje kose Dyson Airwrap i.d. Ceramic Pink/Rose Gold",
           "barkod": "5025155117187",
           "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8329-101",
+      "stavke": [
+        {
+          "naziv": "Slusalice Huawei FreeBuds SE 3 Black (ULC-CT020)",
+          "barkod": "6942103140112",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "SBOX Zidni stalak",
+          "barkod": "0616320533816",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Soundbar LG S40T",
+          "barkod": "8806091960320",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Gramofon LENCO LS-10BK, RCA izlaz, 3.5mm, zvucnici 2x 6W, crni",
+          "barkod": "8711902040965",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "LG soundbar S70TR",
+          "barkod": "8806096575277",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice HyperX Cloud Stinger 2 Core Wired Gaming Headset",
+          "barkod": "196548418183",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Gramofon LENCO L-30BK, RCA izlaz, USB B PC kodiranje,",
+          "barkod": "8711902037552",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mikrofon VIVAX MC-2",
+          "barkod": "3856032101454",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Gramofon LENCO LS-10WD, RCA izlaz, 3.5mm, zvucnici 2x 6W, wood",
+          "barkod": "8711902040958",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Gramofon LENCO LS-470WA, Bluetooth, RCA izlaz, USB B, AUX in, zvucnici 2x 30W + 2x 10W",
+          "barkod": "8711902080862",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston DataTraveler Exodia M 128GB, USB3.2",
+          "barkod": "740617326376",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston DataTraveler Exodia M 64GB, USB3.2",
+          "barkod": "740617326260",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Asus USB-C Mini Dock DC100",
+          "barkod": "4711081799320",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK KINGSTON FD Exodia 64GB USB 3.2",
+          "barkod": "740617309829",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB stick ADATA C008, 16GB, USB2.0, crno-crveni",
+          "barkod": "4718050609604",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica ADATA microSDHC, Class10, 10A1-RA1 100/20MBs, 32GB",
+          "barkod": "4713218461926",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston FD Exodia S 64GB USB 3.2 Black",
+          "barkod": "740617348651",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda TIPKOVNICA BGK-03121 DOLPHIN Crna - E SW. Mehanicka / US - PLAVI.SW.",
+          "barkod": "3858894507467",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica ADATA microSDXC, Class10, L10A1-RA1 100/25MBs, 128GB",
+          "barkod": "4713218461940",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB stick ADATA UV128, 32GB, USB3.2 BE",
+          "barkod": "4713435796641",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica ADATA microSDXC, Class10, 10A1-RA1 100/25MBs, 64GB",
+          "barkod": "4713218461933",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica Kingston 64GB micSDHC Canvas Select Plus G3 100R+A",
+          "barkod": "740617348408",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "White Shark TIPKOVNICA GK-006112 NAGAMAKI R-RED.SW Crna-Mehanicka / HR-RED.SW",
+          "barkod": "3858894506613",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda PODLOGA ZA MIS BGMP-071 300x250X2mm",
+          "barkod": "3858894507931",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda MIS BGM-032 CORAL BIJELI / 12.800 dpi",
+          "barkod": "3858894503759",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Podloga za mis White Shark ESL-MP7 ASHIKAGA L 45x40x0,3cm",
+          "barkod": "0736373269767",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TORBA SBOX NSE-1206O DUBAI 15,6\" Narancasta",
+          "barkod": "3858894506705",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda PODLOGA ZA MIS BGMP-061 300x250X2mm",
+          "barkod": "3858894507924",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston FD DT70/128GB-USB-C Flash Drive",
+          "barkod": "740617305371",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tipkovnica White Shark GK-005121 HAMACHI Mehanicka RGB / US - BLUE SW.",
+          "barkod": "3858894506286",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "ADATA Memorijska kartica 32GB UV150 USB 3.2 Black AD BK",
+          "barkod": "4713435797075",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis WHITE SHARK WGM-5012 LIONEL 10.000 DPI Bijeli",
+          "barkod": "3858894502813",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda PODLOGA ZA MIS BGMP-051 300x250X2mm",
+          "barkod": "3858894507917",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston DataTraveler SE9 G3 128GB, USB3.2, B zlatni",
+          "barkod": "740617341225",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mikrofon HyperX QuadCast 2 BK",
+          "barkod": "197497651058",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis WHITE SHARK GM-9004 TRISTAN-2 Bijeli RGB / 12.800 dpi",
+          "barkod": "3858894505487",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Ruksak za laptope do 16\"ASUS AP1602",
+          "barkod": "4711387815083",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston FD Exodia S 256GB USB 3.2 Black-Orange",
+          "barkod": "740617348736",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Torba za laptop Lenovo T210 siva 15,6\"",
+          "barkod": "193386076902",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB stick Samsung 64GB BAR Plus crni MUF-64BE4/APC",
+          "barkod": "8801643230739",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda MIS BGM-011 NAUTILUS Crni RGB / 12.800 dpi",
+          "barkod": "3858894503582",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK KINGSTON 64GB DT50 3.2 KC-U2G64-5R",
+          "barkod": "740617314342",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Adapter za napajanje LENOVO 65W",
+          "barkod": "195892150343",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Podloga za mis White Shark PL 45x40x0,3cm SHIKORO L",
+          "barkod": "0736373269743",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston FD Exodia S 128GB USB 3.2 Black-Turquoise",
+          "barkod": "740617348699",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK KINGSTON FD 128GB USB3.2 Exodia",
+          "barkod": "740617314359",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston DT Exodia G2, 512GB, USB3.2 Gen1",
+          "barkod": "740617353907",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tinta CANON",
+          "barkod": "4549292192629",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Deco X10 AX1500 Whole Home Mesh Wi-Fi 6 System 2 kom X10(2-pack)",
+          "barkod": "4895252503173",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tinta HP 305XL Ink Cartridge 3YM63AE, Boja Tri-colour - Instant Ink",
+          "barkod": "199764687098",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis ACER Smart Fit Vertical Mouse, Crna",
+          "barkod": "4712842946755",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis ACER AMR130, Zelena",
+          "barkod": "4711474835567",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB stick Samsung 64GB Type-C plavi MUF-64DA/APC",
+          "barkod": "8806092535886",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis ACER AMR130, Zuta",
+          "barkod": "4711474835543",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis ACER Easy Fit Mouse, Crna",
+          "barkod": "4712842946748",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TP-Link AC600 ARCHER-T2U Wi-Fi USB Adapter 433Mbps at 5GHz + 150Mbps at 2.4GHz",
+          "barkod": "6935364089917",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "MIS SBOX WM-602 Ljubicasti Bezicni",
+          "barkod": "3858894506453",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8341-101",
+      "stavke": [
+        {
+          "naziv": "Pecnica ugradbena ELECTROLUX LOX8P87WZ PizzaExpert",
+          "barkod": "7333394143248",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Ploca ugradbena indukcija Electrolux EIV644",
+          "barkod": "7332543590421",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8342-101",
+      "stavke": [
+        {
+          "naziv": "PlayStation Portal remote player",
+          "barkod": "711719582267",
+          "ocekivano": 30,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8343-101",
+      "stavke": [
+        {
+          "naziv": "poklon Equa boca",
+          "barkod": "2010033361687",
+          "ocekivano": 3,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8344-101",
+      "stavke": [
+        {
+          "naziv": "Uredaj za oblikovanje kose Philips BHA956/00 Airstyler",
+          "barkod": "8720689049931",
+          "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8345-101",
+      "stavke": [
+        {
+          "naziv": "Ugradbena perilica posuda BOSCH SMV6ZCX24E",
+          "barkod": "4242005545452",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8354-101",
+      "stavke": [
+        {
+          "naziv": "Televizor TCL 85RM7L 2026, 85\", RGB Mini-LED, Google TV",
+          "barkod": "5901292529970",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8385-101",
+      "stavke": [
+        {
+          "naziv": "usisavac Dyson V8 Cyclone + Furniture Cleaning Kit",
+          "barkod": "5025155137444",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Aparat za kavu Philips EP5443/70 espresso",
+          "barkod": "8720389052354",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac robot Roborock Qrevo S Pro bijela",
+          "barkod": "6936905906304",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Friteza na vruci zrak Tefal EY7568E0 Easy Fry Crispy Stack",
+          "barkod": "3045380407350",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Uredaj za oblikovanje kose Dyson Airwrap i.d. (492319) Plum/Copper Straight+Wavy",
+          "barkod": "5025155129791",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice bluetooth potpuno bezicne JBL TUNE FLEX 2 crne",
+          "barkod": "1200130016233",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL BOOMBOX 4 crni BLKEP",
+          "barkod": "1200130024221",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL CHARGE 6 crni",
+          "barkod": "1200130019555",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Monitor 27\" ACER Nitro KG270 W5, UM.HX0EE.506, IPS Full HD, 260Hz, 0.5ms, AMD FreeSync Premium, DisplayPort,",
+          "barkod": "4711474998835",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "LOGITECH G29 za PS3, PS4, PS5 i PC, igraci volan",
+          "barkod": "5099206057302",
+          "ocekivano": 5,
           "skenirano": 0
         }
       ]
