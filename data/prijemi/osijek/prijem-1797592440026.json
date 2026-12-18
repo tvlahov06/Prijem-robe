@@ -5,7 +5,7 @@
   "datum": "2026-12-18",
   "status": "aktivan",
   "kreirano": "2026-12-18T11:14:24.261Z",
-  "azurirano": "2026-12-18T14:44:44.726Z",
+  "azurirano": "2026-12-18T14:45:06.649Z",
   "dokumenti": [
     {
       "naziv": "MSI 8382-101",
@@ -89,77 +89,6 @@
           "barkod": "711719582267",
           "ocekivano": 10,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8381-101",
-      "stavke": [
-        {
-          "naziv": "usisavac Dyson V8 Cyclone + Furniture Cleaning Kit",
-          "barkod": "5025155137444",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Aparat za kavu Philips EP5443/70 espresso",
-          "barkod": "8720389052354",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Glacalo Philips DST8040/30",
-          "barkod": "8720389004599",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Usisavac robot Roborock Qrevo S Pro bijela",
-          "barkod": "6936905906304",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Friteza na vruci zrak Tefal EY7568E0 Easy Fry Crispy Stack",
-          "barkod": "3045380407350",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Uredaj za oblikovanje kose Dyson Airwrap i.d. (492319) Plum/Copper Straight+Wavy",
-          "barkod": "5025155129791",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Cetka za oblikovanje kose Dyson Airsmooth (493078) Ceramic Pink/Rose Gold",
-          "barkod": "5025155140376",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL FLIP 7 Tomorrowland",
-          "barkod": "1200130028274",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL BOOMBOX 4 crni BLKEP",
-          "barkod": "1200130024221",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Zvucnik prijenosni bluetooth JBL CHARGE 6 crni",
-          "barkod": "1200130019555",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Epson EcoTank L3350 MFP Inkjet pisac",
-          "barkod": "8715946741253",
-          "ocekivano": 2,
-          "skenirano": 2
         }
       ]
     },
