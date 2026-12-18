@@ -5,7 +5,7 @@
   "datum": "2026-12-18",
   "status": "aktivan",
   "kreirano": "2026-12-18T11:14:24.261Z",
-  "azurirano": "2026-12-18T16:27:19.778Z",
+  "azurirano": "2026-12-18T16:28:18.795Z",
   "dokumenti": [
     {
       "naziv": "MSI 8382-101",
@@ -89,77 +89,6 @@
           "barkod": "711719582267",
           "ocekivano": 10,
           "skenirano": 10
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8362-101",
-      "stavke": [
-        {
-          "naziv": "PS5 Media Remote",
-          "barkod": "711719801122",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "PS5 Dualsense Edge Wireless Stick Module",
-          "barkod": "711719444497",
-          "ocekivano": 6,
-          "skenirano": 6
-        },
-        {
-          "naziv": "PlayStation Portal remote player",
-          "barkod": "711719582267",
-          "ocekivano": 10,
-          "skenirano": 10
-        },
-        {
-          "naziv": "Star Wars Jedi Survivor PS4",
-          "barkod": "5030949125170",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Paladone Harry Potter Patronus svjetiljka s daljinskim upravljacem",
-          "barkod": "5056577753196",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Paladone Harry Potter svjetiljka u obliku svijece s daljinskim upravljacem",
-          "barkod": "5055964786830",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Paladone Minecraft Cat GloBuddies svjetiljka",
-          "barkod": "5056577776164",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Paladone Super Mario Green Shell svjetiljka sa zvukom V2",
-          "barkod": "5055964767631",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Paladone Super Mario 550ml aluminijska boca za vodu",
-          "barkod": "5056577718843",
-          "ocekivano": 6,
-          "skenirano": 6
-        },
-        {
-          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2",
-          "barkod": "711719028925",
-          "ocekivano": 8,
-          "skenirano": 8
-        },
-        {
-          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2 Midnight Black",
-          "barkod": "711719028888",
-          "ocekivano": 8,
-          "skenirano": 8
         }
       ]
     }
