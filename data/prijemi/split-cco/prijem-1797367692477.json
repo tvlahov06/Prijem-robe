@@ -5,7 +5,7 @@
   "datum": "2026-12-18",
   "status": "aktivan",
   "kreirano": "2026-12-18T11:10:56.793Z",
-  "azurirano": "2026-12-18T18:36:47.594Z",
+  "azurirano": "2026-12-18T18:36:54.855Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -122,7 +122,7 @@
           "naziv": "Brijaci aparat Philips OneBlade QP225/50 nastavci Face",
           "barkod": "8720689003087",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Brijaci aparat Philips OneBlade Pro QP6542/15 Face & Body",
@@ -182,7 +182,7 @@
           "naziv": "Brijaci aparat Philips OneBlade QP235/50 nastavci lice",
           "barkod": "8720689045612",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pegla za kosu Remington S7970 Wet2Straight Pro",
