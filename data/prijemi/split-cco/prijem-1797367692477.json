@@ -5,7 +5,7 @@
   "datum": "2026-12-18",
   "status": "aktivan",
   "kreirano": "2026-12-18T11:10:56.793Z",
-  "azurirano": "2026-12-18T19:07:02.199Z",
+  "azurirano": "2026-12-18T19:07:22.515Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -672,13 +672,13 @@
           "naziv": "Vaga kuhinjska Tefal BC50D4V0 Cupcakes",
           "barkod": "3121040092439",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Vaga kuhinjska Tefal BC5504V0",
           "barkod": "3121040095287",
           "ocekivano": 4,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Toster preklopni Gorenje SM701SB",
