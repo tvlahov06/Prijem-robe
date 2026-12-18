@@ -5,7 +5,7 @@
   "datum": "2026-12-18",
   "status": "aktivan",
   "kreirano": "2026-12-18T11:10:56.793Z",
-  "azurirano": "2026-12-18T20:35:56.671Z",
+  "azurirano": "2026-12-18T20:36:04.124Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -1066,7 +1066,7 @@
           "naziv": "Mis ACER AMR130, Zelena",
           "barkod": "4711474835567",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "USB stick Samsung 64GB Type-C plavi MUF-64DA/APC",
@@ -1096,7 +1096,7 @@
           "naziv": "MIS SBOX WM-602 Ljubicasti Bezicni",
           "barkod": "3858894506453",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
