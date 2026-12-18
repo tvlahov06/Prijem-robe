@@ -5,7 +5,7 @@
   "datum": "2026-12-18",
   "status": "aktivan",
   "kreirano": "2026-12-18T11:10:56.793Z",
-  "azurirano": "2026-12-18T20:38:26.710Z",
+  "azurirano": "2026-12-18T20:38:36.936Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -922,7 +922,7 @@
           "naziv": "Baracuda PODLOGA ZA MIS BGMP-061 300x250X2mm",
           "barkod": "3858894507924",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "USB STICK Kingston FD DT70/128GB-USB-C Flash Drive",
@@ -952,7 +952,7 @@
           "naziv": "Baracuda PODLOGA ZA MIS BGMP-051 300x250X2mm",
           "barkod": "3858894507917",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "USB STICK Kingston DataTraveler SE9 G3 128GB, USB3.2, B zlatni",
