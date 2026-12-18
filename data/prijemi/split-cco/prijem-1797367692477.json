@@ -5,7 +5,7 @@
   "datum": "2026-12-18",
   "status": "aktivan",
   "kreirano": "2026-12-18T11:10:56.793Z",
-  "azurirano": "2026-12-18T19:08:50.684Z",
+  "azurirano": "2026-12-18T19:09:39.930Z",
   "dokumenti": [
     {
       "naziv": "MSI 8259-101",
@@ -732,7 +732,7 @@
           "naziv": "Mop elektricni Philips XV3101/11",
           "barkod": "8720389058707",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Kompletno rjesenje za glacanje Philips AIS8540 All-In-One",
