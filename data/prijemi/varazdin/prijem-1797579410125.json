@@ -1,0 +1,785 @@
+{
+  "id": "prijem-1797579410125",
+  "poslovnica": "varazdin",
+  "naziv": "18.12.26.",
+  "datum": "2026-12-18",
+  "status": "aktivan",
+  "kreirano": "2026-12-18T07:36:50.125Z",
+  "azurirano": "2026-12-18T07:36:50.125Z",
+  "dokumenti": [
+    {
+      "naziv": "MSI 8265-101",
+      "stavke": [
+        {
+          "naziv": "Televizor LG OLED65C61LA 2026, 165,1 cm (65\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
+          "barkod": "8806096685969",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG UE55M80HAUXXH 2026, 139 cm (55\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
+          "barkod": "8806099014230",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG UE43U8072HUXXH 2026, 109 cm XH (43\"), UHD, Smart TV, Tizen OS",
+          "barkod": "8806097968962",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor HISENSE 43A6S 2026, 109,2 cm (43\"), DLED, 4K UHD, Smart TV, VIDAA OS",
+          "barkod": "6942351430102",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG UE43M70HAUXXH 2026, 109 cm (43\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
+          "barkod": "8806097966722",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG UE65M70HAUXXH 2026, 164 cm (65\"), XH Mini LED, 4K UHD, Smart TV, Tizen OS",
+          "barkod": "8806097977728",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TV LG 55NU850B3LA 139.7cm (55\"), LED, 4K UHD Smart AEU TV, webOS",
+          "barkod": "8806096715710",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG QE65S90HAEXXH 2026, 164 cm (65\"), H* OLED, 4K UHD, Smart TV, Tizen OS",
+          "barkod": "8806097962564",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor PHILIPS 43PUS7001 2026, 108 cm (43\"), LED, UHD 4K, Smart TV, Titan OS",
+          "barkod": "8718863051603",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor PHILIPS 50PUS7001 2026, 127 cm (50\"), LED, UHD 4K, Smart TV, Titan OS",
+          "barkod": "8718863051610",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor PHILIPS 55PUS7001 2026, 139,7 cm (55\"), LED, UHD 4K, Smart TV, Titan OS",
+          "barkod": "8718863051627",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor PHILIPS 65PUS7001 2026, 165,1 cm (65\"), LED, UHD 4K, Smart TV, Titan OS",
+          "barkod": "8718863051634",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor PHILIPS 55PQS7801/12 2026, 139,7 cm (55\"), QLED, UHD 4K, Smart TV, Titan OS",
+          "barkod": "8718863051672",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TV LG 65NU850B3LA 165.1cm (65\"), LED, 4K UHD Smart AEU TV, webOS",
+          "barkod": "8806096704585",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG UE65U8072HUXXH 2026, 164 cm XH (65\"), UHD, Smart TV, Tizen OS",
+          "barkod": "8806097969020",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG QE48S90HAEXXH 2026, 122 cm (48\"), H OLED, 4K UHD, Smart TV, Tizen OS",
+          "barkod": "8806097952961",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG QE55S90HAEXXH 2026, 139,7 cm H (55\"), OLED, 4K UHD, Smart TV, Tizen OS",
+          "barkod": "8806097954538",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Televizor SAMSUNG UE50U8072HUXXH 2026, 127 cm XH (50\"), UHD, Smart TV, Tizen OS",
+          "barkod": "8806097978244",
+          "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8316-101",
+      "stavke": [
+        {
+          "naziv": "Soundbar Hisense HS2000",
+          "barkod": "6942351411514",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice BARACUDA BGH-041 SEAGUL Zute",
+          "barkod": "3858894509263",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Soundbar LG S40T",
+          "barkod": "8806091960320",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Gramofon LENCO LS-10BK, RCA izlaz, 3.5mm, zvucnici 2x 6W, crni",
+          "barkod": "8711902040965",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice HyperX Cloud III Gunmetal Black",
+          "barkod": "197029008220",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Radio budilica LENCO CR-18, 1.8incha LED zaslon",
+          "barkod": "8711902035060",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "LG soundbar S70TR",
+          "barkod": "8806096575277",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice HyperX Cloud Stinger 2 Core Wired Gaming Headset",
+          "barkod": "196548418183",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Asus USB-C Mini Dock DC100",
+          "barkod": "4711081799320",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK KINGSTON FD Exodia 64GB USB 3.2",
+          "barkod": "740617309829",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB stick ADATA C008, 16GB, USB2.0, crno-crveni",
+          "barkod": "4718050609604",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica ADATA microSDHC, Class10, 10A1-RA1 100/20MBs, 32GB",
+          "barkod": "4713218461926",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tinta HP 305 Black Original Ink Cartridge, 3YM61AE - Instant Ink",
+          "barkod": "199764687005",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda MIS BGM-052 RAPTOR BIJELI / 6400 dpi",
+          "barkod": "3858894505470",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica ADATA microSDXC, Class10, L10A1-RA1 100/25MBs, 128GB",
+          "barkod": "4713218461940",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "White Shark TIPKOVNICA GK-004232 SHINOBI-2 Bijela- -BROWN.SW Mehanicka / HR- BROWN SW.",
+          "barkod": "3858894506019",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica ADATA microSDXC, Class10, 10A1-RA1 100/25MBs, 64GB",
+          "barkod": "4713218461933",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica Kingston 64GB micSDHC Canvas Select Plus G3 100R+A",
+          "barkod": "740617348408",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "ADATA C906, 32GB, USB 2.0 plavi",
+          "barkod": "4711085945075",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda PODLOGA ZA MIS BGMP-061 300x250X2mm",
+          "barkod": "3858894507924",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston FD DT70/128GB-USB-C Flash Drive",
+          "barkod": "740617305371",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "ADATA C906, 64GB, USB 2.0 plavi",
+          "barkod": "4711085945082",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Memorijska kartica Kingston 64GB microSDXC Canvas Go Plus Gen4 + ADP",
+          "barkod": "740617347890",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "ADATA Memorijska kartica 32GB UV150 USB 3.2 Black AD BK",
+          "barkod": "4713435797075",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston DataTraveler SE9 G3 128GB, USB3.2, B zlatni",
+          "barkod": "740617341225",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tipkovnica + mis MS COMBO MK-110 bezicni set",
+          "barkod": "3856032105933",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Torba za laptop ASUS Nereus 16 \"",
+          "barkod": "4716659299356",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "SanDisk USB Stick SDCZ430-128G-G46 SanDisk Ultra Fit -G46 USB 3.1 128GB",
+          "barkod": "619659163761",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK KINGSTON FD 128GB USB3.2 Exodia",
+          "barkod": "740617314359",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK Kingston DT Exodia G2, 512GB, USB3.2 Gen1",
+          "barkod": "740617353907",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis Razer DeathAdder Essential 0-R3M1",
+          "barkod": "8886419333265",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tinta CANON",
+          "barkod": "4549292192629",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis Razer DeathAdder Essential, bijeli 0-R3M1",
+          "barkod": "8886419333326",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Podloga za mis HyperX Pulsefire XL HMPM1-XL",
+          "barkod": "196188567333",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tipkovnica Keychron B6P-K1-UK Space Gray",
+          "barkod": "4894979002815",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Eksterni disk ADATA Ex SSD SD620, R520/W460, 1TB, U3.2, crni",
+          "barkod": "4711085945358",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "T2U TP-Link AC600 Archer T2U Nano bezicni Dual-Band USB2.0 Nano adapter 200Mbps/433Mbps (2.4GHz/5gHz),",
+          "barkod": "6935364099978",
+          "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8317-101",
+      "stavke": [
+        {
+          "naziv": "Nintendo Switch 2 Carrying Case And Screen Protector",
+          "barkod": "045496321437",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Nintendo Switch 2 Console - Light Blue & Light Red Joy-Con",
+          "barkod": "5949106280914",
+          "ocekivano": 3,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8318-101",
+      "stavke": [
+        {
+          "naziv": "Need for Speed Heat PS4 B24",
+          "barkod": "5035225122478",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 Media Remote",
+          "barkod": "711719801122",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Minecraft Starter Collection Refresh PS4 F33",
+          "barkod": "711719704096",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Star Wars Jedi: Survivor PS5 D15",
+          "barkod": "5030948124303",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "F1 25 PS5",
+          "barkod": "5030937125380",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Ghost of Yotei PS5",
+          "barkod": "711719020233",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Super Mario Jamboree Switch 2",
+          "barkod": "0045496312855",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Splatoon Raiders Switch 2",
+          "barkod": "0045496314309",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Minecraft zelena 900ml termo salica sa slamkom",
+          "barkod": "5056577755756",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2",
+          "barkod": "711719028925",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2 Midnight Black",
+          "barkod": "711719028888",
+          "ocekivano": 5,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8319-101",
+      "stavke": [
+        {
+          "naziv": "Laptop ASUS Vivobook 15 X1504MA-BQ254W, 15.6\" IPS PU0 Full HD, Intel Core 5 320, 16 GB RAM, 512 GB SSD, Intel",
+          "barkod": "4711636786454",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop LENOVO IdeaPad Slim 3, 82XQ01CUSC, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 5 40, 16 GB RAM, 1 TB",
+          "barkod": "199274826765",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop HP OmniBook 3 16-by0029nmx, 40.6cm (16\") IPS 2K, AMD Ryzen 5 40, 16 GB RAM, 512 GB SSD, AMD",
+          "barkod": "2010033340491",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop ASUS Vivobook 15 X1504VA-BQ4105, 15.6\" IPS Full EZ0 HD, Intel Core 5 120U, 16 GB RAM, 512 GB SSD, Intel",
+          "barkod": "4711636350433",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop Apple Macbook Neo Indigo, mhfg4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/512GB-CRO",
+          "barkod": "195950853049",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop Apple Macbook Neo Blush, mhfh4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
+          "barkod": "195950853513",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop ASUS Zenbook 14 UX3480QA-U1102W, 35.6 cm A60 (14.0\") OLED WUXGA 60Hz, Snapdragon X X1-26-100, 16",
+          "barkod": "4711636707398",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop Apple Macbook Neo Indigo, mhff4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
+          "barkod": "195950852578",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop ACER Nitro V15, NH.QZAEX.009, 39.6cm (15.6\") IPS Full HD 165Hz, Intel Core 9 270H, 16 GB RAM, 1 TB",
+          "barkod": "4711474900760",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Monitor 27\" ACER Nitro XF270U P1, UM.HX0EE.114, IPS 2K/WQHD, 144Hz, 1ms, AMD FreeSync, DisplayPort, 2x",
+          "barkod": "4711721097700",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Monitor 23.8\" LENOVO ThinkVision S24-4e, 64B5KAT1EU, IPS Full HD, 100Hz, 4ms, VGA, HDMI",
+          "barkod": "0198156628701",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "DELL 27\" monitor SE2726H, IPS Full HD, 144Hz, 4ms, ComfortView Plus, AMD FreeSync, 2x HDMI",
+          "barkod": "5397321028734",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8356-101",
+      "stavke": [
+        {
+          "naziv": "Usisavac robot Roborock Qrevo S Pro bijela",
+          "barkod": "6936905906304",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac robot Roborock Q10 VF bijela",
+          "barkod": "6936905901637",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac robot Roborock Q10 VF+ bijela",
+          "barkod": "6936905902375",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac robot Roborock Q7 BF+ sa stanicom za samopraznjenje crna",
+          "barkod": "6936905901927",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Rucni mikser BOSCH MFQ40303, Styline, 500 W, Crvena/Srebrna",
+          "barkod": "4242002777450",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Rucni mikser BOSCH MFQ2210P",
+          "barkod": "4242002945071",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac s vrecicom BOSCH BGL38BA2H, Serie 4, 600 W, Crna",
+          "barkod": "4242005359295",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac Bosch BHN24L",
+          "barkod": "4242005190898",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mikser sa posudom Bosch MFQ36460S ErgoMixx",
+          "barkod": "4242002762722",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mlinac za kavu Bosch TSM6A011W bijeli",
+          "barkod": "4242005108770",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mlinac za kavu Bosch TSM6A013B crni",
+          "barkod": "4242005108787",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac Bosch BCS931WBA Unlimited 9, bijeli",
+          "barkod": "4242005469253",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Prociscivac zraka BOSCH Air 2000i",
+          "barkod": "4062321912734",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac stapni JIMMY H9 Pro",
+          "barkod": "6946499309924",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Glacalo Gorenje SIK2400BKV",
+          "barkod": "3838782966309",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Monitor 27\" ACER PREDATOR XB273U X2, UM.HX3EE.219, IPS 2K/WQHD, 210Hz, 0.5ms, AMD FreeSync Premium,",
+          "barkod": "4711474917980",
+          "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8357-101",
+      "stavke": [
+        {
+          "naziv": "Tipkovnica Keychron K3U-H1-UK",
+          "barkod": "4894979065605",
+          "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8358-101",
+      "stavke": [
+        {
+          "naziv": "prijenosni Bluetooth Sony SRS-ULT10/L",
+          "barkod": "4548736185609",
+          "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8359-101",
+      "stavke": [
+        {
+          "naziv": "poklon Equa boca",
+          "barkod": "2010033361687",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "The Golden Spartan krema",
+          "barkod": "2010033361700",
+          "ocekivano": 5,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8360-101",
+      "stavke": [
+        {
+          "naziv": "Uredaj za oblikovanje kose Philips BHA956/00 Airstyler",
+          "barkod": "8720689049931",
+          "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8361-101",
+      "stavke": [
+        {
+          "naziv": "Dyson uredaj za ravnanje kose Airstrait s intergriranim cesljem (493296) Ceramic Pink/Rose Gold",
+          "barkod": "5025155135198",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Uredaj za oblikovanje kose Dyson Airwrap i.d. Ceramic Pink/Rose Gold",
+          "barkod": "5025155117187",
+          "ocekivano": 15,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac stapni Dyson V16 Piston Animal Submarine",
+          "barkod": "5025155114841",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Susilo za kosu Dyson Supersonic Travel HD19 Ceramic pink/Rose gold",
+          "barkod": "5025155130285",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Monitor 27\" LENOVO ThinkVisionS27-4e, 64BEKAT1EU, IPS Full HD, 100Hz, 4ms, VGA, HDMI",
+          "barkod": "0198157472259",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop ASUS Vivobook 15 X1504MA-BQ254W, 15.6\" IPS PU0 Full HD, Intel Core 5 320, 16 GB RAM, 512 GB SSD, Intel",
+          "barkod": "4711636786454",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop HP OmniBook 3 16-by0029nmx, 40.6cm (16\") IPS 2K, AMD Ryzen 5 40, 16 GB RAM, 512 GB SSD, AMD",
+          "barkod": "2010033340491",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop Apple Macbook Neo Indigo, mhff4cr/a, 13/A18 Pro 6C CPU/5C GPU/8GB/256GB-CRO",
+          "barkod": "195950852578",
+          "ocekivano": 1,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8392-101",
+      "stavke": [
+        {
+          "naziv": "Aparat za kavu Philips EP5443/70 espresso",
+          "barkod": "8720389052354",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Usisavac robot Roborock Qrevo S Pro bijela",
+          "barkod": "6936905906304",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Friteza na vruci zrak Tefal EY7568E0 Easy Fry Crispy Stack",
+          "barkod": "3045380407350",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "IPL depilator Philips BRI934/00 Lumea",
+          "barkod": "8720689051477",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Stilizator za kosu Babyliss Air Wand AS6550E",
+          "barkod": "3030050190731",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL FLIP 7 Tomorrowland",
+          "barkod": "1200130028274",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL BOOMBOX 4 crni BLKEP",
+          "barkod": "1200130024221",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Zvucnik prijenosni bluetooth JBL CHARGE 6 crni",
+          "barkod": "1200130019555",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Volan Logitech G923 Driving force + Shifter Logitech Driving Force",
+          "barkod": "5099206124745",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis Logitech G502 HERO, LIGHTSYNC RGB, zicani, crni",
+          "barkod": "5099206080263",
+          "ocekivano": 5,
+          "skenirano": 0
+        }
+      ]
+    }
+  ]
+}
