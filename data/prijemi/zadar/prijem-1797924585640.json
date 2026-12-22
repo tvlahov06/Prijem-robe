@@ -5,7 +5,7 @@
   "datum": "2026-12-22",
   "status": "aktivan",
   "kreirano": "2026-12-22T07:29:45.640Z",
-  "azurirano": "2026-12-22T08:40:02.565Z",
+  "azurirano": "2026-12-22T08:42:51.977Z",
   "dokumenti": [
     {
       "naziv": "MSI 8394-101",
@@ -127,7 +127,7 @@
           "naziv": "Pecnica ugradbena BOSCH HBG536EB4",
           "barkod": "4242005541966",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pecnica ugradbena Gorenje BOS6737E06B",
@@ -151,13 +151,13 @@
           "naziv": "Perilica posuda ugradbena Bosch SMV4ECX28E",
           "barkod": "4242005484386",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Perilica rublja Beko B1WFM2821WBEE",
           "barkod": "8690842807503",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Perilica rublja Bosch WGG242Z6BY",
