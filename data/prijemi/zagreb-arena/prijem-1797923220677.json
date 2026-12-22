@@ -5,7 +5,7 @@
   "datum": "2026-12-22",
   "status": "aktivan",
   "kreirano": "2026-12-22T07:07:00.677Z",
-  "azurirano": "2026-12-22T08:04:38.220Z",
+  "azurirano": "2026-12-22T08:05:01.086Z",
   "dokumenti": [
     {
       "naziv": "MSI 8402-101",
@@ -68,7 +68,7 @@
           "naziv": "Aparat za kavu Philips EP4441/50 espresso",
           "barkod": "8720389031588",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Parna postaja Philips PSG8200/70",
@@ -230,7 +230,7 @@
           "naziv": "Aparat za kavu Philips EP2224/10 espresso",
           "barkod": "8710103894742",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Glacalo Gorenje SIK2400BKV",
