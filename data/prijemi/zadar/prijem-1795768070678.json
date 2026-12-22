@@ -5,7 +5,7 @@
   "datum": "2026-11-27",
   "status": "aktivan",
   "kreirano": "2026-11-27T08:27:50.678Z",
-  "azurirano": "2026-12-22T10:16:10.375Z",
+  "azurirano": "2026-12-22T10:16:11.792Z",
   "dokumenti": [
     {
       "naziv": "MSI 7841-101",
@@ -93,23 +93,6 @@
           "barkod": "4548736183025",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 7785-101",
-      "stavke": [
-        {
-          "naziv": "Slusalice Huawei FreeBuds SE4 ANC crne (Fuji-T010)",
-          "barkod": "6942103165450",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Apple EarPods (USB-C)",
-          "barkod": "195949776274",
-          "ocekivano": 10,
-          "skenirano": 10
         }
       ]
     },
