@@ -5,7 +5,7 @@
   "datum": "2026-12-22",
   "status": "aktivan",
   "kreirano": "2026-12-22T11:50:56.633Z",
-  "azurirano": "2026-12-22T12:40:11.183Z",
+  "azurirano": "2026-12-22T12:40:31.017Z",
   "dokumenti": [
     {
       "naziv": "MSI 8396-101",
@@ -909,7 +909,7 @@
           "naziv": "Aparat za kavu Krups KP1A3110 Piccolo XS white/burgundy PF",
           "barkod": "3045380024380",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Aparat za izradu tjestenine Philips HR2665/96",
@@ -1047,7 +1047,7 @@
           "naziv": "Glacalo Philips DST3031/20",
           "barkod": "8720389003066",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Aparat za kavu Philips EP3347/90 espresso",
