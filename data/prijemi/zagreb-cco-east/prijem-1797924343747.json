@@ -5,7 +5,7 @@
   "datum": "2026-12-22",
   "status": "aktivan",
   "kreirano": "2026-12-22T11:50:56.633Z",
-  "azurirano": "2026-12-22T17:05:24.998Z",
+  "azurirano": "2026-12-22T17:05:41.930Z",
   "dokumenti": [
     {
       "naziv": "MSI 8396-101",
@@ -778,7 +778,7 @@
           "naziv": "Uvijac za kosu Remington AS5901 Coconut Airstyler",
           "barkod": "5038061138290",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Brijac za tijelo Philips BG3480/15",
@@ -790,7 +790,7 @@
           "naziv": "Cetka za kosu Babyliss AS965E 1000W rotirajuca 4u1",
           "barkod": "3030050185812",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Uvijac za kosu Philips BHB876/00 tulip crni",
@@ -808,7 +808,7 @@
           "naziv": "Pegla za kosu + uvijac Remington 2u1 S6606",
           "barkod": "4008496985296",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
