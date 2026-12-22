@@ -4,8 +4,8 @@
   "naziv": "Roba 22-12-2026]",
   "datum": "2026-12-22",
   "status": "aktivan",
-  "kreirano": "2026-12-22T07:25:43.747Z",
-  "azurirano": "2026-12-22T07:25:43.747Z",
+  "kreirano": "2026-12-22T11:50:56.633Z",
+  "azurirano": "2026-12-22T11:50:56.633Z",
   "dokumenti": [
     {
       "naziv": "MSI 8396-101",
@@ -1095,6 +1095,496 @@
           "naziv": "Aparat za kavu Krups KP243110 Genio S white PF",
           "barkod": "3045380024328",
           "ocekivano": 2,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8435-101",
+      "stavke": [
+        {
+          "naziv": "Slusalice Huawei FreeBuds SE2 bijele (ULC-CT010)",
+          "barkod": "6942103101359",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Razer Barracuda gaming bezicne slusalice, crne 0-R3M1",
+          "barkod": "8886419378860",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Earbuds SBOX EB-TWS-54 Bijele/ANC+ 4 Mic ENC",
+          "barkod": "3858894504497",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Soundbar Hisense HS2000",
+          "barkod": "6942351411514",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Slusalice Razer BlackShark V2 HyperSpeed, white 0-R3M1",
+          "barkod": "8886419378204",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "WHITE SHARK GM-5014 Graphene, 12.400 DPI, crvena boja | Gaming mis",
+          "barkod": "3858894505845",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "WHITE SHARK GK-2022 Shinobi, bijela, mehanicka HR Blue Switch | Gaming tipkovnica",
+          "barkod": "0736373269675",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "White Shark MIS GM-5014 GRAPHENE / 12.400 DPI - Crni",
+          "barkod": "3858894503551",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Baracuda MIS BGM-047 MANTA SIVI / 12.800 dpi",
+          "barkod": "3858894503780",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Asus USB-C Mini Dock DC100",
+          "barkod": "4711081799320",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "White Shark TIPKOVNICA GK-004232 SHINOBI-2 Bijela- -BROWN.SW Mehanicka / HR- BROWN SW.",
+          "barkod": "3858894506019",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "USB STICK KINGSTON FD 128GB USB3.2 Exodia",
+          "barkod": "740617314359",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "White Shark TIPKOVNICA GK-006112 NAGAMAKI R-RED.SW Crna-Mehanicka / HR-RED.SW",
+          "barkod": "3858894506613",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "D-Link USB-C HUB, DUBM810, 8-in-1 USB-C Hub",
+          "barkod": "790069450471",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Tipkovnica HyperX Origins 2 1800",
+          "barkod": "198828944764",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "WHITE SHARK GM-5014 Graphene, 12.400 DPI, bez boja | Gaming mis",
+          "barkod": "3858894505852",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Punjac Anker, 140W, 3xUSB-C, 1xUSB-A + kabel C-C",
+          "barkod": "0194644289607",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis MS FLOW MW-100 bezicni mis",
+          "barkod": "3856032105940",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis Razer Basilisk V3 Pro 0-R3G1",
+          "barkod": "8886419334026",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "AX23 TP-Link Archer AX23, AX1800 Wi-Fi 6 Router",
+          "barkod": "4897098687048",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Torba za laptop Lenovo T210 siva 15,6\"",
+          "barkod": "193386076902",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "HP HyperX QuadCast 2 S BK Microphone",
+          "barkod": "197961186741",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "D-Link 4G LTE N300 Wi-Fi ROUTER",
+          "barkod": "790069476860",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Eksterni disk ADATA Ex HDD HV620 Slim, 1TB, usb3.1, 1-CBL plavi",
+          "barkod": "4712366966055",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Mis Razer DeathAdder V3 HyperSpeed 0-R3G1",
+          "barkod": "8886419334552",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "TP-Link RE500X, AX1500, Wi-Fi pojacivac signala, gigabit",
+          "barkod": "1210002613873",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop LENOVO IdeaPad Slim 3, 82XM01ACSC, 39.6cm (15.6\") IPS Full HD, AMD Ryzen 7 5825U, 16 GB RAM, 512",
+          "barkod": "199276322814",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop HP 200 G2a, E6KW4ET, 40.6cm (16\") IPS WUXGA, AMD Ryzen 5 216, 16 GB RAM, 512 GB SSD, AMD Radeon",
+          "barkod": "885981663426",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop HP OmniBook 3 16-by0029nmx, 40.6cm (16\") IPS 2K, AMD Ryzen 5 40, 16 GB RAM, 512 GB SSD, AMD",
+          "barkod": "2010033340491",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Monitor 27\" ACER Nitro XF270U P1, UM.HX0EE.114, IPS 2K/WQHD, 144Hz, 1ms, AMD FreeSync, DisplayPort, 2x",
+          "barkod": "4711721097700",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Monitor 27\" ACER Nitro KG270 W5, UM.HX0EE.506, IPS Full HD, 260Hz, 0.5ms, AMD FreeSync Premium, DisplayPort,",
+          "barkod": "4711474998835",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "SAMSUNG 27\" Essential Monitor G3 G32H EN LS27HG322EUXEN, IPS Full HD, 144Hz, 1ms, AMD",
+          "barkod": "8806099279707",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Laptop LENOVO IdeaPad Slim 3, 15.3\" IPS WUXGA, AMD Ryzen 7 8840HS, 16 GB RAM, 512 GB SSD, AMD Radeon",
+          "barkod": "2010033351541",
+          "ocekivano": 3,
+          "skenirano": 0
+        }
+      ]
+    },
+    {
+      "naziv": "MSI 8423-101",
+      "stavke": [
+        {
+          "naziv": "Call of Duty: WWII Standard Edition PS4 B34",
+          "barkod": "5030917215094",
+          "ocekivano": 8,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Crash Bandicoot N. Sane Trilogy Switch C24",
+          "barkod": "5030917236730",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Crash Bandicoot N. Sane Trilogy 2.0 PS4 D13",
+          "barkod": "5030917236662",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Ratchet and Clank PS4 HITS C38",
+          "barkod": "711719415374",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Crash Team Racing Nitro-Fueled Switch C14",
+          "barkod": "5030917269806",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Crash Bandicoot 4: It's About Time PS4 F12",
+          "barkod": "5030917290961",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 DualSense Charging Station",
+          "barkod": "711719374107",
+          "ocekivano": 100,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 Media Remote",
+          "barkod": "711719801122",
+          "ocekivano": 1,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Marvel's Spider-Man: Miles Morales PS5 D31",
+          "barkod": "711719836025",
+          "ocekivano": 8,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Sackboy A Big Adventure! PS5 B36",
+          "barkod": "711719824121",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Marvel's Spider-Man: Miles Morales PS4 D37",
+          "barkod": "711719818823",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Death Stranding Director's Cut PS5 D37",
+          "barkod": "711719722595",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Horizon - Forbidden West Standard Edition PS5 B31",
+          "barkod": "711719720799",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Gran Turismo 7 Standard Edition PS5 C31",
+          "barkod": "711719766391",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "The Last of Us Part I PS5 C37",
+          "barkod": "711719406198",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Crash Bandicoot 4: It's About Time Switch A22",
+          "barkod": "5030917293894",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Crash Team Racing Nitro-Fueled PS4 B37",
+          "barkod": "5030917282911",
+          "ocekivano": 8,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Star Wars Jedi: Survivor PS5 D15",
+          "barkod": "5030948124303",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Bigben Dual charging station za 2xPS4 Dualshock GERV2 kontrolera USB",
+          "barkod": "3499550331400",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 Vertical Stand",
+          "barkod": "711719579540",
+          "ocekivano": 10,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Bigben charging dock za PS5 kontrolere (USB-C)",
+          "barkod": "3665962025224",
+          "ocekivano": 8,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Astro Bot PS5",
+          "barkod": "711719591115",
+          "ocekivano": 20,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Star Wars Jedi Survivor PS4",
+          "barkod": "5030949125170",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Horizon Zero Dawn Remastered PS5",
+          "barkod": "711719592761",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Lego Horizon Adventures PS5",
+          "barkod": "711719584506",
+          "ocekivano": 30,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PlayStation Portal remote player Midnight Black",
+          "barkod": "711719593171",
+          "ocekivano": 40,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Nintendo Switch 2 Carrying Case And Screen Protector",
+          "barkod": "045496321437",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Playstation Anti Stres Controller PS5 V2",
+          "barkod": "5055964783600",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Astrobot metalna boca za vodu",
+          "barkod": "5056577756821",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Astrobot Embossed 3D salica",
+          "barkod": "5056577769623",
+          "ocekivano": 6,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 Dualsense Wireless controller White za PS5, PC, Mac i mobilni uredaj",
+          "barkod": "711719022350",
+          "ocekivano": 80,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Lego Batman Legacy Of The Dark Knight (GAME-KEY CARD) Switch 2",
+          "barkod": "5051895419342",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Call of Duty: Modern Warfare 4 PS5",
+          "barkod": "196388866229",
+          "ocekivano": 60,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Marvel's Wolverine PS5",
+          "barkod": "711719073222",
+          "ocekivano": 15,
+          "skenirano": 0
+        },
+        {
+          "naziv": "The Crew Motorfest (GAME KEY CARD) Switch 2",
+          "barkod": "3307216315230",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "EA SPORTS FC27 PS4",
+          "barkod": "5030930125547",
+          "ocekivano": 15,
+          "skenirano": 0
+        },
+        {
+          "naziv": "EA SPORTS FC27 PS5",
+          "barkod": "5030930125530",
+          "ocekivano": 60,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Assassins Creed Black Flag Resynced Standard Edition PS5",
+          "barkod": "3307216308904",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "It Takes Two Switch 2",
+          "barkod": "5030936125565",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 DualSense Wireless Controller - Gran Turismo Limited Edition",
+          "barkod": "711719072881",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Fortnite zidna LED Neon svjetiljka",
+          "barkod": "5056577756005",
+          "ocekivano": 2,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Harry Potter Patronus svjetiljka s daljinskim upravljacem",
+          "barkod": "5056577753196",
+          "ocekivano": 4,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Harry Potter svjetiljka u obliku svijece s daljinskim upravljacem",
+          "barkod": "5055964786830",
+          "ocekivano": 5,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Minecraft Cat GloBuddies svjetiljka",
+          "barkod": "5056577776164",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "Paladone Minecraft Creeper dekica i jastuk",
+          "barkod": "5056577740226",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2",
+          "barkod": "711719028925",
+          "ocekivano": 3,
+          "skenirano": 0
+        },
+        {
+          "naziv": "PS5 DualSense Edge Wireless Controller ZCP2 Midnight Black",
+          "barkod": "711719028888",
+          "ocekivano": 4,
           "skenirano": 0
         }
       ]
