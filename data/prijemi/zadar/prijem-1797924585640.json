@@ -5,7 +5,7 @@
   "datum": "2026-12-22",
   "status": "aktivan",
   "kreirano": "2026-12-22T07:29:45.640Z",
-  "azurirano": "2026-12-22T08:12:35.656Z",
+  "azurirano": "2026-12-22T08:12:42.360Z",
   "dokumenti": [
     {
       "naziv": "MSI 8394-101",
@@ -91,13 +91,13 @@
           "naziv": "60 BK A Kuhinjska napa Faber Verty 60 BK A",
           "barkod": "7612986512304",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mikrovalna pecnica Bosch FFL023MS2",
           "barkod": "4242005296835",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mikrovalna pecnica Gorenje MO20E1B",
@@ -121,7 +121,7 @@
           "naziv": "Mikrovalna pecnica ugradbena Bosch BFL554MB0",
           "barkod": "4242005038985",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Pecnica ugradbena BOSCH HBG536EB4",
