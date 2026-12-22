@@ -5,7 +5,7 @@
   "datum": "2026-11-27",
   "status": "aktivan",
   "kreirano": "2026-11-27T08:27:50.678Z",
-  "azurirano": "2026-12-22T10:16:08.716Z",
+  "azurirano": "2026-12-22T10:16:10.375Z",
   "dokumenti": [
     {
       "naziv": "MSI 7841-101",
@@ -93,35 +93,6 @@
           "barkod": "4548736183025",
           "ocekivano": 1,
           "skenirano": 1
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 7787-101",
-      "stavke": [
-        {
-          "naziv": "Mobitel Google Pixel 11 Pro XL 512GB Obsidian",
-          "barkod": "840353957756",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Slusalice Sony potpuno bezicne WF-C710N/B",
-          "barkod": "4548736164161",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Televizor SAMSUNG QE65S85HAEXXH 2026, 164 cm (65\"), H OLED, 4K UHD, Smart TV, Tizen OS",
-          "barkod": "8806097963646",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "Kava LAVAZZA zrno Crema E Aroma 1kg",
-          "barkod": "8000070024441",
-          "ocekivano": 12,
-          "skenirano": 12
         }
       ]
     },
