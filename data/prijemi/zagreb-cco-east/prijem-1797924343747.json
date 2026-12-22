@@ -5,7 +5,7 @@
   "datum": "2026-12-22",
   "status": "aktivan",
   "kreirano": "2026-12-22T11:50:56.633Z",
-  "azurirano": "2026-12-22T12:21:52.295Z",
+  "azurirano": "2026-12-22T12:39:29.249Z",
   "dokumenti": [
     {
       "naziv": "MSI 8396-101",
@@ -987,7 +987,7 @@
           "naziv": "Aparat za kavu Philips EP2224/10 espresso",
           "barkod": "8710103894742",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Mikser Stapni Bosch MSM4B621 ErgoMaster",
@@ -1053,7 +1053,7 @@
           "naziv": "Aparat za kavu Philips EP3347/90 espresso",
           "barkod": "8720389030222",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Aparat za kavu Krups KP243AF0 Genio S taupe",
