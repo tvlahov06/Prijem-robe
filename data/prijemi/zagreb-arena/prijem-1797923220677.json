@@ -5,7 +5,7 @@
   "datum": "2026-12-22",
   "status": "aktivan",
   "kreirano": "2026-12-22T07:07:00.677Z",
-  "azurirano": "2026-12-22T07:34:04.725Z",
+  "azurirano": "2026-12-22T07:34:08.139Z",
   "dokumenti": [
     {
       "naziv": "MSI 8395-101",
@@ -20,13 +20,13 @@
           "naziv": "Televizor SAMSUNG UE65U8072HUXXH 2026, 164 cm XH (65\"), UHD, Smart TV, Tizen OS",
           "barkod": "8806097969020",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor LG 65QNED72B3B 2026, 165,1 cm (65\"), QNED AEU AI, 4K UHD, Smart TV, webOS",
           "barkod": "8806096732021",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
