@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "Roba DSD 23-12-2026",
   "datum": "2026-12-23",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-23T11:27:45.902Z",
-  "azurirano": "2026-12-23T18:18:06.550Z",
+  "azurirano": "2026-12-23T18:18:08.100Z",
   "dokumenti": [
     {
       "naziv": "MSI 8473-101",
@@ -262,5 +262,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-23T18:18:08.100Z"
 }
