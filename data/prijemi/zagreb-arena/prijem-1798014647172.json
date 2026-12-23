@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T08:30:47.172Z",
-  "azurirano": "2026-12-23T09:16:49.007Z",
+  "azurirano": "2026-12-23T09:16:52.189Z",
   "dokumenti": [
     {
       "naziv": "MSI 8415-101",
@@ -534,7 +534,7 @@
           "naziv": "Sisac za bradu Philips BT3665/15",
           "barkod": "8720689029438",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Cetkica za zube Philips Sonicare nastavak HX9052/88 Premium Gum Care Black 2/1",
@@ -564,7 +564,7 @@
           "naziv": "Cetkica za zube Philips Sonicare HX7101/02 Sonicare Series 5300 Black",
           "barkod": "8720689025201",
           "ocekivano": 2,
-          "skenirano": 1
+          "skenirano": 2
         },
         {
           "naziv": "Sisac za bradu Philips BT5780/15",
