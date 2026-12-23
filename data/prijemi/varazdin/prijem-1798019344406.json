@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T09:49:04.406Z",
-  "azurirano": "2026-12-23T16:07:00.986Z",
+  "azurirano": "2026-12-23T16:07:08.848Z",
   "dokumenti": [
     {
       "naziv": "MSI 8436-101",
@@ -1016,7 +1016,7 @@
           "naziv": "Memorijska kartica Kingston 256GB micSDHC Canvas Select Plus G3 150R+",
           "barkod": "740617348507",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "USB stick ADATA UV128, 32GB, USB3.2 BE",
@@ -1052,7 +1052,7 @@
           "naziv": "Punjac Anker, 140W, 3xUSB-C, 1xUSB-A + kabel C-C",
           "barkod": "0194644289607",
           "ocekivano": 3,
-          "skenirano": 1
+          "skenirano": 3
         },
         {
           "naziv": "Mis WHITE SHARK WGM-5012 LIONEL 10.000 DPI Bijeli",
