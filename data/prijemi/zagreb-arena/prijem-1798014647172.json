@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T08:30:47.172Z",
-  "azurirano": "2026-12-23T09:59:57.709Z",
+  "azurirano": "2026-12-23T10:00:41.703Z",
   "dokumenti": [
     {
       "naziv": "MSI 8415-101",
@@ -635,7 +635,7 @@
           "naziv": "Pametni sat Huawei Watch GT6 Black 46mm (Atum-B19F)",
           "barkod": "6942103168154",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Sat Samsung Galaxy Watch9 44mm crni",
@@ -671,7 +671,7 @@
           "naziv": "Pametni sat HUAWEI Watch GT7 Pro crni 46mm (Atum-B49F)",
           "barkod": "6942711308645",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 5
         },
         {
           "naziv": "ANKER GaN Prime punjac, 100W, 2xUSB-C/1xUSB-A, sivi",
@@ -701,7 +701,7 @@
           "naziv": "Pametni sat Huawei Watch GT 5 46mm Black (Vili-B19F)",
           "barkod": "6942103132001",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Sat Samsung Galaxy Watch9 40mm crni",
