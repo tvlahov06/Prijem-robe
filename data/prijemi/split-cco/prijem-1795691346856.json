@@ -3,9 +3,9 @@
   "poslovnica": "split-cco",
   "naziv": "Komisija",
   "datum": "2026-12-15",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-15T20:50:24.117Z",
-  "azurirano": "2026-12-23T07:53:23.139Z",
+  "azurirano": "2026-12-23T10:45:28.203Z",
   "dokumenti": [
     {
       "naziv": "Asbisc",
@@ -245,5 +245,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-23T10:45:28.203Z"
 }
