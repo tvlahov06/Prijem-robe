@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T08:30:47.172Z",
-  "azurirano": "2026-12-23T13:49:15.235Z",
+  "azurirano": "2026-12-23T13:49:20.750Z",
   "dokumenti": [
     {
       "naziv": "MSI 8451-101",
@@ -387,101 +387,6 @@
           "barkod": "711719028888",
           "ocekivano": 6,
           "skenirano": 0
-        }
-      ]
-    },
-    {
-      "naziv": "MSI 8462-101",
-      "stavke": [
-        {
-          "naziv": "Cetkica za zube Philips Sonicare HX7119/01 Sonicare Series 5500 DUO, Blue & White",
-          "barkod": "8720689021708",
-          "ocekivano": 15,
-          "skenirano": 15
-        },
-        {
-          "naziv": "za zube Philips Sonicare HX9212/84 DiamondClean",
-          "barkod": "8720689054232",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "IPL depilator Philips BRC344/00 Lumea",
-          "barkod": "8720689045667",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Tablete za ciscenje kamenca Krups XS300010",
-          "barkod": "3016661181542",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Vrecice za usisavac Philips FC8022/04 sinteticke, S-BAG, 4kom, antialergijska filtracija",
-          "barkod": "8710103445692",
-          "ocekivano": 8,
-          "skenirano": 8
-        },
-        {
-          "naziv": "Vrecice za usisavac Philips FC8021/03 sinteticke, S-BAG, 4kom",
-          "barkod": "8710103291381",
-          "ocekivano": 8,
-          "skenirano": 8
-        },
-        {
-          "naziv": "Mop elektricni Philips dodaci XV1882/20 zamjenski podni brisac",
-          "barkod": "8720389057540",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Aparat za kavu Philips oprema CA6705/10 sredstvo za ciscenje sklopa za mlijeko",
-          "barkod": "8720389000300",
-          "ocekivano": 5,
-          "skenirano": 5
-        },
-        {
-          "naziv": "Mop elektricni Philips dodaci XV1882/10 zamjenski podni brisac",
-          "barkod": "8720389070044",
-          "ocekivano": 3,
-          "skenirano": 3
-        },
-        {
-          "naziv": "Komplet za odrzavanje aparata Krups XS530010",
-          "barkod": "3507790050262",
-          "ocekivano": 4,
-          "skenirano": 4
-        },
-        {
-          "naziv": "Friteza na vruci zrak Philips oprema HD9959/00 Airfryer dodatak - set za grillanje XXL",
-          "barkod": "8720389025402",
-          "ocekivano": 1,
-          "skenirano": 1
-        },
-        {
-          "naziv": "AUDIO TECHNICA",
-          "barkod": "4961310147242",
-          "ocekivano": 2,
-          "skenirano": 2
-        },
-        {
-          "naziv": "Volan Logitech G923 Driving force + Shifter Logitech Driving Force",
-          "barkod": "5099206124745",
-          "ocekivano": 15,
-          "skenirano": 15
-        },
-        {
-          "naziv": "LOGITECH G29 za PS3, PS4, PS5 i PC, igraci volan",
-          "barkod": "5099206057302",
-          "ocekivano": 15,
-          "skenirano": 15
-        },
-        {
-          "naziv": "volan LOGITECH G923 Trueforce, PC/PS4/PS5, USB, crna boja , Sim Racing volan",
-          "barkod": "5099206082793",
-          "ocekivano": 3,
-          "skenirano": 3
         }
       ]
     }
