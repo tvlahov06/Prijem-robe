@@ -3,9 +3,9 @@
   "poslovnica": "zagreb-cco-east",
   "naziv": "big bang dobavnica 23122026",
   "datum": "2026-12-23",
-  "status": "aktivan",
+  "status": "zavrsen",
   "kreirano": "2026-12-23T09:07:43.875Z",
-  "azurirano": "2026-12-23T09:20:19.588Z",
+  "azurirano": "2026-12-23T09:20:30.994Z",
   "dokumenti": [
     {
       "naziv": "big bang dobavnica 23122026",
@@ -72,5 +72,6 @@
         }
       ]
     }
-  ]
+  ],
+  "zavrseno": "2026-12-23T09:20:30.994Z"
 }
