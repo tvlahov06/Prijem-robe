@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T09:49:04.406Z",
-  "azurirano": "2026-12-23T16:24:28.475Z",
+  "azurirano": "2026-12-23T16:24:57.468Z",
   "dokumenti": [
     {
       "naziv": "MSI 8436-101",
@@ -360,7 +360,7 @@
           "naziv": "Usisavac Philips FC9334/09",
           "barkod": "8710103796329",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Usisavac Philips FC9331/09",
