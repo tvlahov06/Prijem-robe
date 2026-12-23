@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T09:49:04.406Z",
-  "azurirano": "2026-12-23T16:12:39.296Z",
+  "azurirano": "2026-12-23T16:13:26.708Z",
   "dokumenti": [
     {
       "naziv": "MSI 8436-101",
@@ -801,7 +801,7 @@
           "naziv": "Brijaci aparat Philips OneBlade Pro QP6542/15 Face & Body",
           "barkod": "8720689027137",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Sisac za tijelo 20U1 Philips MG9557/15",
@@ -855,7 +855,7 @@
           "naziv": "Remington DURACUT rotacijski brijac RC3370",
           "barkod": "5038061184075",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Susilo za kosu Philips BHD274/00",
@@ -915,7 +915,7 @@
           "naziv": "Epilator Philips BRE711/00",
           "barkod": "8720689042185",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Sisac za bradu Philips BT5780/15",
@@ -933,7 +933,7 @@
           "naziv": "Sisac za kosu Philips HC3734/15",
           "barkod": "8720689058247",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         }
       ]
     },
