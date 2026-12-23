@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T09:49:04.406Z",
-  "azurirano": "2026-12-23T16:10:23.078Z",
+  "azurirano": "2026-12-23T16:10:30.313Z",
   "dokumenti": [
     {
       "naziv": "MSI 8436-101",
@@ -795,7 +795,7 @@
           "naziv": "Brijaci aparat Philips OneBlade Pro QP6652/61 Face & Body",
           "barkod": "8720689027298",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Brijaci aparat Philips OneBlade Pro QP6542/15 Face & Body",
@@ -867,7 +867,7 @@
           "naziv": "Susilo za kosu Philips BHC010/10 putno",
           "barkod": "8710103887119",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Susilo za kosu Philips BHD530/00",
@@ -921,7 +921,7 @@
           "naziv": "Sisac za bradu Philips BT5780/15",
           "barkod": "8720689034203",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "IPL depilator Philips BRI983/00 Lumea",
