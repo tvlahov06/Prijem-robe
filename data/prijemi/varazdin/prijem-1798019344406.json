@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T09:49:04.406Z",
-  "azurirano": "2026-12-23T09:49:04.406Z",
+  "azurirano": "2026-12-23T14:34:40.244Z",
   "dokumenti": [
     {
       "naziv": "MSI 8436-101",
@@ -479,7 +479,7 @@
           "naziv": "Televizor SAMSUNG UE50M70HAUXXH Mini LED 2026, 125 XH cm (50\"), 4K UHD, Tizen",
           "barkod": "8806097977667",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Televizor LG OLED55C61LA 2026, 139,7 cm (55\"), OLED, AEU 4K UHD 120 Hz, Smart TV, webOS",
@@ -497,7 +497,7 @@
           "naziv": "Televizor HISENSE 50E7S Hi-QLED 2026, 126 cm (50\"), 4K UHD 60 Hz, VIDAA OS",
           "barkod": "6942351431161",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "TCL QLED TV 40\" 40S5L, Google TV",
@@ -521,7 +521,7 @@
           "naziv": "Televizor SONY K65A65PB.CEI 2026, 164 cm (65\"), OLED, 4K UHD 120 Hz, Smart TV, Google TV",
           "barkod": "4548736183049",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Televizor SAMSUNG QE65S83HAEXXH 2026, 164 cm (65\"), H OLED, Smart TV, Tizen OS",
@@ -533,7 +533,7 @@
           "naziv": "PRO Televizor HISENSE 50E7S PRO 2026, 127 cm (50\"), Hi-QLED, 4K UHD, Smart TV, VIDAA OS",
           "barkod": "6942351432977",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Televizor HISENSE 65E8S 2026, 165,1 cm (65\"), ULED Mini LED, 4K UHD, Smart TV, VIDAA OS",
@@ -545,7 +545,7 @@
           "naziv": "Televizor HISENSE 55E8S 2026, 139,7 cm (55\"), ULED Mini LED, 4K UHD, Smart TV, VIDAA OS",
           "barkod": "6942351434582",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         }
       ]
     },
