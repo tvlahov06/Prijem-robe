@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T13:08:35.163Z",
-  "azurirano": "2026-12-23T13:16:35.573Z",
+  "azurirano": "2026-12-23T13:16:49.385Z",
   "dokumenti": [
     {
       "naziv": "MSI 8424-101",
@@ -1273,7 +1273,7 @@
           "naziv": "Susilo za kosu Philips BHC010/10 putno",
           "barkod": "8710103887119",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Susilo za kosu Philips BHD530/00",
