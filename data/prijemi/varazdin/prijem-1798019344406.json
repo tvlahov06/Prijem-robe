@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T09:49:04.406Z",
-  "azurirano": "2026-12-23T15:46:41.186Z",
+  "azurirano": "2026-12-23T15:46:53.154Z",
   "dokumenti": [
     {
       "naziv": "MSI 8436-101",
@@ -121,7 +121,7 @@
           "naziv": "Gaming mis LOGITECH PRO X2 SUPERSTRIKE",
           "barkod": "5099206136199",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Slusalice Logitech G522 LIGHTSPEED, gaming, bezicne, crne",
@@ -145,7 +145,7 @@
           "naziv": "Mis Logitech M705 Marathon, srebrni",
           "barkod": "5099206023901",
           "ocekivano": 3,
-          "skenirano": 2
+          "skenirano": 3
         },
         {
           "naziv": "Mis Logitech G502 X PLUS, LIGHTSPEED, LIGHTSYNC RGB, crni",
@@ -175,7 +175,7 @@
           "naziv": "Mis Logitech G502 X, LIGHTSPEED, bijeli",
           "barkod": "5099206096394",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Zvucnici Logitech Z150, 2.0, bijeli",
