@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T13:08:35.163Z",
-  "azurirano": "2026-12-24T07:18:27.262Z",
+  "azurirano": "2026-12-24T07:18:56.100Z",
   "dokumenti": [
     {
       "naziv": "MSI 8424-101",
@@ -181,7 +181,7 @@
           "naziv": "Pametni sat Huawei Watch GT6 Milanese 41mm (Konsu-B19M)",
           "barkod": "6942103168239",
           "ocekivano": 5,
-          "skenirano": 0
+          "skenirano": 5
         },
         {
           "naziv": "Sat Samsung Galaxy Watch9 44mm crni",
@@ -235,7 +235,7 @@
           "naziv": "Pametni sat HUAWEI Watch GT7 plavi 41mm (Konsu-B39FB)",
           "barkod": "6942711308706",
           "ocekivano": 3,
-          "skenirano": 0
+          "skenirano": 3
         },
         {
           "naziv": "Pametni sat HUAWEI Watch GT7 sivi 41mm (Konsu-B39L)",
@@ -295,7 +295,7 @@
           "naziv": "Pametni sat HUAWEI Watch GT7 Pro zuti 46mm (Atum-B49W)",
           "barkod": "6942711308652",
           "ocekivano": 2,
-          "skenirano": 0
+          "skenirano": 2
         },
         {
           "naziv": "Tablet Samsung Galaxy Tab S12 Ultra WiFi 12GB/256GB sivi",
