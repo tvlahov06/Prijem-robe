@@ -5,7 +5,7 @@
   "datum": "2026-12-23",
   "status": "aktivan",
   "kreirano": "2026-12-23T13:08:35.163Z",
-  "azurirano": "2026-12-24T07:44:34.220Z",
+  "azurirano": "2026-12-24T07:44:45.301Z",
   "dokumenti": [
     {
       "naziv": "MSI 8424-101",
@@ -587,7 +587,7 @@
           "naziv": "Osvjezivac odjece Philips STH5020/40",
           "barkod": "8720389050084",
           "ocekivano": 1,
-          "skenirano": 0
+          "skenirano": 1
         },
         {
           "naziv": "Aparat za izradu tjestenine Philips HR2665/96",
